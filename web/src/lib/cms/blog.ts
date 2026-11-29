@@ -1,5 +1,6 @@
 import { prisma } from "@/lib/prisma";
 import type { BlogPost as DbBlogPost } from "@prisma/client";
+import { MOVED_POST_SLUGS } from "@/lib/seo/moved-posts";
 
 /**
  * Public blog-post shape used by /blog and /blog/[slug] pages.
@@ -132,7 +133,7 @@ export async function getPublishedPosts(): Promise<BlogPost[]> {
       where: { status: "published" },
       orderBy: [{ publishedAt: "desc" }, { createdAt: "desc" }],
     });
-    return rows.map(rowToBlogPost);
+    return rows.filter((r) => !MOVED_POST_SLUGS.has(r.slug)).map(rowToBlogPost);
   } catch {
     return [];
   }
@@ -145,7 +146,7 @@ export async function getPublishedSlugs(): Promise<string[]> {
       where: { status: "published" },
       select: { slug: true },
     });
-    return rows.map((r) => r.slug);
+    return rows.map((r) => r.slug).filter((s) => !MOVED_POST_SLUGS.has(s));
   } catch {
     return [];
   }

@@ -7,7 +7,7 @@ import { JsonLd } from "@/components/json-ld";
 import { CtaLink } from "@/components/cta-link";
 import { ResumePreview } from "@/components/resume-preview";
 import { ResumeSheet } from "@/components/site/resume-sheet";
-import { buildMarketingMetadata, DEFAULT_OG_IMAGE } from "@/lib/build-metadata";
+import { buildMarketingMetadata, DEFAULT_OG_IMAGE, fitTitle } from "@/lib/build-metadata";
 import { absoluteUrl, WEBSITE_ID } from "@/lib/site";
 import { RESUME_EXAMPLES, RESUME_GROUPS, getResumeExample, type ResumeExample } from "@/lib/resume-examples";
 import type { ResumeContent } from "@/types/resume";
@@ -15,9 +15,14 @@ import { COVER_LETTER_EXAMPLES, getCoverLetterExample } from "@/lib/cover-letter
 import { exampleToContent } from "@/lib/example-to-content";
 
 export const metadata = buildMarketingMetadata({
-  title: "Resume Examples by Job — With Keywords & Bullet Points",
+  // Ranks around #8 with no clicks: a count, the year and "free" give the result a reason to be picked.
+  title: fitTitle(
+    `${RESUME_EXAMPLES.length} Resume Examples by Job (2026) — Free to Copy`,
+    `${RESUME_EXAMPLES.length} Resume Examples by Job (2026)`,
+    "Resume Examples by Job (2026)",
+  ),
   description:
-    `Resume examples for ${RESUME_EXAMPLES.length} jobs — nurses, electricians, teachers, drivers, accountants and more — with bullet examples, keywords and ATS tips.`,
+    `Free resume examples for ${RESUME_EXAMPLES.length} jobs — nurses, teachers, engineers, accountants and more. Copy one into the editor, swap in your details, and check its ATS score.`,
   pathname: "/resume-examples",
   image: DEFAULT_OG_IMAGE,
   keywords: ["resume examples", "resume samples", "resume examples by job", "ATS resume examples"],

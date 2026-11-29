@@ -21,7 +21,12 @@ const CRUMB = "Resume summary examples";
 const ROLE_COUNT = RESUME_EXAMPLES.length;
 /** Exact count: one per role plus the situation examples. */
 const EXAMPLE_COUNT = ROLE_COUNT + SITUATION_SUMMARIES.length;
-const TITLE = fitTitle(`${EXAMPLE_COUNT} Resume Summary Examples by Job & Situation (2026)`, "Resume Summary Examples (2026)");
+// "professional summary examples" ranks closer to page one than the head term, so the title names both.
+const TITLE = fitTitle(
+  `Resume Summary Examples: ${EXAMPLE_COUNT} Professional Summaries (2026)`,
+  `${EXAMPLE_COUNT} Resume Summary Examples by Job & Situation (2026)`,
+  "Resume Summary Examples (2026)",
+);
 const HEADLINE = "Resume summary examples for every job and situation";
 const DESCRIPTION = `Resume summary examples for ${ROLE_COUNT} jobs and 8 situations (no experience, career change, senior), a 3-part formula, weak vs. strong rewrites and mistakes to avoid.`;
 

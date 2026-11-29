@@ -142,4 +142,4 @@ export const RESUME_REFERENCES_FAQS: FaqItem[] = [
   { q: "Is a LinkedIn recommendation enough instead of references?", a: "No. It's a good addition, but it's public and one-sided. Most employers still want to contact the people you list directly." },
 ];
 
-export const RESUME_REFERENCES_READING: string[] = ["how-to-tailor-your-resume-for-every-job", "thank-you-email-after-interview"];
+export const RESUME_REFERENCES_READING: string[] = ["how-to-tailor-your-resume-for-every-job"];

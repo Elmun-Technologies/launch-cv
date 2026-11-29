@@ -42,6 +42,8 @@ const nextConfig: NextConfig = {
       // pillar guide; the how-to-check post merged into the checker itself.
       { source: "/blog/what-is-an-ats-score", destination: "/what-is-a-good-ats-score", statusCode: 301 },
       { source: "/blog/how-to-check-ats-score-of-resume", destination: "/free-ats-check", statusCode: 301 },
+      // Moved to a guide with copyable templates (2026-11-29).
+      { source: "/blog/thank-you-email-after-interview", destination: "/thank-you-email-after-interview", statusCode: 301 },
       // Role pages now live under /resume-examples (one page per intent).
       { source: "/use-cases", destination: "/resume-examples", statusCode: 301 },
       { source: "/use-cases/software-engineers", destination: "/resume-examples/software-engineer", statusCode: 301 },

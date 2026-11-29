@@ -94,11 +94,7 @@ const READ_NEXT: Record<string, FeatureLink[]> = {
   ],
   "how-to-prepare-for-a-job-interview-with-ai": [
     { href: "/features/interview-prep", title: "Interview prep", desc: "Practice role-specific questions with feedback." },
-    { href: "/blog/thank-you-email-after-interview", title: "Thank-you email after an interview", desc: "When to send it, what to say, three templates." },
-  ],
-  "thank-you-email-after-interview": [
-    { href: "/features/interview-prep", title: "Interview prep", desc: "Practice the questions before the next round." },
-    { href: "/resignation-letter", title: "Resignation letter templates", desc: "Got the offer? Give notice the right way." },
+    { href: "/thank-you-email-after-interview", title: "Thank-you email after an interview", desc: "When to send it, what to say, seven templates." },
   ],
 };
 

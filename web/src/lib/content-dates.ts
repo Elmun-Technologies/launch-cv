@@ -54,6 +54,7 @@ export const CONTENT_UPDATED: Record<string, string> = {
   "/skills-for-resume": "2026-11-08",
   "/resume-references": "2026-11-08",
   "/hybrid-resume": "2026-11-24",
+  "/thank-you-email-after-interview": "2026-11-29",
   "/follow-up-email-after-applying": "2026-11-08",
   /** All /cover-letter/[slug] situation pages (data in lib/seo/cover-letter-situations.ts). */
   "/cover-letter/*": "2026-11-08",

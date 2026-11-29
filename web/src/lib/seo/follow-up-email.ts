@@ -2,7 +2,7 @@
  * Content for the /follow-up-email-after-applying pillar guide: checking in
  * after you've applied or interviewed and heard nothing back. Different from
  * the thank-you note sent right after an interview (see the blog post
- * thank-you-email-after-interview) — this is for the silence that follows.
+ * /thank-you-email-after-interview guide) — this is for the silence that follows.
  * Plain advice, no statistics. All example details are [bracketed] placeholders.
  */
 
@@ -109,7 +109,7 @@ export const FOLLOWUP_SECTIONS: GuideSection[] = [
     body: [FOLLOWUP_TEMPLATES[1].note],
     figure: "after-interview",
     after: [
-      "This isn't the same as a thank-you note. If you haven't sent one yet, see our [thank-you email after an interview](/blog/thank-you-email-after-interview) guide — send that within a day, and save this check-in for a week or more of silence after.",
+      "This isn't the same as a thank-you note. If you haven't sent one yet, see our [thank-you email after an interview](/thank-you-email-after-interview) guide — send that within a day, and save this check-in for a week or more of silence after.",
     ],
   },
   {
@@ -144,4 +144,4 @@ export const FOLLOWUP_FAQS: FaqItem[] = [
   { q: "Is it okay to follow up on LinkedIn?", a: "A short, polite message is fine if you're already connected or the recruiter reached out to you there first. It shouldn't replace an email follow-up, just supplement it." },
 ];
 
-export const FOLLOWUP_READING: string[] = ["thank-you-email-after-interview", "how-to-prepare-for-a-job-interview-with-ai"];
+export const FOLLOWUP_READING: string[] = ["how-to-prepare-for-a-job-interview-with-ai"];

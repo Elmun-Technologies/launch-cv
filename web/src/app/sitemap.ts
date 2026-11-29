@@ -7,6 +7,7 @@ import { getSiteUrl } from "@/lib/site";
 import { ATS_VENDORS } from "@/lib/seo/ats-vendors";
 import { RESIGNATION_TEMPLATES } from "@/lib/seo/resignation-templates";
 import { COVER_SITUATIONS } from "@/lib/seo/cover-letter-situations";
+import { MOVED_POST_SLUGS } from "@/lib/seo/moved-posts";
 
 /** Programmatic SEO pages added by later modules (keywords per role, ATS vendors). */
 const SEO_EXTRA_ROUTES: { path: string; priority: number; dateKey: string }[] = [
@@ -76,6 +77,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     page("/resume-references", "monthly", 0.7),
     page("/hybrid-resume", "monthly", 0.8),
     page("/follow-up-email-after-applying", "monthly", 0.7),
+    page("/thank-you-email-after-interview", "monthly", 0.7),
     page("/how-to-write-a-resume", "monthly", 0.8),
     page("/resume-length", "monthly", 0.7),
     page("/cover-letter-template", "monthly", 0.8),
@@ -90,7 +92,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     // login/register are utility pages (noindex) — intentionally kept out of the sitemap.
     page("/legal/privacy", "yearly", 0.3),
     page("/legal/terms", "yearly", 0.3),
-    ...posts.map((p) => ({
+    ...posts.filter((p) => !MOVED_POST_SLUGS.has(p.slug)).map((p) => ({
       url: `${baseUrl}/blog/${p.slug}`,
       lastModified: p.updatedAt ?? p.publishedAt ?? newestPost,
       changeFrequency: "monthly" as const,

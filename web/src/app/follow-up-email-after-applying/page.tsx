@@ -43,7 +43,7 @@ export const metadata = buildMarketingMetadata({
 });
 
 const RELATED: { href: string; t: string; d: string }[] = [
-  { href: "/blog/thank-you-email-after-interview", t: "Thank-you email after an interview", d: "Send this within 24 hours — before you ever need to follow up." },
+  { href: "/thank-you-email-after-interview", t: "Thank-you email after an interview", d: "Send this within 24 hours — before you ever need to follow up." },
   { href: "/cover-letter/letter-of-interest", t: "Letter of interest", d: "For a company with no open role posted yet." },
   { href: "/resume-summary-examples", t: "Resume summary examples", d: "The same strongest-result pitch, for your resume." },
   { href: "/free-ats-check", t: "Free ATS check", d: "While you wait, make sure your resume reads cleanly." },
