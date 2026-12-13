@@ -73,6 +73,18 @@ const TEMPLATE_EXAMPLES: { template: TemplateStyle; example: string }[] = [
 ];
 
 const BUILD_HREF = `/register?next=${encodeURIComponent("/resume/new")}`;
+
+/** Guides with the most search impressions but positions 15–60 (Search Console, Nov 2026). */
+const HOME_GUIDES: { href: string; t: string; d: string }[] = [
+  { href: "/resume-length", t: "How long should a resume be?", d: "One page or two, by experience level." },
+  { href: "/resume-summary-examples", t: "Resume summary examples", d: "Professional summaries for 88 jobs and 8 situations." },
+  { href: "/resume-format", t: "Resume format guide", d: "Chronological, functional or hybrid — and which to pick." },
+  { href: "/hybrid-resume", t: "Hybrid resume template", d: "A combination format with three worked examples." },
+  { href: "/cover-letter/no-experience", t: "Cover letter with no experience", d: "Three examples to adapt for your first job." },
+  { href: "/resume-references", t: "Resume references page", d: "Who to ask, how to format it, a free template." },
+  { href: "/thank-you-email-after-interview", t: "Thank-you email after an interview", d: "Seven templates and when to send each." },
+  { href: "/follow-up-email-after-applying", t: "Follow-up email after applying", d: "Three check-in templates for the silence after." },
+];
 const btn = "lc-btn-lift inline-flex items-center justify-center gap-2 rounded-full px-[26px] py-[17px] text-[16px] font-semibold";
 const label = "text-[18px] font-semibold tracking-[-0.01em] text-[#5440e8] sm:text-[20px]";
 
@@ -689,6 +701,24 @@ export default async function Home() {
             </details>
           ))}
         </div>
+      </section>
+
+      {/* GUIDES — plain links so the homepage passes authority to the guides that rank on pages 2–4 */}
+      <section className="mx-auto max-w-[1360px] px-4 pt-[72px] sm:px-6 sm:pt-24 lg:px-10 lg:pt-[120px]" aria-labelledby="home-guides">
+        <p className={label}>/ Free guides</p>
+        <h2 id="home-guides" className="lc-h2 mt-3.5 sm:mt-5">
+          Write it right. <span>Free templates and guides.</span>
+        </h2>
+        <ul className="mt-6 grid gap-2 sm:mt-8 sm:grid-cols-2 sm:gap-3 lg:grid-cols-4">
+          {HOME_GUIDES.map((g) => (
+            <li key={g.href}>
+              <Link href={g.href} className="block h-full rounded-[22px] bg-white p-[18px] transition-shadow hover:shadow-[0_10px_30px_-18px_rgba(18,18,38,.3)] sm:rounded-3xl sm:p-6">
+                <span className="block text-[16px] font-bold text-[#121226] sm:text-[17px]">{g.t}</span>
+                <span className="mt-1.5 block text-[14px] leading-[21px] text-[#4a4862] sm:text-[15px]">{g.d}</span>
+              </Link>
+            </li>
+          ))}
+        </ul>
       </section>
 
       {/* FINAL CTA */}
