@@ -1,0 +1,455 @@
+/**
+ * Blog posts written ahead of time. prisma/seed-cms.ts inserts each one once
+ * (create-only) on deploy: a post dated in the future is stored as "scheduled"
+ * and goes live at 09:00 Tashkent on its date; a post whose date has passed is
+ * published at once. After that the DB row is the source of truth — edit
+ * published posts in the admin panel, not here.
+ *
+ * Rules for posts added here:
+ * - Each targets one real search query that has no dedicated page on the site.
+ * - Original advice and examples; no statistics without a source; no fake quotes.
+ * - Link to the matching guide or tool where it genuinely helps the reader.
+ * - Never add a queued slug to a guide's `reading` list before its date.
+ */
+
+import type { BlogPost } from "@/lib/blog-posts";
+
+const AUTHOR: BlogPost["author"] = {
+  name: "Nazir Elmurodov",
+  role: "Founder, LaunchCV",
+  bio: "Nazir founded LaunchCV after watching qualified candidates get filtered out by applicant tracking systems. He writes about resume optimization, ATS parsing, and running a modern job search.",
+};
+
+export const QUEUED_POSTS: BlogPost[] = [
+  {
+    slug: "resume-date-format",
+    coverImage: "/images/product/resume-templates.svg",
+    coverAlt: "A resume experience section with job dates written in one consistent month-and-year format, aligned on the right.",
+    title: "How to Format Dates on a Resume (With Examples)",
+    seoTitle: "Resume Date Format: How to Write Dates on a Resume",
+    description:
+      "Which date format to use on a resume, how to write current jobs, short stints, gaps, education and certifications, and the formatting mistakes that confuse ATS parsers.",
+    seoDescription:
+      "The resume date format recruiters and ATS read best: Month YYYY – Month YYYY. How to write current roles, overlapping jobs, education and gaps, with examples.",
+    date: "2026-12-16",
+    readingTime: 4,
+    category: "Resume Tips",
+    tags: ["resume date format", "dates on resume", "how to write dates on a resume", "resume formatting", "ats resume"],
+    author: AUTHOR,
+    sections: [
+      {
+        heading: "The short answer: Month YYYY – Month YYYY",
+        body: `For most resumes, write every date as a month and a four-digit year, joined by an en dash:
+
+- **Jan 2023 – Present**
+- **March 2020 – December 2022**
+
+That format does two jobs at once. A recruiter can see at a glance how long you stayed, and applicant tracking systems (ATS) can turn it into a start and end date without guessing. Whether you write "Jan" or "January" matters much less than writing it the same way every time.`,
+      },
+      {
+        heading: "Formats that work, and ones to avoid",
+        body: `Any of these is fine, as long as you pick one and use it everywhere — experience, education, certifications:
+
+- **Jan 2023 – Present** (short month)
+- **January 2023 – Present** (full month)
+- **01/2023 – Present** (numeric month)
+
+Avoid these:
+
+- **Year only (2021 – 2023)** for jobs. It can hide a 23-month stint or a 2-month one, and recruiters know it. Years alone are fine for education and older roles, covered below.
+- **Seasons ("Summer 2022")**. Parsers often can't read them as dates. Write "June 2022 – August 2022" instead.
+- **Day-level dates ("03/14/2021")**. Nobody needs the day, and different countries read 03/04 differently.
+- **Mixed formats** — "Jan 2023" in one role and "03/2020" in another. It looks careless, and it's the most common reason a parser gets a date wrong.`,
+      },
+      {
+        heading: "Where to put the dates",
+        body: `Put dates on the same line as the job title or company, aligned to the right margin, or on their own line directly under the title. Both read cleanly.
+
+What to avoid is putting dates in a separate column, a table cell, a text box or the page header. Some ATS read tables and columns in an unexpected order, so the dates can end up attached to the wrong job — or dropped. A single-column layout keeps every date next to the role it belongs to. If you're unsure how your current file reads, run it through a [free ATS check](/free-ats-check) and look at what the parser pulled out for each job.`,
+      },
+      {
+        heading: "Current jobs, overlapping roles and short stints",
+        body: `- **Current job:** "Jan 2023 – Present". "Present" is clearer than "Current" or "Now", and every parser understands it.
+- **Two jobs at once:** list both with their real dates, most recent start first. Overlap is normal for part-time work, freelancing or a side role, and it doesn't need explaining.
+- **A job you held for a few months:** keep the months. "June 2024 – September 2024" is honest; hiding it behind "2024" invites the question in the interview anyway.
+- **Promotions at one company:** give the company one overall date range, then each title its own dates underneath. We walk through layouts in our guide to [listing multiple positions at the same company](/blog/multiple-positions-same-company-resume).`,
+      },
+      {
+        heading: "Education, certifications and older roles",
+        body: `- **Education:** the year you graduated is enough: "B.S. in Accounting, 2019". If you're still studying, write "Expected May 2027".
+- **Graduated a long time ago?** You can leave the graduation year off. It's common for experienced candidates who don't want to invite age assumptions, and it's acceptable.
+- **Certifications:** the month and year you earned it, plus an expiry date if it lapses: "PMP, issued April 2023". See [how to list certifications on a resume](/blog/certifications-on-resume) for the full format.
+- **Roles from 15+ years ago:** you can group them under "Earlier experience" with company and title only, or years only. Most resumes don't need to go further back than 10–15 years — our [resume length guide](/resume-length) covers what to cut.`,
+      },
+      {
+        heading: "What about gaps?",
+        body: `Month-and-year dates make gaps visible, and that's fine. A gap of a few months between jobs is ordinary and rarely questioned. For longer gaps, don't switch to year-only dates to hide them — recruiters notice, and it reads as evasive. A short, honest line works better; our guide on [explaining a gap in your resume](/blog/explain-employment-gap-resume) has wording you can adapt.`,
+      },
+      {
+        heading: "Quick checklist before you send it",
+        body: `- Every date uses the same format, in every section.
+- Each job has a start and an end (or "Present").
+- Dates sit next to their role, not in a separate column or table.
+- Months are included for jobs; years alone only for education and very old roles.
+- Nothing is in the header or footer area of the document.`,
+      },
+    ],
+    faqs: [
+      { q: "Should I put months on my resume or just years?", a: "Put months for every job. Years alone can hide how long you stayed, and recruiters know that. Years alone are fine for education and for roles more than 15 years back." },
+      { q: "How do I write my current job dates?", a: "Write the start month and year, then \"Present\": \"Jan 2023 – Present\"." },
+      { q: "Is 01/2023 or Jan 2023 better on a resume?", a: "Both work for ATS and recruiters. Pick one and use it everywhere; mixing formats is the bigger problem." },
+      { q: "Do I need to include my graduation year?", a: "Recent graduates should include it. Experienced candidates can leave it off; that's a common, accepted choice." },
+    ],
+  },
+  {
+    slug: "explain-employment-gap-resume",
+    coverImage: "/images/product/resume-builder.svg",
+    coverAlt: "A resume showing a short, honest one-line note that explains a career break between two jobs.",
+    title: "How to Explain a Gap in Your Resume (With Examples)",
+    seoTitle: "How to Explain a Gap in Your Resume (With Examples)",
+    description:
+      "When a resume gap needs explaining, how to word it on the resume, in a cover letter and in an interview, with examples for caregiving, health, layoffs, study and travel.",
+    seoDescription:
+      "How to explain an employment gap on your resume: when to address it, one-line examples for common reasons, and what to say if an interviewer asks.",
+    date: "2026-12-16",
+    readingTime: 4,
+    category: "Resume Tips",
+    tags: ["employment gap", "resume gap", "career break", "how to explain a gap in employment", "returning to work"],
+    author: AUTHOR,
+    sections: [
+      {
+        heading: "Does your gap even need explaining?",
+        body: `Not every gap does. A few months between jobs is normal — job searches take time, and most recruiters won't think twice. As a rough rule:
+
+- **Under about six months:** usually nothing to add. Keep your dates honest and move on.
+- **Six months to a year:** a short line on the resume or in your cover letter helps.
+- **More than a year:** address it directly, briefly, and point to what you're bringing back.
+
+The goal is never a long justification. It's to answer the question before it becomes a doubt, so the conversation moves on to your experience.`,
+      },
+      {
+        heading: "Three places to address it",
+        body: `**1. On the resume, as a one-line entry.** Put it in the experience section where the gap falls, in the same format as a job:
+
+*Career break — family caregiving | March 2023 – June 2024*
+*Cared full-time for a family member; kept up with [field] through [course or certification].*
+
+**2. In the cover letter, in one or two sentences.** Name it, then turn to why you're applying now: "After a year away caring for a family member, I'm returning to operations work and am excited about this role because…"
+
+**3. In the interview, when asked.** Give a short, calm answer and finish on the present. More on that below.
+
+You don't need all three. For many gaps, one is enough.`,
+      },
+      {
+        heading: "Example wording for common reasons",
+        body: `Adapt these; keep them short and factual.
+
+- **Caregiving:** "Career break — full-time caregiver for a family member. Now returning to [field] full-time."
+- **Health:** "Career break — personal health matter, fully resolved." You don't owe anyone details about your health.
+- **Layoff and job search:** "Position eliminated in company-wide restructuring (Jan 2024). Since then: freelance [work] for two clients and [course]."
+- **Study or retraining:** "Full-time study — [certificate/degree], [school], completed [month year]."
+- **Relocation:** "Relocated from [city] to [city]; resumed job search after the move."
+- **Travel or a sabbatical:** "Planned sabbatical — six months of travel. Returned [month year]."
+- **Starting a business:** list it as a role: "Founder, [business] | 2022 – 2023", with one or two concrete results, even small ones.
+
+Notice what these don't do: apologize, over-explain, or leave the reader to guess.`,
+      },
+      {
+        heading: "Show what you did during the gap (if anything)",
+        body: `If you did something relevant during the gap, it belongs on the resume: freelance or contract work, volunteering, a course or certification, a personal project. These go in their normal sections — experience, education, certifications — with real dates.
+
+If you didn't, that's fine too. Caregiving and recovery are full-time work in their own right. Don't invent activity to fill the space.`,
+      },
+      {
+        heading: "Layout choices that help",
+        body: `- **Keep month-and-year dates.** Switching to years only to blur a gap is one of the first things recruiters notice. Our guide to [resume date format](/blog/resume-date-format) covers this.
+- **Consider a hybrid format** if the gap is long and your skills are your strongest selling point. A short skills section at the top puts your capabilities first, with the full work history below. See our [hybrid resume template](/hybrid-resume).
+- **Lead with a summary that looks forward.** One or two lines on what you're targeting now set the frame for everything below. Our [resume summary examples](/resume-summary-examples) include returning-to-work versions.`,
+      },
+      {
+        heading: "What to say in the interview",
+        body: `Keep it to three beats: what happened, one line on how you stayed current (if you did), and why you're ready now.
+
+*"I took a year away to care for my father. During that time I completed the Google Data Analytics certificate to keep my skills fresh. He's doing well now, and I'm ready to get back to analytics full-time — which is why this role caught my eye."*
+
+Then stop. Don't fill the silence with more detail. A confident, brief answer reads far better than a long one.`,
+      },
+    ],
+    faqs: [
+      { q: "Should I explain a gap on my resume or in the cover letter?", a: "For a gap under six months, neither is usually needed. For a longer gap, one short line in either place is enough; the cover letter gives you room to connect it to why you're applying now." },
+      { q: "Do I have to say why I had a gap?", a: "No. A general description like \"career break — personal matter, resolved\" is acceptable. You don't have to share health or family details." },
+      { q: "Will a gap get my resume rejected by an ATS?", a: "An ATS doesn't reject resumes for gaps by itself. What matters is that your dates are formatted consistently so the parser reads them correctly." },
+      { q: "Is it better to use years only to hide a gap?", a: "No. Recruiters recognize the tactic, and it can raise more questions than an honest one-line explanation." },
+    ],
+  },
+  {
+    slug: "multiple-positions-same-company-resume",
+    coverImage: "/images/product/resume-builder.svg",
+    coverAlt: "A resume experience entry showing one company with two stacked job titles, each with its own dates and bullet points.",
+    title: "How to List Multiple Positions at the Same Company on a Resume",
+    seoTitle: "Multiple Positions at the Same Company on a Resume",
+    description:
+      "How to show a promotion or several roles at one employer on your resume: the stacked format, when to merge roles, how to write the bullets, and examples you can copy.",
+    seoDescription:
+      "Show promotions and multiple roles at one company on your resume: the stacked format, dates, bullets, and examples that make your growth obvious.",
+    date: "2026-12-15",
+    readingTime: 3,
+    category: "Resume Tips",
+    tags: ["multiple positions same company resume", "promotion on resume", "how to show a promotion on a resume", "resume experience section"],
+    author: AUTHOR,
+    sections: [
+      {
+        heading: "Why this matters",
+        body: `A promotion is one of the strongest signals a resume can send: someone who knew your work up close decided to give you more responsibility. But if each title is listed as if it were a separate job, the promotion disappears — it looks like you changed employers twice, or the reader has to work it out. The fix is a layout that makes growth obvious at a glance.`,
+      },
+      {
+        heading: "The stacked format (best for most people)",
+        body: `Write the company once, with your total time there, then stack each title underneath with its own dates and bullets — most recent first:
+
+**Brightline Logistics** — Chicago, IL | June 2019 – Present
+
+**Operations Manager** | March 2022 – Present
+- Run daily operations for a 40-person warehouse team across two shifts
+- Cut order-picking errors by redesigning the slotting layout with the team leads
+
+**Operations Supervisor** | June 2019 – February 2022
+- Supervised 12 associates on the inbound dock
+- Trained 20+ new hires on safety and scanning procedures
+
+Why it works: the company and total tenure read first, the promotion is visible in the stack, and every parser still sees a title, a company and dates for each role.`,
+      },
+      {
+        heading: "When to merge roles into one entry",
+        body: `If the titles changed but the work didn't — say "Associate" became "Senior Associate" with the same responsibilities — you can combine them:
+
+**Senior Associate (promoted from Associate, 2021)** | Brightline Logistics | June 2019 – Present
+
+Merge when you'd otherwise repeat the same bullets twice. Keep them separate when each role had genuinely different scope: a new team, a budget, people to manage.`,
+      },
+      {
+        heading: "Writing the bullets: show the step up",
+        body: `Each role's bullets should show what changed, not repeat the job description:
+
+- **Older role:** focus on doing the work well — volume, quality, speed.
+- **Newer role:** focus on the new scope — people you lead, decisions you own, budgets, cross-team work.
+
+Give the current role the most bullets (three to five), and older roles at the same company two or three. If space is tight, older titles can shrink to the title and dates alone. Our guide on [how to write a resume](/how-to-write-a-resume) has formulas for strong bullets, and the [action verbs list](/resume-action-verbs) helps vary the opening words.`,
+      },
+      {
+        heading: "Special cases",
+        body: `- **Lateral moves:** stack them the same way. A move across teams shows range even without a bigger title.
+- **Leaving and coming back:** list two separate entries for the same company with their own dates. A return is a good sign — they wanted you back.
+- **Contract to full-time:** "Data Analyst (contract, converted to full-time in 2023)" in one entry is clear and short.
+- **Several roles over a long tenure:** the stack still works, but trim older titles to one line each so the page isn't dominated by one employer.`,
+      },
+      {
+        heading: "Will an ATS read stacked roles correctly?",
+        body: `Generally yes, as long as each title has its own dates and the layout is a single column of plain text. Problems usually come from putting titles and dates in a table, or listing several titles on one line with a single date range. If you want to see exactly what a parser extracts, run your resume through the [free ATS check](/free-ats-check) — it shows each job it found and the dates it attached.`,
+      },
+    ],
+    faqs: [
+      { q: "How do I show a promotion on my resume?", a: "List the company once with your total dates, then stack each title underneath with its own dates and bullets, newest first." },
+      { q: "Should each position at the same company have its own bullets?", a: "Yes, if the roles had different responsibilities. If the work was essentially the same, merge them into one entry and note the promotion in the title line." },
+      { q: "How do I list rejoining a previous employer?", a: "As two separate entries for the same company, each with its own dates, in reverse-chronological order." },
+    ],
+  },
+  {
+    slug: "tell-me-about-yourself-answer",
+    coverImage: "/images/product/interview-prep.svg",
+    coverAlt: "Interview practice screen showing a structured answer to the question 'Tell me about yourself'.",
+    title: "How to Answer \"Tell Me About Yourself\" (With Examples)",
+    seoTitle: "How to Answer \"Tell Me About Yourself\" + Examples",
+    description:
+      "A simple present–past–future structure for answering \"tell me about yourself\" in an interview, with example answers for career changers, recent graduates and experienced hires.",
+    seoDescription:
+      "Answer \"tell me about yourself\" in 60–90 seconds with a present–past–future structure. Example answers for graduates, career changers and experienced candidates.",
+    date: "2026-12-17",
+    readingTime: 3,
+    category: "Interview Prep",
+    tags: ["tell me about yourself", "interview questions", "how to answer tell me about yourself", "interview tips", "interview prep"],
+    author: AUTHOR,
+    sections: [
+      {
+        heading: "What the interviewer actually wants",
+        body: `"Tell me about yourself" isn't a request for your life story. It's usually the first question, and the interviewer is listening for three things: can you summarize yourself clearly, does your background fit this role, and do you know why you're here. A good answer is 60 to 90 seconds long and sets up the rest of the interview on your terms.`,
+      },
+      {
+        heading: "The structure: present, past, future",
+        body: `1. **Present (15–20 seconds):** what you do now, at the level of the role you're applying for. "I'm a customer success manager at a B2B software company, where I look after 60 mid-market accounts."
+2. **Past (30–40 seconds):** one or two experiences that explain how you got here and prove you're good at it — ideally with a concrete result.
+3. **Future (15–20 seconds):** why this role, at this company, is the logical next step.
+
+Then stop. Ending on why you want this job hands the interviewer an easy next question.`,
+      },
+      {
+        heading: "Example: experienced candidate",
+        body: `*"I'm a customer success manager at Northwind, a B2B analytics company, where I manage about 60 mid-market accounts. Before that I spent three years in support, which is where I learned how much a clear onboarding plan matters — when I moved into success, I rebuilt our onboarding checklist and our first-90-day renewals went up noticeably. I'm looking for a role where onboarding and retention are a bigger focus, and from what I've read about your team's expansion into enterprise accounts, this role is exactly that."*`,
+      },
+      {
+        heading: "Example: recent graduate",
+        body: `*"I just finished my degree in marketing at Georgia State. The part I enjoyed most was a semester-long project running social media for a local nonprofit — we grew their Instagram audience and doubled event sign-ups compared with the year before. I also interned at a small agency last summer, mostly writing ad copy and pulling campaign reports. I'm applying here because I want to build on the analytics side of marketing, and your junior role combines content with reporting."*`,
+      },
+      {
+        heading: "Example: career changer",
+        body: `*"For the past six years I've been a high school science teacher, and over the last two I've been moving into instructional design — I built our department's online course materials and completed a certificate in learning design. What I loved about teaching was explaining complex ideas simply, and that's the core of this role. I'm applying because your team builds training for technical products, which is exactly where my science background and design work overlap."*`,
+      },
+      {
+        heading: "Mistakes to avoid",
+        body: `- **Reciting your resume line by line.** They've read it. Pick the two or three points that matter for this job.
+- **Starting with your childhood or hobbies.** Keep it professional unless a personal detail ties directly to the role.
+- **Going over two minutes.** Practice out loud and time it.
+- **Ending on the past.** Finish with why you want this job, not with your oldest role.
+- **Memorizing word for word.** Learn the three beats and the key result; say it naturally.`,
+      },
+      {
+        heading: "How to prepare in 15 minutes",
+        body: `Write one sentence for each part — present, past, future. Add one concrete result to the past part. Say it out loud three times, timing it. Then tailor the future part to each company you interview with. If you want to rehearse with feedback, LaunchCV's [interview prep](/features/interview-prep) generates the questions for a specific job and scores your answers. For behavioral questions that come next, the [STAR method](/blog/star-method) is the structure to use.`,
+      },
+    ],
+    faqs: [
+      { q: "How long should my answer to \"tell me about yourself\" be?", a: "About 60 to 90 seconds. Under 30 seconds feels thin; over two minutes loses the interviewer." },
+      { q: "Should I mention personal information?", a: "Only if it connects to the role. Lead with your professional background; a brief personal detail at the end is fine if it's relevant." },
+      { q: "Is \"walk me through your resume\" the same question?", a: "Nearly. Use the same structure, but give a little more of the chronological path in the middle part." },
+    ],
+  },
+  {
+    slug: "address-on-resume",
+    coverImage: "/images/product/resume-templates.svg",
+    coverAlt: "A resume header showing name, city and state, phone, email and LinkedIn, without a full street address.",
+    title: "Should You Put Your Address on a Resume?",
+    seoTitle: "Should You Put Your Address on a Resume?",
+    description:
+      "Whether to include your full address, just your city, or nothing at all on your resume — plus what to do for remote jobs, relocation and applications abroad.",
+    seoDescription:
+      "Most resumes need only city and state, not a full street address. When to include location, how to handle relocation and remote jobs, and header examples.",
+    date: "2026-12-17",
+    readingTime: 3,
+    category: "Resume Tips",
+    tags: ["address on resume", "resume header", "resume contact information", "should i put my address on my resume", "relocation resume"],
+    author: AUTHOR,
+    sections: [
+      {
+        heading: "The short answer: city and state, not your street address",
+        body: `For most applications, put your city and state (or city and country) in the header, and leave out your street address and ZIP code:
+
+**Jordan Lee**
+Austin, TX · (512) 555-0147 · jordan.lee@email.com · linkedin.com/in/jordanlee
+
+Employers no longer mail letters to applicants, so a street address does nothing for them. Your city still helps: recruiters filter by location, and some ATS use it to match you to local roles or confirm you're in a hiring region.`,
+      },
+      {
+        heading: "Why leaving the full address out is the norm",
+        body: `- **Privacy.** Your resume gets uploaded to job boards and passed between systems and people. There's no reason for your home address to travel with it.
+- **Space.** A shorter header leaves more room for experience.
+- **No downside.** Employers who need your address — for a background check or payroll — ask for it later in the process.`,
+      },
+      {
+        heading: "When to include more (or less)",
+        body: `- **Government jobs and some formal applications** may ask for a full address. Follow the posting's instructions exactly.
+- **Remote jobs:** still list your city and state, or write "Remote — based in Denver, CO". Many remote roles are limited to certain states or time zones.
+- **Relocating:** show the target city and your plan: "Relocating to Seattle, WA — June 2027". If the posting is local-only, this keeps you in the running.
+- **Applying in another country:** add the country, and check local norms — some markets still expect more personal detail in a CV. Our [CV vs. resume](/blog/cv-vs-resume) guide covers the differences.
+- **Worried about location bias?** You can leave location off entirely, but some ATS filters may then skip you for location-based roles. City and state is usually the better balance.`,
+      },
+      {
+        heading: "Format the header so ATS can read it",
+        body: `Put your contact details in the body of the document, at the top — not in the page header or footer area, which some parsers skip. Keep it on one or two plain lines, with no icons replacing words, and no text boxes. You can check what a parser actually pulls from your header with a [free ATS check](/free-ats-check): it shows whether your name, email, phone and location came through.`,
+      },
+      {
+        heading: "What else belongs in the header",
+        body: `- Full name (largest text on the page)
+- City and state
+- Phone number
+- A professional email address
+- LinkedIn URL, and a portfolio or GitHub link if relevant to the role
+
+Leave out: date of birth, photo (in the US, UK and Canada), marital status, and full street address. For the rest of the layout, see our [resume format guide](/resume-format).`,
+      },
+    ],
+    faqs: [
+      { q: "Do I need to put my full address on my resume?", a: "No. City and state (or city and country) is enough for almost every application. Employers ask for a full address later if they need it." },
+      { q: "Should I put my location on a resume for a remote job?", a: "Yes. Many remote roles are limited to certain states, countries or time zones, so list your city and state or write \"Remote — based in [city]\"." },
+      { q: "How do I show I'm relocating on my resume?", a: "Write the target city with a date in your header, for example \"Relocating to Seattle, WA — June 2027\"." },
+    ],
+  },
+  {
+    slug: "certifications-on-resume",
+    coverImage: "/images/product/resume-builder.svg",
+    coverAlt: "A resume certifications section listing certification name, issuing organization and date for each entry.",
+    title: "How to List Certifications on a Resume (With Examples)",
+    seoTitle: "How to List Certifications on a Resume (+ Examples)",
+    description:
+      "Where certifications go on a resume, the exact format for each entry, how to list ones in progress or expired, and which certifications are worth including.",
+    seoDescription:
+      "List certifications on a resume with name, issuer and date. Where the section goes, how to show in-progress or expired certs, and examples by field.",
+    date: "2026-12-15",
+    readingTime: 3,
+    category: "Resume Tips",
+    tags: ["certifications on resume", "how to list certifications on a resume", "licenses and certifications", "resume sections", "resume keywords"],
+    author: AUTHOR,
+    sections: [
+      {
+        heading: "The format for each certification",
+        body: `Each entry needs three things, in this order: the certification's full name, the organization that issued it, and the date you earned it.
+
+**Project Management Professional (PMP)** — Project Management Institute, April 2023
+
+Add an expiry date if it lapses, and a credential ID or link if the field expects one (common in IT and healthcare):
+
+**AWS Certified Solutions Architect – Associate** — Amazon Web Services, Jan 2024 (expires Jan 2027)
+
+Write the full name and the acronym together. Recruiters search for both, and so do ATS keyword filters — "PMP" alone or "Project Management Professional" alone may miss one of them.`,
+      },
+      {
+        heading: "Where to put certifications",
+        body: `- **A dedicated section** titled "Certifications" or "Licenses & Certifications", below experience or education. This is the default.
+- **Near the top**, right under your summary, when the certification is required for the job — nursing licenses, CPA, CDL, security clearances. Recruiters screen for these first.
+- **In your summary**, briefly, when it's a headline credential: "PMP-certified project manager with 8 years in construction."
+
+Avoid tucking an essential license only into a skills list or a sidebar, where it's easy to miss.`,
+      },
+      {
+        heading: "In-progress, expired and lapsed certifications",
+        body: `- **In progress:** list it with an expected date: "Certified Information Systems Security Professional (CISSP) — (ISC)², expected March 2027". Only include it if you're genuinely enrolled or scheduled for the exam.
+- **Expired:** include it only if the knowledge is still relevant and the field doesn't require current status, and be clear: "CompTIA Network+ (2019–2022)". Never present an expired license as active — employers verify.
+- **Renewed:** show the original date or the current validity, whichever the field expects, but don't list it twice.`,
+      },
+      {
+        heading: "Which certifications are worth including",
+        body: `Include a certification if it's:
+
+- **Required or preferred in the job posting** — always, and use the posting's exact wording.
+- **Recognized in your field** — industry certifications, professional licenses, vendor certifications.
+- **Recent and relevant** — a course certificate that taught a skill the job needs.
+
+Leave out: certificates unrelated to the job, very old entry-level ones you've clearly outgrown, and long lists of short online course badges. Five strong entries beat fifteen weak ones. If you have many, keep the most relevant and group the rest under "Additional training".`,
+      },
+      {
+        heading: "Examples by field",
+        body: `**Healthcare:** Registered Nurse (RN), Texas Board of Nursing, License #123456 · Basic Life Support (BLS), American Heart Association, exp. Aug 2027
+
+**IT:** Microsoft Certified: Azure Administrator Associate, Microsoft, 2024 · CompTIA Security+, CompTIA, 2023
+
+**Finance:** Certified Public Accountant (CPA), New York State, 2021
+
+**Marketing:** Google Analytics Certification, Google, 2025
+
+**Trades:** OSHA 30-Hour Construction, OSHA, 2024 · Commercial Driver's License (CDL) Class A
+
+For full examples in your field, browse our [resume examples by job](/resume-examples).`,
+      },
+      {
+        heading: "Make sure they're picked up by ATS",
+        body: `Use a plain section heading ("Certifications"), one certification per line, no logos or badge images, and the full name plus acronym. Then compare your resume against the job posting: if it asks for a certification you have, the exact phrase should appear on your resume. A [job description match](/features/jd-alignment) or the [free ATS check](/free-ats-check) will show whether it was found.`,
+      },
+    ],
+    faqs: [
+      { q: "Where do certifications go on a resume?", a: "Usually in their own \"Certifications\" section below experience or education. Put required licenses near the top, under your summary." },
+      { q: "Should I include certifications in progress?", a: "Yes, if you're actively enrolled or scheduled for the exam. Add \"expected\" and a date." },
+      { q: "Should I put the certification acronym or the full name?", a: "Both: \"Project Management Professional (PMP)\". Recruiters and ATS search for either form." },
+      { q: "Can I list expired certifications?", a: "Only if still relevant and clearly marked with the years it was valid. Never present an expired license as current." },
+    ],
+  },
+];
+
+export { AUTHOR as QUEUE_AUTHOR };
