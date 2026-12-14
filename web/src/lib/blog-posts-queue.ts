@@ -450,6 +450,180 @@ For full examples in your field, browse our [resume examples by job](/resume-exa
       { q: "Can I list expired certifications?", a: "Only if still relevant and clearly marked with the years it was valid. Never present an expired license as current." },
     ],
   },
+  {
+    slug: "greatest-weakness-interview-answer",
+    coverImage: "/images/product/interview-prep.svg",
+    coverAlt: "Interview practice screen showing a structured answer to the question 'What is your greatest weakness?'",
+    title: "How to Answer \"What Is Your Greatest Weakness?\" (With Examples)",
+    seoTitle: "\"What Is Your Greatest Weakness?\" Best Answers + Examples",
+    description:
+      "A three-part structure for answering \"what is your greatest weakness\" honestly, which weaknesses work and which to avoid, and example answers for different roles and career stages.",
+    seoDescription:
+      "How to answer \"what is your greatest weakness\": a real weakness, what you're doing about it, and proof it's improving. Examples and what to avoid.",
+    date: "2026-12-16",
+    readingTime: 5,
+    category: "Interview Prep",
+    tags: ["what is your greatest weakness", "weaknesses for job interview", "interview questions", "how to answer weakness question", "interview prep"],
+    author: AUTHOR,
+    sections: [
+      {
+        heading: "The short answer: real weakness, real fix, real progress",
+        body: `A strong answer to "what is your greatest weakness?" has three parts and takes about 45–60 seconds:
+
+1. **Name a real weakness** — specific, work-related, and not central to the job you're applying for.
+2. **Say what you're doing about it** — a concrete habit, tool, course or change in how you work.
+3. **Show progress** — one recent example where the fix worked.
+
+The interviewer isn't trying to catch you out. They want to know whether you can look at your own work honestly and improve it without being told. Someone who can do that is easier to manage, and that's what the question is really testing.`,
+      },
+      {
+        heading: "Why \"I'm a perfectionist\" doesn't work",
+        body: `Disguised strengths — "I'm a perfectionist", "I work too hard", "I care too much" — are the answers interviewers hear most, and they usually read as either rehearsed or evasive. They also skip the part the interviewer cares about: what you do to improve.
+
+"I have no weaknesses" is worse. It suggests a lack of self-awareness, which is exactly the trait the question is screening for.
+
+If perfectionism genuinely is your issue, make it concrete: "I used to spend too long polishing internal reports that only needed to be accurate, not perfect. Now I ask the requester up front how polished it needs to be." That's a real weakness with a real fix — not a humble-brag.`,
+      },
+      {
+        heading: "Weaknesses that work well",
+        body: `Pick something true that you've genuinely worked on. Good categories:
+
+- **Delegation:** taking on too much yourself instead of handing work off.
+- **Public speaking or presenting:** fine one-on-one, less confident in front of a group.
+- **Saying yes too often:** agreeing to requests and then struggling to prioritize.
+- **Detailed feedback:** finding it hard to give critical feedback to peers.
+- **A specific tool or skill gap:** advanced Excel, SQL, a design tool — something learnable and not core to the role.
+- **Asking for help late:** spending too long stuck before checking with a colleague.
+- **Over-preparing:** spending more time on preparation than a task needs.
+
+**Avoid** anything that's a core requirement of the job (a weak spot in accuracy for an accountant, in communication for a sales role), anything about character (honesty, temper, reliability), and personal issues unrelated to work.`,
+      },
+      {
+        heading: "Example answers",
+        body: `**Delegation (team lead or manager):**
+*"My biggest weakness has been delegating. When I was promoted to team lead, I kept doing the hardest tickets myself because it felt faster, and my team wasn't growing. I started a simple rule: every week I hand one task I'd normally keep to someone on the team, with a short handover. It was slower at first, but within a couple of months two people were handling work I used to do alone, and I had time for planning I'd been putting off."*
+
+**Public speaking (individual contributor):**
+*"I'm much more comfortable in small conversations than presenting to a room. I used to avoid volunteering for demos. Last year I joined a local Toastmasters club and asked my manager to let me present our team's monthly update. I'm still not the most natural presenter, but I prepare a one-page outline, I've led the last several updates, and the feedback has been that they're clear and to the point."*
+
+**Skill gap (early career):**
+*"My SQL is basic. In my internship I relied on teammates to pull data for my reports, which slowed things down. I've been working through an online SQL course in the evenings and now write my own simple queries for weekly reports. I know I still have a lot to learn on joins and window functions, and it's something I'd keep building on in this role."*`,
+      },
+      {
+        heading: "How to choose and prepare yours",
+        body: `- **Start from real feedback.** Look at past performance reviews or ask a former colleague. A weakness someone else noticed is more convincing than one you invented.
+- **Check it against the job description.** If the weakness is listed as a key requirement, pick another one.
+- **Write the three parts as three sentences.** Weakness, what you're doing, recent proof.
+- **Say it out loud and time it.** Under a minute is the target. Don't apologize or over-explain.
+- **Prepare a second one.** Some interviewers ask for "three weaknesses" or follow up with "what else?"
+
+For other behavioral questions, use the [STAR method](/blog/star-method) to structure your examples. If you want to rehearse with feedback, LaunchCV's [interview prep](/features/interview-prep) generates likely questions for a specific job, including curveballs like this one, and scores your spoken or written answers.`,
+      },
+      {
+        heading: "Variations of the same question",
+        body: `You'll hear the same question in different forms. The structure stays the same:
+
+- **"What's an area you're working to improve?"** — identical; answer with your prepared weakness.
+- **"What would your manager say you need to work on?"** — use something a manager actually told you, and what you did next.
+- **"Tell me about a time you failed."** — this is a story question. Use STAR, and spend most of the answer on what you learned and changed.
+- **"What are your strengths and weaknesses?"** — give one strength with a short example, then your weakness answer.`,
+      },
+    ],
+    faqs: [
+      { q: "What is a good weakness to say in an interview?", a: "A real, specific, work-related weakness that isn't central to the job — such as delegating, presenting to large groups, or a learnable tool skill — plus what you're doing to improve it." },
+      { q: "Is it OK to say \"I'm a perfectionist\"?", a: "Only if you make it concrete and show how you manage it. Said on its own, it usually sounds rehearsed." },
+      { q: "How long should my answer be?", a: "About 45 to 60 seconds: one sentence on the weakness, one or two on what you're doing, and one recent example." },
+      { q: "Should I mention a weakness listed in the job description?", a: "No. Pick a weakness that doesn't affect the core requirements of the role." },
+    ],
+  },
+  {
+    slug: "volunteer-experience-on-resume",
+    coverImage: "/images/product/resume-builder.svg",
+    coverAlt: "A resume with a volunteer experience section listing an organization, role, dates and two achievement bullets.",
+    title: "How to Put Volunteer Experience on a Resume (With Examples)",
+    seoTitle: "How to Put Volunteer Experience on a Resume + Examples",
+    description:
+      "Where volunteer work belongs on a resume, how to format it like a job, when it should go in the main experience section, and examples for students, career changers and people returning to work.",
+    seoDescription:
+      "Where to put volunteer experience on a resume, how to format it, and when it belongs with paid jobs. Examples for students, career changers and returners.",
+    date: "2026-12-16",
+    readingTime: 4,
+    category: "Resume Tips",
+    tags: ["volunteer experience on resume", "volunteer work on resume", "how to list volunteer work", "resume sections", "resume with no experience"],
+    author: AUTHOR,
+    sections: [
+      {
+        heading: "The short answer: format it like a job",
+        body: `List volunteer work the same way you list a paid role: organization, your title, location, dates, and two or three bullets about what you did and achieved.
+
+**Volunteer Tutor** — Eastside Reading Program, Columbus, OH | Sept 2024 – Present
+- Tutor four middle-school students weekly in reading comprehension, using lesson plans I adapt to each student's level.
+- Trained three new volunteers on the program's tracking spreadsheet.
+
+Where it goes depends on how relevant it is. If it's directly related to the job, it can sit in your main experience section. If it isn't, put it in a separate "Volunteer Experience" section lower on the page.`,
+      },
+      {
+        heading: "Main experience section or separate section?",
+        body: `**Put it in your main "Experience" section when:**
+- It uses the same skills as the job you're applying for (bookkeeping for a nonprofit when you're applying for accounting roles).
+- You have little paid experience and it's your strongest evidence.
+- It fills a period when you weren't in paid work, such as a career break.
+
+If you do this, you can rename the section to "Relevant Experience" and add "(Volunteer)" after the title so there's no confusion: **Event Coordinator (Volunteer)**.
+
+**Use a separate "Volunteer Experience" section when:**
+- It's unrelated to the role but still shows something useful — leadership, commitment, community ties.
+- Your paid experience already fills the page.
+
+A separate section goes after experience and education. If space is tight, one line per role is enough.`,
+      },
+      {
+        heading: "How to write the bullets",
+        body: `Volunteer bullets follow the same rules as job bullets: start with an action verb, say what you did, and add a result or scale where you can.
+
+**Weak:** "Helped at food bank events."
+**Better:** "Coordinated a team of 12 volunteers for monthly food distribution, managing sign-ups and shift schedules."
+
+**Weak:** "Did social media for a charity."
+**Better:** "Ran the Instagram account for an animal rescue, posting adoption profiles three times a week and answering adoption inquiries."
+
+Use real numbers only — hours, people, events, items — and only ones you can explain if asked. If you need wording ideas, our list of [resume action verbs](/resume-action-verbs) groups them by skill.`,
+      },
+      {
+        heading: "Examples by situation",
+        body: `**Student or first job:** volunteer work can carry the resume. Put it in the main experience section and focus on responsibility and reliability.
+
+*Volunteer Camp Counselor — YMCA Summer Day Camp | June 2025 – August 2025*
+*- Supervised a group of 15 children aged 8–10 and led daily outdoor activities.*
+
+**Career changer:** pick volunteer work that uses the skills of your new field and list it first, under "Relevant Experience".
+
+*Volunteer Grant Writer — Riverside Arts Council | Jan 2025 – Present*
+*- Drafted two grant applications, including budgets and outcome reports, with the board treasurer.*
+
+**Returning after a break:** volunteer work during a break shows you stayed active. Put it in the timeline where the gap falls; our guide on [explaining a gap in your resume](/blog/explain-employment-gap-resume) covers how to word the break itself.
+
+*PTA Treasurer (Volunteer) — Lincoln Elementary | Sept 2023 – June 2025*
+*- Managed the association's budget and monthly reports to members.*`,
+      },
+      {
+        heading: "What to leave off",
+        body: `- **One-off or very old activities** that don't show a relevant skill — a single charity run from ten years ago doesn't need a line.
+- **Details that reveal more than you want to share.** Volunteer work for religious or political organizations is legal to include, but it's personal. If it's relevant, you can describe the role more generally ("community organization") — that's your choice.
+- **Inflated titles.** Use the title the organization would confirm. "Volunteer" is not a weakness; a title a reference can't back up is.`,
+      },
+      {
+        heading: "Does volunteer experience help with ATS?",
+        body: `Applicant tracking systems read volunteer work like any other section, as long as the layout is simple. Use a standard heading ("Volunteer Experience" or "Relevant Experience"), keep it in a single column, and don't put it in a table or text box. The skills and keywords in your volunteer bullets count toward matching the job description just like paid work does. To see how your file is parsed, run it through a [free ATS check](/free-ats-check).`,
+      },
+    ],
+    faqs: [
+      { q: "Does volunteer work count as work experience?", a: "Yes, if it's relevant. You can list it in your main experience section and mark the title as \"(Volunteer)\" so it's clear." },
+      { q: "Where does volunteer experience go on a resume?", a: "In the main experience section if it's relevant to the job, or in a separate \"Volunteer Experience\" section after experience and education if it isn't." },
+      { q: "Should I include volunteer work if I have plenty of paid experience?", a: "Only if it adds something your jobs don't show, such as leadership or a skill the role needs. Otherwise one short line or nothing is fine." },
+      { q: "How far back should volunteer experience go?", a: "Generally the same as jobs — the last 10 to 15 years, unless an older role is directly relevant." },
+    ],
+  },
 ];
 
 export { AUTHOR as QUEUE_AUTHOR };
