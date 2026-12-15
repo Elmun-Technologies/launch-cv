@@ -624,6 +624,199 @@ Use real numbers only — hours, people, events, items — and only ones you can
       { q: "How far back should volunteer experience go?", a: "Generally the same as jobs — the last 10 to 15 years, unless an older role is directly relevant." },
     ],
   },
+  {
+    slug: "salary-expectations-interview-answer",
+    coverImage: "/images/product/interview-prep.svg",
+    coverAlt: "An interview preparation screen with a researched salary range written as a short, confident answer.",
+    title: "How to Answer \"What Are Your Salary Expectations?\" (With Examples)",
+    seoTitle: "How to Answer \"What Are Your Salary Expectations?\"",
+    description:
+      "How to research a fair range, when to give a number and when to deflect, and word-for-word answers for interviews, application forms and recruiter screens.",
+    seoDescription:
+      "How to answer \"What are your salary expectations?\": research a range, example answers, what to write on forms, and mistakes that cost you money.",
+    date: "2026-12-17",
+    readingTime: 5,
+    category: "Interview Prep",
+    tags: ["salary expectations", "what are your salary expectations", "salary negotiation", "interview questions", "desired salary"],
+    author: AUTHOR,
+    sections: [
+      {
+        heading: "The short answer: give a researched range, then pivot back to the role",
+        body: `The safest answer for most candidates is a **range you've researched, anchored slightly above the number you actually want**, followed by a sentence that keeps the door open:
+
+> "Based on what I've seen for similar roles in this area, I'm looking for something in the $72,000 to $80,000 range. That depends on the full package, and I'm open to discussing it once we've both confirmed it's a good fit."
+
+That answer does three things. It shows you've done your homework, it gives the employer a real number so they can check it against their budget, and it signals that salary isn't the only thing you care about. The rest of this guide covers how to pick that range, when to hold back, and what to say in the trickier versions of the question.`,
+      },
+      {
+        heading: "Step 1: Find the real range before anyone asks",
+        body: `You can't answer well if you're guessing. Before the first screen, spend twenty minutes on this:
+
+- **Check the job posting.** A growing number of US states and cities require employers to publish a pay range. If the posting has one, your answer should sit inside it — usually in the upper half if you meet every requirement.
+- **Look up the role on salary sites** such as the Bureau of Labor Statistics Occupational Outlook Handbook, Glassdoor, Levels.fyi (for tech) or Indeed. Compare several sources; no single one is exact.
+- **Adjust for location and level.** A "marketing manager" in a large metro area and in a small town are different markets, and so are a team lead and an individual contributor with the same title.
+- **Ask people.** A former colleague or someone in a professional group will often tell you a range if you ask directly and politely.
+
+Write down three numbers: your **walk-away** (the lowest you'd accept), your **target**, and a **stretch** number. Your spoken range usually runs from about your target to your stretch, so a counteroffer still lands above your walk-away.`,
+      },
+      {
+        heading: "Example answers for common situations",
+        body: `**Early in a phone screen (you'd rather not commit yet):**
+
+> "I'd like to learn more about the responsibilities before I name a number. Could you share the range budgeted for this role? If it's in line with the market, I'm sure we can find something that works."
+
+This is a fair first move. If they push back and ask again, give your range — refusing twice can read as evasive.
+
+**When the posting already lists a range:**
+
+> "I saw the posted range of $65,000 to $78,000. Given my four years of direct experience with the systems you mentioned, I'd be looking at the upper part of that range."
+
+**When you're changing careers or entering the field:**
+
+> "I know I'm newer to this field, so I've looked at entry-level ranges for this area, which seem to be roughly $48,000 to $55,000. I'd be comfortable in that range, and I'm keen to grow into more."
+
+**When you're currently paid well above or below the market:**
+
+> "I'm targeting $90,000 to $100,000 for this role, based on the scope we've discussed."
+
+Notice that the last answer doesn't mention your current pay at all. Your expectations should be based on the new role, not your old paycheck.`,
+      },
+      {
+        heading: "\"Desired salary\" fields on application forms",
+        body: `Online applications often have a required "desired salary" box. A few practical rules:
+
+- **If the field accepts text**, write a range ("$70,000–$80,000") or "Negotiable, based on the full role." Some systems reject anything that isn't a number.
+- **If it must be a number**, enter your target, not your walk-away. A number you type is hard to raise later.
+- **Don't enter 0 or 999999.** Some applicant tracking systems use the field to filter candidates, and an odd value can knock you out of a search or look careless to the recruiter who reads it.
+
+Make sure the rest of the application is just as deliberate — a resume that matches the job description matters far more than the salary box. You can check how well yours matches with a [free ATS check](/free-ats-check).`,
+      },
+      {
+        heading: "Questions about your current or past salary",
+        body: `"What are you making now?" is a different question from "What do you expect?" Several US states and cities restrict employers from asking about salary history, but rules vary by location, so don't assume either way. Wherever you are, you can redirect politely:
+
+> "I'd rather focus on what this role is worth. Based on my research and the scope we've talked about, I'm looking for $X to $Y."
+
+If you do choose to share your current pay — for example, because it's already high and supports your ask — give the total package (base, bonus, benefits) so the number isn't understated.`,
+      },
+      {
+        heading: "Mistakes that cost candidates money",
+        body: `- **Naming your walk-away number.** Employers rarely offer above the number you say. Start from your target.
+- **A range that's too wide.** "$50,000 to $90,000" tells them nothing and invites the lowest figure. Keep the spread to about 10–15%.
+- **Apologizing or hedging.** "I don't know, maybe around 60, if that's okay?" undermines a number you researched. Say it once, calmly, then stop talking.
+- **Forgetting the full package.** Bonus, equity, retirement match, remote work and paid time off can be worth a lot. It's reasonable to say your range depends on them.
+- **Negotiating before there's an offer.** The salary question in an early interview is a fit check. Real negotiation happens after a written offer, when you have the most leverage.
+
+Salary usually comes up alongside other classic questions. It's worth preparing your answers to [\"Tell me about yourself\"](/blog/tell-me-about-yourself-answer) and [\"What is your greatest weakness?\"](/blog/greatest-weakness-interview-answer) at the same time, so the whole conversation feels practiced rather than scripted.`,
+      },
+    ],
+    faqs: [
+      { q: "Should I give a range or a single number for salary expectations?", a: "A range is usually better early on. Keep it narrow (about 10–15% wide) and set the bottom of the range at or near your target, not your minimum." },
+      { q: "Is it okay to not answer the salary expectations question?", a: "You can politely ask for the employer's range first. If they ask again, give your researched range; declining repeatedly can stall the process." },
+      { q: "What should I put for desired salary on an application?", a: "A range or \"negotiable\" if the field accepts text, otherwise your target number. Avoid placeholder values like 0 or 999999." },
+      { q: "Can I change my salary expectations later in the process?", a: "Yes, if the role turns out to be bigger than described — more responsibility, travel or a higher level. Explain what changed when you raise it." },
+    ],
+  },
+  {
+    slug: "education-on-resume",
+    coverImage: "/images/product/resume-templates.svg",
+    coverAlt: "A resume education section listing a degree, school, location and graduation year in a clean single-column layout.",
+    title: "How to List Education on a Resume (With Examples)",
+    seoTitle: "How to List Education on a Resume (With Examples)",
+    description:
+      "What to include in your resume education section, where to put it, and examples for degrees in progress, unfinished degrees, high school, GPA, honors and coursework.",
+    seoDescription:
+      "How to list education on a resume: the format, where the section goes, and examples for in-progress, unfinished and multiple degrees, GPA and honors.",
+    date: "2026-12-17",
+    readingTime: 5,
+    category: "Resume Tips",
+    tags: ["education on resume", "how to list education on a resume", "resume education section", "degree on resume", "gpa on resume"],
+    author: AUTHOR,
+    sections: [
+      {
+        heading: "The short answer: degree, school, location, year",
+        body: `For most people, each entry in the education section needs four things, in this order:
+
+**Bachelor of Science in Accounting**
+University of Arizona — Tucson, AZ | 2021
+
+That's it. Write the degree in full (or a standard abbreviation like "B.S." or "MBA"), the school's official name, the city and state, and the year you graduated. Everything else — GPA, honors, coursework, activities — is optional and only belongs if it strengthens your case for this particular job.`,
+      },
+      {
+        heading: "Where the education section goes",
+        body: `Placement depends on what your strongest selling point is:
+
+- **Below experience** if you have a few years of relevant work. Recruiters want to see what you've done first; your degree confirms the basics.
+- **Above experience** if you're a student, a recent graduate, or your degree is the main qualification for the role (for example, a new nurse, teacher or engineer).
+- **Above experience** also works when you've just finished a degree that supports a career change.
+
+Whichever you choose, use a plain heading — "Education" — so applicant tracking systems (ATS) recognize the section. Avoid creative headings like "Academic Journey", and keep the section in the main single column rather than a sidebar. Our [resume format guide](/resume-format) shows how the sections fit together.`,
+      },
+      {
+        heading: "Examples for common situations",
+        body: `**Degree in progress:**
+
+**B.A. in Psychology** (Expected May 2027)
+Ohio State University — Columbus, OH
+
+"Expected" tells the recruiter and the ATS that the degree isn't finished yet, without making it look incomplete.
+
+**Started but didn't finish:**
+
+**Coursework toward B.S. in Computer Science**
+Georgia State University — Atlanta, GA | 2019 – 2021
+*Completed 75 credits, including Data Structures and Databases.*
+
+Be accurate. Don't list a degree you didn't earn — degrees are one of the easiest things for employers to verify.
+
+**Multiple degrees:** list them in reverse chronological order, highest or most recent first:
+
+**MBA**, University of Texas at Austin | 2024
+**B.S. in Marketing**, Texas A&M University | 2019
+
+**High school only:** include it if it's your highest level of education:
+
+**High School Diploma**
+Roosevelt High School — Fresno, CA | 2023
+
+Once you have a college degree, you can usually drop high school entirely. A GED is listed the same way: "GED, State of California, 2022."`,
+      },
+      {
+        heading: "GPA, honors and relevant coursework",
+        body: `These extras help early in your career and fade in value after that.
+
+- **GPA:** include it if it's 3.5 or higher and you graduated in the last few years, or if the employer asks for it. Write it as "GPA: 3.7/4.0". Leave it off otherwise — no one penalizes you for not listing it.
+- **Honors:** Latin honors and the dean's list fit on one line: "*Magna cum laude; Dean's List, 6 semesters*".
+- **Relevant coursework:** useful when you have little work experience. List three to six courses that match the job description, not your entire transcript: "Relevant coursework: Financial Accounting, Auditing, Tax Accounting, Excel Modeling."
+- **Thesis or capstone:** one line with the title and, if it fits, a result — especially for research or technical roles.
+
+Keywords in coursework count toward matching the job description, so it's worth checking the posting's wording. A tool like the [job description keyword scanner](/tools/job-description-keyword-scanner) shows which terms the employer repeats.`,
+      },
+      {
+        heading: "Dates, certifications and older degrees",
+        body: `- **Dates:** the graduation year is enough. You don't need start dates for a completed degree, and you never need the day. Keep the format consistent with the rest of your resume — see our guide to [resume date format](/blog/resume-date-format).
+- **Graduated more than 15 years ago?** You can leave the year off. It's a common, accepted choice for experienced candidates.
+- **Certifications and licenses:** if you have several, give them their own section. One or two can sit at the bottom of education under a subheading. We cover the format in [how to list certifications on a resume](/blog/certifications-on-resume).
+- **Online courses and bootcamps:** list a bootcamp like a school ("Full-Stack Web Development Certificate, General Assembly, 2024"). Short online courses usually belong under certifications or skills, not education.`,
+      },
+      {
+        heading: "Quick checklist",
+        body: `- Degree, school, location and year on every entry.
+- Section headed simply "Education", in the main column.
+- Placed above experience only if you're a student, recent graduate or the degree is the key qualification.
+- GPA only if it's strong and recent.
+- Coursework limited to a handful of courses that match the job.
+- In-progress degrees marked "Expected [Month Year]".
+- Nothing listed that you didn't actually complete.`,
+      },
+    ],
+    faqs: [
+      { q: "Should education go before or after experience on a resume?", a: "After experience if you have relevant work history. Before experience if you're a student, a recent graduate, or the degree is the main requirement for the job." },
+      { q: "Should I put my GPA on my resume?", a: "Only if it's 3.5 or higher and you graduated recently, or the employer asks for it. Otherwise leave it off." },
+      { q: "How do I list a degree I haven't finished yet?", a: "Write the degree and school, then \"Expected\" with the month and year you plan to graduate, for example \"Expected May 2027\"." },
+      { q: "Do I need to include high school on my resume?", a: "Only if it's your highest level of education. Once you have a college degree, you can remove it." },
+    ],
+  },
 ];
 
 export { AUTHOR as QUEUE_AUTHOR };
