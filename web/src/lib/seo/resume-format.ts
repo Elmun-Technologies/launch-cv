@@ -194,7 +194,7 @@ export const FORMAT_SECTIONS: FormatSection[] = [
     ],
     figure: "templates",
     after: [
-      "Pick one on the [resume templates](/resume-templates) page, or start from a written example for your role and edit it with your own experience.",
+      "Pick one on the [resume templates](/resume-templates) page (or go straight to [ATS-friendly](/resume-templates/ats) or [simple](/resume-templates/simple) designs), or start from a written example for your role and edit it with your own experience.",
     ],
   },
 ];
