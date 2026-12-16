@@ -1,5 +1,17 @@
 # Holat (har ishdan keyin yangilanadi)
 
+## Qisman paywall: yuklashlar (2026-12-16, branch `claude/partial-download-paywall`)
+- Egasi tanlovi: bepul akkaunt faqat Classic shablonni PDF qilib yuklaydi; Modern/Minimal/Executive PDF va Word (.docx)
+  har qanday pullik rejada. Admin → Settings → Product → "Premium downloads" (default yoqilgan) bilan o'chiriladi.
+- Server: `lib/download-gate.ts` (qoida), `lib/download-access.ts` (reja tekshiruvi; brauzer navigatsiyasi → 303
+  `/pricing?download=1`, fetch → 402 `PREMIUM_DOWNLOAD`), `download_blocked` analytics eventi. Klient:
+  `components/app/download-lock.tsx` (`/api/downloads/access`, Word link, UpgradeDialog `kind="download"`), shablon
+  tugmalarida qulf belgisi. Cover letter .docx (packet orqali, u allaqachon pullik) va bepul letter sahifalari tegilmagan.
+- Saytdagi "FREE PDF" va "PDF yoki Word bepul" matnlari Classic bo'yicha moslashtirildi (templates, builder, pricing FAQ,
+  bosh sahifa, ai-info, llms.txt, resume example). `/resume-templates` title'i ("Free Resume Templates") saqlandi.
+- Tekshiruv: `npx tsx src/lib/download-gate.check.ts`; lokal Postgres bilan: bepul → classic 200, modern/docx 402/303;
+  grant qilingan reja → 200; kalit o'chiq → 200. UI skrinshot bilan tekshirilmagan (konteynerda brauzer yo'q).
+
 ## Aktivatsiya: ro'yxatdan o'tgandan keyingi yo'l (2026-11-25, `hetzner-migration`, b66830c)
 - Sabab: PostHog sessiya yozuvlari. 9 ta signupdan 4 tasi editorga yetmagan: dashboarddagi yon vositalarga
   chalg'ishgan, majburiy "qaysi rol?" qadamida chiqib ketishgan, namunadan boshlashda ikkinchi klik kerak bo'lgan.

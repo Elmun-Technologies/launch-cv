@@ -6,6 +6,8 @@ import Link from "next/link";
 import type { ResumeContent } from "@/types/resume";
 import { ResumePreview, type TemplateStyle } from "@/components/resume-preview";
 import { TEMPLATE_SPECS, TEMPLATE_STYLES, parseTemplate } from "@/lib/resume-templates";
+import { isFreeTemplate } from "@/lib/download-gate";
+import { DownloadUpgradeDialog, WordDownloadLink, useDownloadLock } from "@/components/app/download-lock";
 import { VoiceInput } from "@/components/voice-input";
 import { ExperienceReviewModal } from "@/components/experience-review-modal";
 import { shouldOfferSatisfactionSurvey } from "@/lib/satisfaction-survey";
@@ -15,7 +17,7 @@ import { KeywordPanel, ScoreCard } from "@/components/resume-score-panel";
 import { ScoreRing } from "@/components/ats-report-parts";
 import {
   Award, Loader2, Check, MessageSquare, Plus, ShieldCheck, Sparkles, Trash2, UploadCloud, X, Download,
-  Briefcase, GraduationCap, Wrench, ChevronRight, ChevronLeft, ChevronUp, ArrowLeft, GripVertical, MoreHorizontal,
+  Briefcase, GraduationCap, Wrench, ChevronRight, ChevronLeft, ChevronUp, ArrowLeft, GripVertical, MoreHorizontal, Lock,
 } from "lucide-react";
 
 function uid() { return crypto.randomUUID(); }
@@ -168,6 +170,8 @@ export function ResumeEditor({ resumeId, initialTitle, initialVertical, initialR
   const skillInputRef = useRef<HTMLInputElement | null>(null);
   // Remembered per resume in this browser; sent with every PDF export.
   const [template, setTemplateState] = useState<TemplateStyle>("classic");
+  const downloadLocked = useDownloadLock();
+  const [downloadPlansOpen, setDownloadPlansOpen] = useState(false);
   useEffect(() => {
     let saved: string | null = null;
     try {
@@ -326,6 +330,10 @@ export function ResumeEditor({ resumeId, initialTitle, initialVertical, initialR
   }, [showOverwrite]);
 
   function onPdfExportClick() {
+    if (downloadLocked && !isFreeTemplate(template)) {
+      setDownloadPlansOpen(true);
+      return;
+    }
     window.open(`/api/resumes/${resumeId}/pdf?template=${template}`, "_blank", "noopener,noreferrer");
     if (!shouldOfferSatisfactionSurvey()) return;
     if (surveyDelayRef.current != null) return;
@@ -1314,6 +1322,9 @@ export function ResumeEditor({ resumeId, initialTitle, initialVertical, initialR
                 }`}
               >
                 {TEMPLATE_SPECS[t].label}
+                {downloadLocked && !isFreeTemplate(t) ? (
+                  <Lock className="ml-1 inline h-3 w-3 align-[-1px]" aria-label="needs a plan to download" />
+                ) : null}
               </button>
             ))}
           </div>
@@ -1382,13 +1393,13 @@ export function ResumeEditor({ resumeId, initialTitle, initialVertical, initialR
 
           {/* Phones get Word and PDF in the bar at the bottom of the page instead. */}
           <div className="flex shrink-0 items-center gap-2 max-sm:hidden xl:justify-self-end">
-            <a
-              href={`/api/resumes/${resumeId}/docx`}
-              download
+            <WordDownloadLink
+              resumeId={resumeId}
+              location="editor_word_locked"
               className={`${pill} shrink-0 bg-[#f1eff8] text-[14px] text-[#121226] hover:bg-[#e4dfff]`}
             >
               <span><span className="sr-only">Download as </span>Word</span>
-            </a>
+            </WordDownloadLink>
             <button type="button" onClick={onPdfExportClick} className={`${btnDarkSm} shrink-0`}>
               <Download className="h-4 w-4" aria-hidden="true" /> <span><span className="sr-only">Download </span>PDF</span>
             </button>
@@ -1569,14 +1580,14 @@ export function ResumeEditor({ resumeId, initialTitle, initialVertical, initialR
               >
                 <UploadCloud className="h-4 w-4 text-[#5440e8]" aria-hidden="true" /> Import a resume
               </button>
-              <a
-                href={`/api/resumes/${resumeId}/docx`}
-                download
+              <WordDownloadLink
+                resumeId={resumeId}
+                location="editor_word_locked"
                 onClick={() => setMoreOpen(false)}
                 className="flex min-h-11 w-full items-center gap-2.5 rounded-[14px] px-3.5 text-[15px] font-semibold text-[#121226] hover:bg-[#f1eff8] focus-visible:rounded-[14px]!"
               >
                 <Download className="h-4 w-4 text-[#5440e8]" aria-hidden="true" /> Download Word
-              </a>
+              </WordDownloadLink>
               <nav aria-label="Resume tools" className="mt-1 border-t border-[#e2e0ea] pt-1">
                 <ul>
                   {tools.map((l) => (
@@ -1597,6 +1608,7 @@ export function ResumeEditor({ resumeId, initialTitle, initialVertical, initialR
       {renderOverwriteModal()}
 
       <ExperienceReviewModal open={surveyOpen} onClose={() => setSurveyOpen(false)} context={surveyContext} />
+      {downloadLocked ? <DownloadUpgradeDialog open={downloadPlansOpen} onClose={() => setDownloadPlansOpen(false)} location="editor_pdf_locked" /> : null}
     </div>
   );
 }

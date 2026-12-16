@@ -176,13 +176,13 @@ export function planMarketingBullets(
   ];
   // Every tool ships on every plan; plans differ by how long access lasts and the monthly limits.
   if (plan === "week") {
-    return [`${PASS_DAYS.week} days of full access`, ...usage, "Every AI tool and template", "No auto-renewal"];
+    return [`${PASS_DAYS.week} days of full access`, ...usage, "Every AI tool, template and Word download", "No auto-renewal"];
   }
   if (plan === "quarter") {
-    return [`${PASS_DAYS.quarter} days of full access, paid once`, ...usage, "Every AI tool and template", "No auto-renewal"];
+    return [`${PASS_DAYS.quarter} days of full access, paid once`, ...usage, "Every AI tool, template and Word download", "No auto-renewal"];
   }
-  if (plan === "lifetime") return [...usage, "Every AI tool and template", "Paid once, never renews"];
-  return [...usage, "Every AI tool and template", "Cancel anytime"];
+  if (plan === "lifetime") return [...usage, "Every AI tool, template and Word download", "Paid once, never renews"];
+  return [...usage, "Every AI tool, template and Word download", "Cancel anytime"];
 }
 
 /** Legacy single-price block — maps to Professional for old UI strings. */

@@ -5,11 +5,12 @@ import { parseResumeContent } from "@/lib/resume-json";
 import { resumeDocxBuffer } from "@/lib/docx/resume-docx";
 import { allowPdfUser } from "@/lib/rate-limit-presets";
 import { trackEvent } from "@/lib/analytics";
+import { downloadBlockedResponse } from "@/lib/download-access";
 
 type Ctx = { params: Promise<{ id: string }> };
 
 /** Word (.docx) download of a resume. Shares the PDF export rate limit. */
-export async function GET(_req: Request, ctx: Ctx) {
+export async function GET(req: Request, ctx: Ctx) {
   const session = await getSession();
   if (!session) return NextResponse.json({ error: "Unauthorized" }, { status: 401 });
   if (!(await allowPdfUser(session.sub))) {
@@ -18,6 +19,11 @@ export async function GET(_req: Request, ctx: Ctx) {
   const { id } = await ctx.params;
   const resume = await prisma.resume.findFirst({ where: { id, userId: session.sub } });
   if (!resume) return NextResponse.json({ error: "Not found" }, { status: 404 });
+  const blocked = await downloadBlockedResponse(req, session.sub, "docx");
+  if (blocked) {
+    await trackEvent("download_blocked", { userId: session.sub, meta: { resumeId: id, kind: "docx" } });
+    return blocked;
+  }
 
   const buffer = await resumeDocxBuffer(parseResumeContent(resume.content), { title: resume.title, regionMode: resume.regionMode });
   await trackEvent("docx_export", { userId: session.sub, meta: { resumeId: id } });

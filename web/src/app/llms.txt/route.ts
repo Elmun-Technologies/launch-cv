@@ -214,9 +214,9 @@ contact): ${baseUrl}/ai-info
 ## Pricing
 
 The ATS check and the free tools need no account. A free account includes the resume editor,
-all templates, PDF and Word export, the job tracker, and saving the free ATS report.
+PDF export in the Classic template, the job tracker, and saving the free ATS report.
 ${freeAllowanceSentence(planLimits.free)} Paid plans raise those
-monthly limits and include every AI tool (bullet rewrites, job description match, cover
+monthly limits and include the other templates, Word export and every AI tool (bullet rewrites, job description match, cover
 letters, interview prep).
 
 ${pricingTable}

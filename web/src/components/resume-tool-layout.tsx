@@ -2,6 +2,7 @@ import Link from "next/link";
 import type { ReactNode } from "react";
 import { siteFontVars } from "@/lib/site-fonts";
 import { ToolPdfButton } from "@/components/app/tools/tool-pdf-button";
+import { WordDownloadLink } from "@/components/app/download-lock";
 
 export type ResumeTool = "edit" | "jd" | "fit" | "packet" | "evidence" | "snapshots";
 
@@ -77,15 +78,15 @@ export function ResumeToolLayout({
           </nav>
 
           <div className="hidden shrink-0 items-center gap-2 sm:flex xl:justify-self-end">
-            <a
-              href={`/api/resumes/${resumeId}/docx`}
-              download
+            <WordDownloadLink
+              resumeId={resumeId}
+              location="tool_word_locked"
               className="inline-flex h-11 shrink-0 items-center justify-center rounded-full bg-[#f1eff8] px-4 text-[14px] font-semibold text-[#121226] hover:bg-[#e4dfff] max-lg:hidden"
             >
               <span>
                 <span className="sr-only">Download resume as </span>Word
               </span>
-            </a>
+            </WordDownloadLink>
             <ToolPdfButton resumeId={resumeId} />
           </div>
         </div>
