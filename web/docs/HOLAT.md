@@ -1,5 +1,25 @@
 # Holat (har ishdan keyin yangilanadi)
 
+## Shablon kategoriya sahifalari (2026-12-16, branch `claude/template-category-pages`, #106 ustida)
+- 8 ta yangi SEO sahifa `/resume-templates/[category]`: ats, simple, professional, modern, word, one-page, student,
+  executive. Kontent: `lib/seo/template-categories.ts` (GuidePage, FAQ + Breadcrumb JSON-LD, mos shablonlar previewi,
+  "Use X" CTA → `/register?next=/resume/new?template=X`). Student sahifasi uchun to'qima new-grad namunasi.
+- Kannibalizatsiya: "harvard resume template" blog post'ga (harvard-resume-template-vs-google-docs), "resume format"
+  `/resume-format`ga qoldirildi — ular uchun sahifa yo'q, faqat link.
+- Ulandi: sitemap (`/resume-templates/*` sana), footer (ATS, Word, Student), llms.txt, hub sahifada "Browse by style",
+  ATS vendor sahifalari va resume-format'dan ichki link. Kalit so'z hajmlari — uchinchi tomon taxmini (rankhero), GKP emas.
+
+## Shablonlar v2: 9 shablon + rang tanlash (2026-12-16, branch `claude/templates-v2`, #105 ustida)
+- Yangi: Professional (nom ostida qalin chiziq, sanalar o'ngda), Bold (rangli bosh band), Timeline (sanalar chap
+  ustunda), Harvard (serif, ta'lim birinchi), Compact (bir sahifaga sig'diradi). Hammasi bitta o'qish ustuni, oddiy
+  sarlavhalar — ATS o'qish tartibi pdftotext bilan tekshirildi.
+- Rang: Modern/Professional/Bold/Timeline'da 7 ta accent (`ACCENT_COLORS`), `lcv_accent_<id>` localStorage'da,
+  PDF/Word route'lariga `?template=&accent=` bilan uzatiladi. Word eksport ham shablonni oladi (font, rang, sarlavha,
+  o'ngdagi sanalar tab bilan; Timeline Word'da o'ngdagi sanaga aylanadi — jadval ishlatilmaydi).
+- Editor: pill tugmalar o'rniga gorizontal scroll bo'ladigan rasmli galereya (foydalanuvchining o'z matni bilan) +
+  rang doirachalari. Bepul — faqat Classic (download-gate o'zgarmagan). Tekshiruv: `resume-templates.check.ts`.
+  UI brauzerda ko'rilmagan (konteynerda Chromium yo'q); PDF'lar PNG'ga aylantirib ko'rildi.
+
 ## Qisman paywall: yuklashlar (2026-12-16, branch `claude/partial-download-paywall`)
 - Egasi tanlovi: bepul akkaunt faqat Classic shablonni PDF qilib yuklaydi; Modern/Minimal/Executive PDF va Word (.docx)
   har qanday pullik rejada. Admin → Settings → Product → "Premium downloads" (default yoqilgan) bilan o'chiriladi.

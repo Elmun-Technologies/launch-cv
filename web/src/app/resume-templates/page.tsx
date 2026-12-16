@@ -11,45 +11,27 @@ import { buildMarketingMetadata, DEFAULT_OG_IMAGE } from "@/lib/build-metadata";
 import { absoluteUrl, WEBSITE_ID } from "@/lib/site";
 import { getResumeExample } from "@/lib/resume-examples";
 import { exampleToContent } from "@/lib/example-to-content";
-import { TEMPLATE_SPECS, TEMPLATE_STYLES, type TemplateStyle } from "@/lib/resume-templates";
+import { TEMPLATE_ABOUT, TEMPLATE_SPECS, TEMPLATE_STYLES, type TemplateStyle } from "@/lib/resume-templates";
 import { entryPriceLabel } from "@/lib/monetization";
+import { TEMPLATE_CATEGORIES } from "@/lib/seo/template-categories";
 import type { ResumeContent } from "@/types/resume";
 
 export const metadata = buildMarketingMetadata({
-  title: "Free Resume Templates — ATS-Friendly, Download as PDF",
+  title: "Free Resume Templates — 9 ATS-Friendly Designs (PDF, Word)",
   description:
-    "Four ATS-friendly resume templates: Classic, Modern, Minimal and Executive. Single column, standard headings. Download the Classic template as a PDF free.",
+    "Nine ATS-friendly resume templates, from Classic and Harvard to Bold and Timeline, with accent colors. Live preview; download the Classic template as a PDF free.",
   pathname: "/resume-templates",
   image: DEFAULT_OG_IMAGE,
   keywords: ["resume templates", "free resume templates", "ATS resume template", "ATS friendly resume template", "simple resume template"],
 });
 
-const ABOUT: Record<TemplateStyle, { bestFor: string; note: string; stage: string; cta: string }> = {
-  classic: {
-    bestFor: "Any role, any industry",
-    note: "Uppercase section headings with a solid rule. The safe default when you don't know who reads it first.",
-    stage: "bg-[#e4dfff]",
-    cta: btnDark,
-  },
-  modern: {
-    bestFor: "Tech, product and marketing",
-    note: "Blue section headings and a light rule. A touch of color that still prints well in black and white.",
-    stage: "bg-[#5440e8]",
-    cta: btnPrimary,
-  },
-  minimal: {
-    bestFor: "Dense, experienced resumes",
-    note: "No rules, more white space. Lets a long work history breathe on one or two pages.",
-    stage: "bg-[#e4dfff]",
-    cta: btnDark,
-  },
-  executive: {
-    bestFor: "Senior, finance and legal roles",
-    note: "Serif type with a centered header. Formal without decoration.",
-    stage: "bg-[#111118]",
-    cta: btnDark,
-  },
-};
+/** Stage colour and button per card, alternating light and dark down the grid. */
+const STAGES = [
+  { stage: "bg-[#e4dfff]", cta: btnDark },
+  { stage: "bg-[#5440e8]", cta: btnPrimary },
+  { stage: "bg-[#111118]", cta: btnDark },
+] as const;
+const stageFor = (i: number) => STAGES[i % STAGES.length];
 
 const SAFE = [
   { t: "One column", d: "Parsers read left to right, top to bottom. Two-column layouts often get merged into one jumbled line." },
@@ -62,15 +44,19 @@ const SAFE = [
 const faqs = [
   {
     q: "Are these resume templates free?",
-    a: "The Classic template is. Create an account, build your resume and download it in Classic as a PDF at no cost. Modern, Minimal and Executive downloads, the Word file and AI help (bullet rewrites, job matching, cover letters) come with any paid plan, starting with a 7-day pass.",
+    a: "The Classic template is. Create an account, build your resume and download it in Classic as a PDF at no cost. Downloads in the other eight templates, the Word file and AI help (bullet rewrites, job matching, cover letters) come with any paid plan, starting with a 7-day pass.",
   },
   {
     q: "Which template is best for ATS?",
-    a: "All four are built the same way underneath: one column, standard headings and real text. Pick the one that suits your field; the content you put in it matters far more than the template.",
+    a: "All nine are built the same way underneath: one column, standard headings and real text. Pick the one that suits your field; the content you put in it matters far more than the template.",
   },
   {
     q: "Can I switch templates later?",
     a: "Yes. Your content is stored separately from the layout, so you can switch between templates in the editor at any time and the preview updates instantly.",
+  },
+  {
+    q: "Can I change the template color?",
+    a: "Yes, on Modern, Professional, Bold and Timeline. Pick navy, blue, teal, green, violet, burgundy or charcoal in the editor; the colors are dark enough to read on screen and still distinct when printed in black and white.",
   },
   {
     q: "Do the templates work for non-English names?",
@@ -148,7 +134,7 @@ export default function ResumeTemplatesPage() {
         <div className="flex flex-col justify-center lg:pr-8">
           <p className={labelCls}>/ Resume templates</p>
           <h1 className="mt-3.5 text-[40px] font-extrabold leading-[1.05] tracking-[-0.045em] sm:mt-5 sm:text-[52px] lg:text-[58px] lg:leading-[60px]">
-            Resume templates. <span className="text-[#7c7a94]">Four layouts, all readable by the software.</span>
+            Resume templates. <span className="text-[#7c7a94]">Nine designs, all readable by the software.</span>
           </h1>
           <p className="mt-4 text-[17px] leading-[1.6] text-[#4a4862] sm:mt-[22px] sm:text-[18px] sm:leading-7">
             One column, standard headings and real text, so applicant tracking systems can read it. Build yours with a live
@@ -169,7 +155,7 @@ export default function ResumeTemplatesPage() {
             FREE CLASSIC
           </p>
           {stageItems.length ? (
-            <TemplateStage items={stageItems} initial="modern">
+            <TemplateStage items={stageItems} initial="bold">
               <span className="lc-float absolute bottom-[22px] right-[22px] z-10 inline-flex items-center gap-2 rounded-full bg-[#111118] px-3.5 py-[9px] text-[13px] font-bold text-white sm:bottom-10 sm:right-8 sm:px-4 sm:py-2.5 sm:text-[14px]">
                 <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#c9c0ff" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
                   <path d="M12 3v12" />
@@ -189,7 +175,7 @@ export default function ResumeTemplatesPage() {
       {/* GRID */}
       <section className={`${container} pt-16 lg:pt-[130px]`}>
         <div className="lc-reveal flex flex-col justify-between gap-4 lg:flex-row lg:items-end lg:gap-12">
-          <SectionHead label="Pick one" title="Same content, four looks." muted="Switch any time." className="max-w-[760px]" />
+          <SectionHead label="Pick one" title="Same content, nine looks." muted="Switch any time, pick a color." className="max-w-[760px]" />
           <p className="max-w-[360px] text-[14px] leading-[22px] text-[#66647c] sm:text-[16px] sm:leading-[25px]">
             Sample content from our{" "}
             <Link href="/resume-examples/product-manager" className={inlineLink}>
@@ -199,9 +185,9 @@ export default function ResumeTemplatesPage() {
           </p>
         </div>
         <ul className="mt-5 grid gap-3 lg:mt-12 lg:grid-cols-2 lg:gap-5">
-          {TEMPLATE_STYLES.map((t) => (
+          {TEMPLATE_STYLES.map((t, i) => (
             <li key={t} id={t} className="lc-card lc-rise flex scroll-mt-6 flex-col rounded-[26px] p-2 lg:rounded-[30px] lg:p-3">
-              <div className={`relative h-[250px] overflow-hidden rounded-[20px] sm:h-[400px] lg:h-[470px] lg:rounded-[22px] ${ABOUT[t].stage}`}>
+              <div className={`relative h-[250px] overflow-hidden rounded-[20px] sm:h-[400px] lg:h-[470px] lg:rounded-[22px] ${stageFor(i).stage}`}>
                 <PaperPeek className="absolute bottom-0 left-1/2 top-6 w-[270px] -translate-x-1/2 rounded-t-[6px] shadow-[0_24px_48px_-20px_rgba(10,6,60,.45)] [--peek:0.42] sm:w-[340px] sm:[--peek:0.5] lg:top-10 lg:w-[420px] lg:[--peek:0.6]">
                   {content ? <ResumePreview content={content} template={t} /> : null}
                 </PaperPeek>
@@ -210,13 +196,13 @@ export default function ResumeTemplatesPage() {
               <div className="flex items-center justify-between gap-2.5 px-2.5 pb-2 pt-3.5 sm:hidden">
                 <div>
                   <h3 className="text-[20px] font-extrabold tracking-[-0.02em]">{TEMPLATE_SPECS[t].label}</h3>
-                  <p className="text-[13px] text-[#66647c]">{ABOUT[t].bestFor}</p>
+                  <p className="text-[13px] text-[#66647c]">{TEMPLATE_ABOUT[t].bestFor}</p>
                 </div>
                 <CtaLink
                   cta="use_template"
                   location={`resume_templates:${t}`}
                   href={startHref(t)}
-                  className={`${ABOUT[t].cta} flex-none !px-4 !py-[11px] !text-[14px]`}
+                  className={`${stageFor(i).cta} flex-none !px-4 !py-[11px] !text-[14px]`}
                 >
                   Use {TEMPLATE_SPECS[t].label}
                 </CtaLink>
@@ -224,14 +210,14 @@ export default function ResumeTemplatesPage() {
               <div className="hidden flex-1 flex-col px-2.5 pb-2 pt-3.5 sm:flex lg:px-4 lg:pb-2.5 lg:pt-5">
                 <div className="flex flex-wrap items-baseline justify-between gap-x-3 gap-y-0.5">
                   <h3 className="text-[20px] font-extrabold tracking-[-0.02em] lg:text-[26px]">{TEMPLATE_SPECS[t].label}</h3>
-                  <p className="text-[13px] text-[#66647c] lg:text-[14px]">Best for: {ABOUT[t].bestFor}</p>
+                  <p className="text-[13px] text-[#66647c] lg:text-[14px]">Best for: {TEMPLATE_ABOUT[t].bestFor}</p>
                 </div>
-                <p className="mt-1.5 flex-1 text-[14px] leading-[22px] text-[#4a4862] lg:mt-2 lg:text-[15px] lg:leading-6">{ABOUT[t].note}</p>
+                <p className="mt-1.5 flex-1 text-[14px] leading-[22px] text-[#4a4862] lg:mt-2 lg:text-[15px] lg:leading-6">{TEMPLATE_ABOUT[t].note}</p>
                 <CtaLink
                   cta="use_template"
                   location={`resume_templates:${t}`}
                   href={startHref(t)}
-                  className={`${ABOUT[t].cta} mt-4 self-start !px-[22px] !py-[13px] !text-[15px]`}
+                  className={`${stageFor(i).cta} mt-4 self-start !px-[22px] !py-[13px] !text-[15px]`}
                 >
                   Use {TEMPLATE_SPECS[t].label}
                 </CtaLink>
@@ -239,6 +225,26 @@ export default function ResumeTemplatesPage() {
             </li>
           ))}
         </ul>
+      </section>
+
+      {/* BY STYLE — links to the /resume-templates/[category] pages */}
+      <section className={`${container} pt-12 lg:pt-20`}>
+        <div className="lc-reveal">
+          <p className={labelCls}>/ Browse by style</p>
+          <ul className="mt-4 grid grid-cols-2 gap-2 sm:grid-cols-4 sm:gap-3">
+            {TEMPLATE_CATEGORIES.map((cat) => (
+              <li key={cat.slug}>
+                <Link
+                  href={`/resume-templates/${cat.slug}`}
+                  className="flex h-full min-h-14 items-center justify-between gap-2 rounded-[18px] bg-white px-4 py-3 text-[15px] font-bold text-[#121226] transition-colors hover:bg-[#e4dfff] sm:text-[16px]"
+                >
+                  {cat.crumb}
+                  <span aria-hidden="true" className="text-[#5440e8]">→</span>
+                </Link>
+              </li>
+            ))}
+          </ul>
+        </div>
       </section>
 
       {/* ATS-FRIENDLY (dark) */}

@@ -68,7 +68,7 @@ const TEMPLATE_EXAMPLES: { template: TemplateStyle; example: string }[] = [
 ];
 
 const RELATED: { href: string; t: string; d: string }[] = [
-  { href: "/resume-templates", t: "Resume templates", d: "Four one-column templates, free with a PDF export." },
+  { href: "/resume-templates", t: "Resume templates", d: "Nine one-column templates; the Classic PDF is free." },
   { href: "/resume-examples", t: "Resume examples", d: "Written examples by role, ready to edit with your own experience." },
   { href: "/free-ats-check", t: "Free ATS check", d: "See how a parser reads your file — no account needed." },
   { href: "/resume-keywords", t: "Resume keywords", d: "The skills and terms recruiters search for, by role." },

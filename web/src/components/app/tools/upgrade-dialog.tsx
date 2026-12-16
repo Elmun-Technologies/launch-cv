@@ -50,7 +50,7 @@ const COPY: Record<AiToolKind | "download" | "any", Copy> = {
     title: "Download every template and a Word file with any plan.",
     action: "Download this version",
     lead: "The Classic template PDF stays free. Other templates and Word come with every plan.",
-    points: ["All four templates as PDF", "Word (.docx) file to edit anywhere", "Every AI tool included"],
+    points: ["All 9 templates as PDF, in your color", "Word (.docx) file to edit anywhere", "Every AI tool included"],
   },
   any: {
     eyebrow: "AI TOOLS",

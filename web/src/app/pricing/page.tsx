@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { TEMPLATE_STYLES } from "@/lib/resume-templates";
 import type { ReactNode } from "react";
 import { SiteShell } from "@/components/site/site-shell";
 import { OfferBanner } from "@/components/offer-banner";
@@ -114,15 +115,15 @@ const limitRows = [
  */
 const toolRows: { l: string; free: boolean | "limit" }[] = [
   { l: "ATS check and score", free: true },
-  { l: "Resume editor and PDF export", free: true },
-  { l: "All 4 resume templates", free: true },
+  { l: "Resume editor and Classic PDF", free: true },
+  { l: `All ${TEMPLATE_STYLES.length} templates and Word file`, free: false },
   { l: "Job tracker, contacts and companies", free: true },
   { l: "Bullet rewrites", free: "limit" },
   { l: "Cover letters and interview prep", free: false },
   { l: "Email drafts", free: false },
 ];
 
-const FREE_BULLETS = ["ATS check and score", "Resume editor & PDF", "All 4 templates", "Job tracker"];
+const FREE_BULLETS = ["ATS check and score", "Resume editor & Classic PDF", "Live preview in every template", "Job tracker"];
 
 const UNLOCKS = [
   { t: "Bullet rewrites", d: "Duties into results." },

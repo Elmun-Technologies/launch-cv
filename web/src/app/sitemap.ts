@@ -8,6 +8,7 @@ import { ATS_VENDORS } from "@/lib/seo/ats-vendors";
 import { RESIGNATION_TEMPLATES } from "@/lib/seo/resignation-templates";
 import { COVER_SITUATIONS } from "@/lib/seo/cover-letter-situations";
 import { MOVED_POST_SLUGS } from "@/lib/seo/moved-posts";
+import { TEMPLATE_CATEGORIES } from "@/lib/seo/template-categories";
 
 /** Programmatic SEO pages added by later modules (keywords per role, ATS vendors). */
 const SEO_EXTRA_ROUTES: { path: string; priority: number; dateKey: string }[] = [
@@ -65,6 +66,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     page("/changelog", "weekly", 0.5),
     page("/ai-info", "monthly", 0.5),
     page("/resume-templates", "monthly", 0.8),
+    ...TEMPLATE_CATEGORIES.map((c) => page(`/resume-templates/${c.slug}`, "monthly", 0.8, "/resume-templates/*")),
     page("/resume-examples", "monthly", 0.8),
     ...RESUME_EXAMPLES.map((e) => page(`/resume-examples/${e.slug}`, "monthly", 0.8, e.variants?.length ? SAMPLES_DATE_KEY : "/resume-examples/*")),
     page("/cover-letter-examples", "monthly", 0.8),

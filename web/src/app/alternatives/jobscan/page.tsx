@@ -164,7 +164,7 @@ export default async function JobscanAlternativePage() {
             <h3 className="relative text-[24px] font-extrabold sm:text-[28px]">Pick LaunchCV if…</h3>
             <ul className="relative mt-4 flex list-disc flex-col gap-1.5 pl-5 text-[16px] leading-[26px] marker:text-[#c9c0ff]">
               <li>you want an ATS check with no account, before anything else</li>
-              <li>you want the builder, all 4 templates, PDF export and job tracker free with an account</li>
+              <li>you want the builder, a free Classic PDF and the job tracker with a free account</li>
               <li>
                 you&apos;d rather buy a {PUBLIC_PLANS.week.title} ({planPriceLabel("week")}, no auto-renewal) than subscribe
               </li>

@@ -1,102 +1,162 @@
-import { AlignmentType, BorderStyle, Document, LevelFormat, Packer, Paragraph, TextRun } from "docx";
+import { AlignmentType, BorderStyle, Document, LevelFormat, Packer, Paragraph, ShadingType, TabStopType, TextRun } from "docx";
 import type { ResumeContent } from "@/types/resume";
-import { pageSizeFor, sectionTitles } from "@/lib/resume-templates";
+import { pageSizeFor, parseTemplate, resolveTemplate, sectionOrder, sectionTitles, type SectionKey } from "@/lib/resume-templates";
 
 /**
  * Word export of a resume. One column, real headings, real bullet lists and
  * no tables or text boxes, so applicant tracking systems that ask for .docx
- * read it the same way they read the PDF. Same sections and order as the PDF.
+ * read it the same way they read the PDF. Same sections and order as the PDF,
+ * with the chosen template's font, accent, header and date placement (the
+ * Timeline template's left date column becomes right-aligned dates, since Word
+ * would need a table for it).
  */
 
 const FONT = "Calibri";
+const SERIF = "Cambria";
 const TWIP_PER_PT = 20;
 const MARGIN = 0.7 * 72 * TWIP_PER_PT; // 0.7 in
 
-const text = (t: string, opts: { bold?: boolean; size?: number; color?: string } = {}) =>
-  new TextRun({ text: t, font: FONT, bold: opts.bold, size: opts.size ?? 21, color: opts.color });
-
-function heading(title: string) {
-  return new Paragraph({
-    spacing: { before: 200, after: 80 },
-    border: { bottom: { style: BorderStyle.SINGLE, size: 6, color: "222222", space: 2 } },
-    children: [new TextRun({ text: title.toUpperCase(), font: FONT, bold: true, size: 21, characterSpacing: 10 })],
-  });
-}
+const text = (t: string, opts: { bold?: boolean; size?: number; color?: string; font?: string } = {}) =>
+  new TextRun({ text: t, font: opts.font ?? FONT, bold: opts.bold, size: opts.size ?? 21, color: opts.color });
 
 const line = (children: TextRun[], after = 40) => new Paragraph({ spacing: { after }, children });
-const bullet = (t: string) => new Paragraph({ numbering: { reference: "bullets", level: 0 }, spacing: { after: 30 }, children: [text(t)] });
+const bullet = (t: string, run: (t: string) => TextRun) =>
+  new Paragraph({ numbering: { reference: "bullets", level: 0 }, spacing: { after: 30 }, children: [run(t)] });
 const join = (parts: (string | undefined)[], sep: string) => parts.filter((p) => p && p.trim()).join(sep);
+const hex = (c: string) => c.replace("#", "").toUpperCase();
 
-export async function resumeDocxBuffer(c: ResumeContent, opts: { title: string; regionMode?: string }): Promise<Buffer> {
+export async function resumeDocxBuffer(
+  c: ResumeContent,
+  opts: { title: string; regionMode?: string; template?: string | null; accent?: string | null },
+): Promise<Buffer> {
+  const t = resolveTemplate(parseTemplate(opts.template), opts.accent);
   const titles = sectionTitles(opts.regionMode);
   const page = pageSizeFor(opts.regionMode);
+  const font = t.serif ? SERIF : FONT;
+  const size = t.compact ? 19 : 21;
+  const accent = hex(t.accent);
+  const band = t.header === "band";
+  const contentWidth = page.width * TWIP_PER_PT - 2 * MARGIN;
+  const run = (s: string, o: { bold?: boolean; size?: number; color?: string } = {}) => text(s, { size, font, ...o });
   const body: Paragraph[] = [];
 
-  body.push(new Paragraph({ spacing: { after: 40 }, children: [text(c.contact.fullName || "Name", { bold: true, size: 36 })] }));
-  if (c.headline) body.push(line([text(c.headline, { size: 23 })]));
+  const heading = (title: string) =>
+    new Paragraph({
+      spacing: { before: t.compact ? 140 : 200, after: 80 },
+      ...(t.rule ? { border: { bottom: { style: BorderStyle.SINGLE, size: 6, color: hex(t.rule), space: 2 } } } : {}),
+      children: [
+        new TextRun({
+          text: t.upper ? title.toUpperCase() : title,
+          font,
+          bold: true,
+          size: size + 2,
+          color: accent,
+          characterSpacing: t.upper ? 10 : undefined,
+        }),
+      ],
+    });
+
+  /** Title line with dates: on the next line (inline) or flush right via a right tab stop. */
+  const entryHead = (title: string, dates: string, sub: string | undefined, place: string | undefined) => {
+    if (t.dates === "inline") {
+      body.push(line([run(title, { bold: true })], 0));
+      const meta = join([sub, dates, place], " · ");
+      if (meta) body.push(line([run(meta, { color: "555555" })], 40));
+      return;
+    }
+    body.push(
+      new Paragraph({
+        spacing: { after: 0 },
+        tabStops: [{ type: TabStopType.RIGHT, position: contentWidth }],
+        children: [run(title, { bold: true }), ...(dates ? [run(`\t${dates}`, { color: "555555" })] : [])],
+      }),
+    );
+    const meta = join([sub, place], " · ");
+    if (meta) body.push(line([run(meta, { color: "555555" })], 40));
+  };
+
+  // Header
+  const align = t.centered ? AlignmentType.CENTER : AlignmentType.LEFT;
+  const headPara = (children: TextRun[], after: number, last = false) =>
+    new Paragraph({
+      alignment: align,
+      spacing: { after },
+      children,
+      ...(band ? { shading: { type: ShadingType.CLEAR, fill: accent, color: "auto" } } : {}),
+      ...(last && t.header === "rule" ? { border: { bottom: { style: BorderStyle.SINGLE, size: 18, color: accent, space: 6 } } } : {}),
+    });
+  const onHead = band ? "FFFFFF" : undefined;
+  const headLines: { runs: TextRun[]; after: number }[] = [
+    { runs: [run(c.contact.fullName || "Name", { bold: true, size: t.compact ? 32 : 36, color: band ? "FFFFFF" : accent })], after: 40 },
+  ];
+  if (c.headline) headLines.push({ runs: [run(c.headline, { size: size + 2, color: onHead })], after: 40 });
   const contact = join([c.contact.email, c.contact.phone, c.contact.location], " · ");
-  if (contact) body.push(line([text(contact)]));
+  if (contact) headLines.push({ runs: [run(contact, { color: onHead })], after: 40 });
   const links = join(c.contact.links ?? [], " · ");
-  if (links) body.push(line([text(links)]));
-
-  if (c.summary) {
-    body.push(heading(titles.summary));
-    body.push(line([text(c.summary)], 60));
-  }
-
-  if (c.experience.length > 0) {
-    body.push(heading(titles.experience));
-    for (const ex of c.experience) {
-      body.push(line([text(join([ex.role, ex.company], " — "), { bold: true })], 0));
-      const meta = join([join([ex.start, ex.end], " – "), ex.location], " · ");
-      if (meta) body.push(line([text(meta, { color: "555555" })], 40));
-      for (const b of ex.bullets) if (b.text.trim()) body.push(bullet(b.text.trim()));
-      body.push(new Paragraph({ spacing: { after: 60 }, children: [] }));
-    }
-  }
-
-  if (c.education.length > 0) {
-    body.push(heading(titles.education));
-    for (const ed of c.education) {
-      body.push(line([text(ed.school, { bold: true })], 0));
-      const meta = join([ed.degree, join([ed.start, ed.end], " – "), ed.gpa ? `GPA ${ed.gpa}` : undefined], " · ");
-      if (meta) body.push(line([text(meta, { color: "555555" })], 60));
-      for (const a of ed.achievements ?? []) if (a.trim()) body.push(bullet(a.trim()));
-    }
-  }
+  if (links) headLines.push({ runs: [run(links, { color: onHead })], after: 40 });
+  headLines.forEach((h, i) => body.push(headPara(h.runs, h.after, i === headLines.length - 1)));
 
   const certs = (c.certifications ?? []).filter((x) => x.name);
-  if (certs.length > 0) {
-    body.push(heading(titles.certifications));
-    for (const x of certs) {
-      const rest = join([x.issuer, x.date], ", ");
-      body.push(line([text(x.name, { bold: true }), ...(rest ? [text(` · ${rest}`)] : [])]));
-    }
-  }
-
   const achievements = (c.achievements ?? []).filter((x) => x.title);
-  if (achievements.length > 0) {
-    body.push(heading(titles.achievements));
-    for (const x of achievements) {
-      body.push(
-        line([
-          text(x.title, { bold: true }),
-          ...(x.date ? [text(` (${x.date})`)] : []),
-          ...(x.description ? [text(` — ${x.description}`)] : []),
-        ]),
-      );
-    }
-  }
 
-  if (c.skills.length > 0) {
-    body.push(heading(titles.skills));
-    body.push(line([text(c.skills.join(", "))]));
-  }
+  const write: Record<SectionKey, () => void> = {
+    summary: () => {
+      if (!c.summary) return;
+      body.push(heading(titles.summary));
+      body.push(line([run(c.summary)], 60));
+    },
+    experience: () => {
+      if (c.experience.length === 0) return;
+      body.push(heading(titles.experience));
+      for (const ex of c.experience) {
+        const inline = t.dates === "inline";
+        entryHead(
+          inline ? join([ex.role, ex.company], " — ") : ex.role || ex.company,
+          join([ex.start, ex.end], " – "),
+          inline ? undefined : ex.role ? ex.company : undefined,
+          ex.location,
+        );
+        for (const b of ex.bullets) if (b.text.trim()) body.push(bullet(b.text.trim(), (s) => run(s)));
+        body.push(new Paragraph({ spacing: { after: t.compact ? 30 : 60 }, children: [] }));
+      }
+    },
+    education: () => {
+      if (c.education.length === 0) return;
+      body.push(heading(titles.education));
+      for (const ed of c.education) {
+        entryHead(ed.school, join([ed.start, ed.end], " – "), join([ed.degree, ed.gpa ? `GPA ${ed.gpa}` : undefined], " · ") || undefined, undefined);
+        for (const a of ed.achievements ?? []) if (a.trim()) body.push(bullet(a.trim(), (s) => run(s)));
+      }
+    },
+    certifications: () => {
+      if (certs.length === 0) return;
+      body.push(heading(titles.certifications));
+      for (const x of certs) {
+        const rest = join([x.issuer, x.date], ", ");
+        body.push(line([run(x.name, { bold: true }), ...(rest ? [run(` · ${rest}`)] : [])]));
+      }
+    },
+    achievements: () => {
+      if (achievements.length === 0) return;
+      body.push(heading(titles.achievements));
+      for (const x of achievements) {
+        body.push(
+          line([run(x.title, { bold: true }), ...(x.date ? [run(` (${x.date})`)] : []), ...(x.description ? [run(` — ${x.description}`)] : [])]),
+        );
+      }
+    },
+    skills: () => {
+      if (c.skills.length === 0) return;
+      body.push(heading(titles.skills));
+      body.push(line([run(c.skills.join(", "))]));
+    },
+  };
+  for (const k of sectionOrder(t)) write[k]();
 
   const doc = new Document({
     title: opts.title,
     creator: c.contact.fullName || undefined,
-    styles: { default: { document: { run: { font: FONT, size: 21 } } } },
+    styles: { default: { document: { run: { font, size } } } },
     numbering: {
       config: [
         {
@@ -119,6 +179,7 @@ export async function resumeDocxBuffer(c: ResumeContent, opts: { title: string; 
   });
   return Packer.toBuffer(doc);
 }
+
 
 /**
  * Word file for a cover letter: the resume's contact header (so the pair looks
