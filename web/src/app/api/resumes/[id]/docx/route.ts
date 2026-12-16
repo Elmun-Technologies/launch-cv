@@ -6,6 +6,7 @@ import { resumeDocxBuffer } from "@/lib/docx/resume-docx";
 import { allowPdfUser } from "@/lib/rate-limit-presets";
 import { trackEvent } from "@/lib/analytics";
 import { downloadBlockedResponse } from "@/lib/download-access";
+import { parseAccent, parseTemplate } from "@/lib/resume-templates";
 
 type Ctx = { params: Promise<{ id: string }> };
 
@@ -25,8 +26,15 @@ export async function GET(req: Request, ctx: Ctx) {
     return blocked;
   }
 
-  const buffer = await resumeDocxBuffer(parseResumeContent(resume.content), { title: resume.title, regionMode: resume.regionMode });
-  await trackEvent("docx_export", { userId: session.sub, meta: { resumeId: id } });
+  const params = new URL(req.url).searchParams;
+  const template = parseTemplate(params.get("template"));
+  const buffer = await resumeDocxBuffer(parseResumeContent(resume.content), {
+    title: resume.title,
+    regionMode: resume.regionMode,
+    template,
+    accent: parseAccent(params.get("accent")),
+  });
+  await trackEvent("docx_export", { userId: session.sub, meta: { resumeId: id, template } });
   const filename = `${resume.title.replace(/[^\w\-]+/g, "_") || "resume"}.docx`;
   return new NextResponse(new Uint8Array(buffer), {
     status: 200,

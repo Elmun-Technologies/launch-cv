@@ -2,6 +2,7 @@
 
 import { useEffect, useState, type ReactNode } from "react";
 import { UpgradeDialog } from "@/components/app/tools/upgrade-dialog";
+import { designQuery, savedDesign } from "@/lib/resume-design-storage";
 
 /**
  * Premium downloads (lib/download-gate.ts) from the browser's side: whether this
@@ -41,12 +42,15 @@ export function WordDownloadLink({
   className,
   location,
   onClick,
+  query,
   children,
 }: {
   resumeId: string;
   className: string;
   location: string;
   onClick?: () => void;
+  /** Extra query string (template and accent) so the Word file matches the chosen design. */
+  query?: string;
   children: ReactNode;
 }) {
   const locked = useDownloadLock();
@@ -54,10 +58,15 @@ export function WordDownloadLink({
   return (
     <>
       <a
-        href={`/api/resumes/${resumeId}/docx`}
+        href={`/api/resumes/${resumeId}/docx${query ? `?${query}` : ""}`}
         download
         onClick={(e) => {
           onClick?.();
+          // Outside the editor, use the design last picked there (localStorage, read at click time).
+          if (query === undefined) {
+            const d = savedDesign(resumeId);
+            e.currentTarget.href = `/api/resumes/${resumeId}/docx?${designQuery(d.template, d.accent)}`;
+          }
           if (!locked) return;
           e.preventDefault();
           setOpen(true);

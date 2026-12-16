@@ -13,7 +13,7 @@ const FAQ = [
   },
   {
     q: "How do I download my resume as a PDF?",
-    a: "Open the resume and select PDF in the top bar. PDF export is free on every account, in all four templates.",
+    a: "Open the resume and select PDF in the top bar. The Classic template downloads free on every account; the other templates and the Word file come with any plan.",
   },
   {
     q: "What does Match to a job do?",

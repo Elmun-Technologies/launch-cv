@@ -1,12 +1,13 @@
 "use client";
 
-import { useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState, useSyncExternalStore, type ReactNode, type TextareaHTMLAttributes } from "react";
+import { useCallback, useDeferredValue, useEffect, useLayoutEffect, useMemo, useRef, useState, useSyncExternalStore, type ReactNode, type TextareaHTMLAttributes } from "react";
 import { ResendVerifyButton, VerifyEmailNotice, isVerifyEmailResponse } from "@/components/verify-email-notice";
 import Link from "next/link";
 import type { ResumeContent } from "@/types/resume";
 import { ResumePreview, type TemplateStyle } from "@/components/resume-preview";
-import { TEMPLATE_SPECS, TEMPLATE_STYLES, parseTemplate } from "@/lib/resume-templates";
+import { ACCENT_COLORS, TEMPLATE_ABOUT, TEMPLATE_SPECS, TEMPLATE_STYLES, parseAccent, parseTemplate } from "@/lib/resume-templates";
 import { isFreeTemplate } from "@/lib/download-gate";
+import { designQuery } from "@/lib/resume-design-storage";
 import { DownloadUpgradeDialog, WordDownloadLink, useDownloadLock } from "@/components/app/download-lock";
 import { VoiceInput } from "@/components/voice-input";
 import { ExperienceReviewModal } from "@/components/experience-review-modal";
@@ -180,6 +181,13 @@ export function ResumeEditor({ resumeId, initialTitle, initialVertical, initialR
       // storage unavailable
     }
     if (saved) setTemplateState(parseTemplate(saved));
+    let savedAccent: string | null = null;
+    try {
+      savedAccent = window.localStorage.getItem(`lcv_accent_${resumeId}`);
+    } catch {
+      // storage unavailable
+    }
+    setAccentState(parseAccent(savedAccent));
   }, [resumeId]);
   function setTemplate(t: TemplateStyle) {
     setTemplateState(t);
@@ -189,6 +197,20 @@ export function ResumeEditor({ resumeId, initialTitle, initialVertical, initialR
       // storage unavailable — the choice still applies for this session
     }
   }
+  // Accent color on templates that offer one; remembered like the template.
+  const [accent, setAccentState] = useState<string | null>(null);
+  function setAccent(a: string) {
+    setAccentState(a);
+    try {
+      window.localStorage.setItem(`lcv_accent_${resumeId}`, a);
+    } catch {
+      // storage unavailable
+    }
+  }
+  /** template=…&accent=… for the PDF and Word downloads, so the file matches the preview. */
+  const downloadQuery = designQuery(template, accent);
+  // Thumbnails re-render with every keystroke; let them lag behind typing.
+  const thumbContent = useDeferredValue(content);
   // Target job description, remembered per resume in this browser (like the template).
   const [jd, setJdState] = useState("");
   useEffect(() => {
@@ -334,7 +356,7 @@ export function ResumeEditor({ resumeId, initialTitle, initialVertical, initialR
       setDownloadPlansOpen(true);
       return;
     }
-    window.open(`/api/resumes/${resumeId}/pdf?template=${template}`, "_blank", "noopener,noreferrer");
+    window.open(`/api/resumes/${resumeId}/pdf?${downloadQuery}`, "_blank", "noopener,noreferrer");
     if (!shouldOfferSatisfactionSurvey()) return;
     if (surveyDelayRef.current != null) return;
     setSurveyContext("pdf_export");
@@ -1309,36 +1331,75 @@ export function ResumeEditor({ resumeId, initialTitle, initialVertical, initialR
       <div
         className={`${mobileView === "edit" ? "hidden xl:flex" : "flex"} mx-auto w-full max-w-[560px] flex-col gap-3 lg:col-start-2 xl:sticky xl:top-6 xl:col-start-auto xl:max-h-[calc(100vh-48px)] xl:max-w-none xl:overflow-y-auto xl:overscroll-contain xl:rounded-[22px] xl:p-1 xl:-m-1`}
       >
-        <div className="flex flex-wrap items-center justify-between gap-3">
-          <div role="group" aria-label="Template" className="flex gap-1 rounded-full bg-white p-1">
-            {TEMPLATE_STYLES.map((t) => (
-              <button
-                key={t}
-                type="button"
-                aria-pressed={template === t}
-                onClick={() => setTemplate(t)}
-                className={`min-h-10 rounded-full px-3 text-[13px] font-bold transition-colors sm:min-h-8 ${
-                  template === t ? "bg-[#111118] text-white" : "text-[#4a4862] hover:bg-[#f1eff8] hover:text-[#121226]"
-                }`}
-              >
-                {TEMPLATE_SPECS[t].label}
-                {downloadLocked && !isFreeTemplate(t) ? (
-                  <Lock className="ml-1 inline h-3 w-3 align-[-1px]" aria-label="needs a plan to download" />
-                ) : null}
-              </button>
-            ))}
+        <div className="rounded-[22px] bg-white p-3 sm:p-3.5">
+          <div className="flex items-center justify-between gap-3 px-0.5">
+            <p className="min-w-0 truncate text-[13px] text-[#66647c]">
+              <span className="font-bold text-[#121226]">{TEMPLATE_SPECS[template].label}</span>
+              <span className="max-sm:hidden"> · {TEMPLATE_ABOUT[template].bestFor}</span>
+            </p>
+            <span aria-hidden="true" className="hidden shrink-0 items-center gap-1.5 text-[13px] font-bold text-[#0b7a4f] xl:inline-flex">
+              {saving ? <Loader2 className="h-3.5 w-3.5 text-[#5440e8] motion-safe:animate-spin" /> : <Check className="h-3.5 w-3.5" strokeWidth={2.6} />}
+              <span className={saving ? "text-[#3a2bb8]" : error ? "text-[#a3222a]" : ""}>{saveLabel}</span>
+            </span>
           </div>
-          <span aria-hidden="true" className="hidden items-center gap-1.5 text-[13px] font-bold text-[#0b7a4f] xl:inline-flex">
-            {saving ? <Loader2 className="h-3.5 w-3.5 text-[#5440e8] motion-safe:animate-spin" /> : <Check className="h-3.5 w-3.5" strokeWidth={2.6} />}
-            <span className={saving ? "text-[#3a2bb8]" : error ? "text-[#a3222a]" : ""}>{saveLabel}</span>
-          </span>
+          {/* Scrolls sideways on narrow screens, so any number of templates fits. */}
+          <div role="radiogroup" aria-label="Template" className="-mx-1 mt-2.5 flex snap-x gap-2 overflow-x-auto px-1 pb-1.5 [scrollbar-width:thin]">
+            {TEMPLATE_STYLES.map((t) => {
+              const on = template === t;
+              const locked = downloadLocked && !isFreeTemplate(t);
+              return (
+                <button
+                  key={t}
+                  type="button"
+                  role="radio"
+                  aria-checked={on}
+                  onClick={() => setTemplate(t)}
+                  className="group w-[76px] shrink-0 snap-start text-left sm:w-[84px]"
+                >
+                  <span
+                    aria-hidden="true"
+                    className={`pointer-events-none block overflow-hidden rounded-[6px] transition-shadow ${
+                      on ? "ring-2 ring-[#5440e8] ring-offset-2" : "ring-1 ring-[#e2e0ea] group-hover:ring-[#c9c0ff]"
+                    }`}
+                  >
+                    <ResumePreview content={thumbContent} regionMode={regionMode} template={t} accent={accent} />
+                  </span>
+                  <span className={`mt-1.5 flex items-center gap-1 text-[12px] font-bold ${on ? "text-[#121226]" : "text-[#4a4862]"}`}>
+                    {TEMPLATE_SPECS[t].label}
+                    {locked ? <Lock className="h-3 w-3 text-[#66647c]" aria-label="needs a plan to download" /> : null}
+                  </span>
+                </button>
+              );
+            })}
+          </div>
+          {TEMPLATE_SPECS[template].colorable ? (
+            <div role="radiogroup" aria-label="Accent color" className="mt-1.5 flex flex-wrap items-center gap-2 px-0.5">
+              <span className="mr-1 text-[12px] font-bold text-[#66647c]">Color</span>
+              {ACCENT_COLORS.map((a) => {
+                const on = (accent ?? "") === a.key || (!accent && a.hex === TEMPLATE_SPECS[template].accent.toUpperCase());
+                return (
+                  <button
+                    key={a.key}
+                    type="button"
+                    role="radio"
+                    aria-checked={on}
+                    aria-label={a.label}
+                    title={a.label}
+                    onClick={() => setAccent(a.key)}
+                    className={`h-8 w-8 rounded-full transition-shadow sm:h-7 sm:w-7 ${on ? "ring-2 ring-[#121226] ring-offset-2" : "ring-1 ring-black/10 hover:ring-[#121226]/40"}`}
+                    style={{ background: a.hex }}
+                  />
+                );
+              })}
+            </div>
+          ) : null}
         </div>
 
         {isXl ? renderScorePanels("") : null}
 
         <div id="resume-preview" className="scroll-mt-4 rounded-[28px] bg-[#c9c0ff] p-4 sm:p-6">
           <div className="lc-float rounded-[6px]">
-            <ResumePreview content={content} regionMode={regionMode} title={title} template={template} />
+            <ResumePreview content={content} regionMode={regionMode} title={title} template={template} accent={accent} />
           </div>
         </div>
       </div>
@@ -1396,6 +1457,7 @@ export function ResumeEditor({ resumeId, initialTitle, initialVertical, initialR
             <WordDownloadLink
               resumeId={resumeId}
               location="editor_word_locked"
+              query={downloadQuery}
               className={`${pill} shrink-0 bg-[#f1eff8] text-[14px] text-[#121226] hover:bg-[#e4dfff]`}
             >
               <span><span className="sr-only">Download as </span>Word</span>
@@ -1583,6 +1645,7 @@ export function ResumeEditor({ resumeId, initialTitle, initialVertical, initialR
               <WordDownloadLink
                 resumeId={resumeId}
                 location="editor_word_locked"
+                query={downloadQuery}
                 onClick={() => setMoreOpen(false)}
                 className="flex min-h-11 w-full items-center gap-2.5 rounded-[14px] px-3.5 text-[15px] font-semibold text-[#121226] hover:bg-[#f1eff8] focus-visible:rounded-[14px]!"
               >

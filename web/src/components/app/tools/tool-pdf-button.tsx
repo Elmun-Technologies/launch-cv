@@ -3,23 +3,19 @@
 import { useState } from "react";
 import { isFreeTemplate } from "@/lib/download-gate";
 import { DownloadUpgradeDialog, useDownloadLock } from "@/components/app/download-lock";
+import { designQuery, savedDesign } from "@/lib/resume-design-storage";
 
-/** "PDF" download in the tool header. Uses the template last picked in the editor (stored per resume). */
+/** "PDF" download in the tool header. Uses the template and color last picked in the editor (stored per resume). */
 export function ToolPdfButton({ resumeId }: { resumeId: string }) {
   const locked = useDownloadLock();
   const [open, setOpen] = useState(false);
   function download() {
-    let template = "classic";
-    try {
-      template = window.localStorage.getItem(`lcv_tpl_${resumeId}`) || "classic";
-    } catch {
-      /* storage blocked — the server falls back to the default template */
-    }
+    const { template, accent } = savedDesign(resumeId);
     if (locked && !isFreeTemplate(template)) {
       setOpen(true);
       return;
     }
-    window.open(`/api/resumes/${resumeId}/pdf?template=${encodeURIComponent(template)}`, "_blank", "noopener,noreferrer");
+    window.open(`/api/resumes/${resumeId}/pdf?${designQuery(template, accent)}`, "_blank", "noopener,noreferrer");
   }
   return (
     <>

@@ -27,7 +27,7 @@ const FEATURE_PAGES: { title: string; path: string; summary: string }[] = [
   {
     title: "AI Resume Builder",
     path: "/features/resume-builder",
-    summary: "Build an ATS-friendly resume with 4 templates, AI bullet rewrites, PDF and Word export, and a live preview that matches the PDF.",
+    summary: "Build an ATS-friendly resume with 9 templates, AI bullet rewrites, PDF and Word export, and a live preview that matches the PDF.",
   },
   {
     title: "JD Alignment Match",
@@ -70,7 +70,7 @@ const USE_CASE_PAGES: { title: string; path: string; summary: string }[] = [
   {
     title: "Resume templates",
     path: "/resume-templates",
-    summary: "Four ATS-friendly resume templates (Classic, Modern, Minimal, Executive): single column, standard headings, real text, PDF export.",
+    summary: "Nine ATS-friendly resume templates (Classic, Modern, Professional, Bold, Timeline, Harvard, Executive, Minimal, Compact): single column, standard headings, real text, accent colors, PDF and Word export.",
   },
   {
     title: "Resume examples",
@@ -183,7 +183,7 @@ contact): ${baseUrl}/ai-info
 - **ATS Resume Checker** (free, no account): a 0–100 score, what parsing software reads from
   the resume, and a fix for each issue. Rule-based signals (sections, dates, bullets,
   columns, contact details) are computed without AI and given to the AI as ground truth.
-- **Resume Builder**: 4 ATS-friendly templates (Classic, Modern, Minimal, Executive), AI bullet
+- **Resume Builder**: 9 ATS-friendly templates (Classic, Modern, Professional, Bold, Timeline, Harvard, Executive, Minimal, Compact), AI bullet
   rewrites, PDF and Word export; the preview matches the PDF.
 - **Job Description Match**: paste a job posting to get a match score, covered keywords,
   missing skills and rewrites for that job.

@@ -82,11 +82,11 @@ const f: FeaturePageData = {
     { t: "Start or import", d: "Begin with a blank resume, upload a PDF or DOCX, or paste your LinkedIn profile text." },
     { t: "Fill each section", d: "Contact, summary, experience, education, skills, certifications and achievements — with a live preview." },
     { t: "Rewrite with AI", d: "Turn duty-style bullets into results. You review every suggestion before it's applied." },
-    { t: "Pick a template and export", d: "Choose Classic, Modern, Minimal or Executive and download a PDF, or a Word file when a posting asks for .docx." },
+    { t: "Pick a template and export", d: "Choose one of nine templates and an accent color, then download a PDF, or a Word file when a posting asks for .docx." },
   ],
   gets: [
     { t: "Live preview", d: "The preview is the same layout as the PDF, so what you see is what recruiters get." },
-    { t: "4 templates", d: "All one column with standard headings — the layout ATS parsers read reliably." },
+    { t: "9 templates", d: "All one column with standard headings — the layout ATS parsers read reliably." },
     { t: "AI bullet rewrites", d: "Lead with the outcome, keep the facts. Accept, edit or ignore each one." },
     { t: "Import", d: "Bring in an existing resume file or your LinkedIn profile text instead of retyping it." },
     { t: "Versions", d: "Save snapshots and restore an earlier version at any time." },
@@ -100,7 +100,7 @@ const f: FeaturePageData = {
   faqs: [
     {
       q: "Are LaunchCV templates ATS-friendly?",
-      a: "Yes. All four templates are one column with plain-text headings and no tables, icons or text boxes, which are the things that most often break parsing.",
+      a: "Yes. All nine templates are one column with plain-text headings and no tables, icons or text boxes, which are the things that most often break parsing.",
     },
     {
       q: "Can I import my existing resume?",

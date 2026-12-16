@@ -67,9 +67,9 @@ const FEATURED_ROLES = [
 
 const TEMPLATE_EXAMPLES: { template: TemplateStyle; example: string }[] = [
   { template: "classic", example: "software-engineer" },
-  { template: "modern", example: "product-manager" },
-  { template: "minimal", example: "marketing-manager" },
-  { template: "executive", example: "financial-analyst" },
+  { template: "bold", example: "marketing-manager" },
+  { template: "timeline", example: "product-manager" },
+  { template: "harvard", example: "financial-analyst" },
 ];
 
 const BUILD_HREF = `/register?next=${encodeURIComponent("/resume/new")}`;
@@ -519,7 +519,7 @@ export default async function Home() {
         <div className="lc-reveal mx-auto max-w-[980px] sm:text-center">
           <p className={label}>/ Templates</p>
           <h2 className="lc-h2 mt-3.5 sm:mt-5">
-            Four templates. <span>Every one readable by the software.</span>
+            Nine templates. <span>Every one readable by the software.</span>
           </h2>
           <p className="mx-auto mt-5 max-w-[600px] text-[17px] leading-7 text-[#4a4862] sm:text-[18px]">
             Build with a live preview, switch templates any time, and download the Classic template as a PDF free.

@@ -1,5 +1,16 @@
 # Holat (har ishdan keyin yangilanadi)
 
+## Shablonlar v2: 9 shablon + rang tanlash (2026-12-16, branch `claude/templates-v2`, #105 ustida)
+- Yangi: Professional (nom ostida qalin chiziq, sanalar o'ngda), Bold (rangli bosh band), Timeline (sanalar chap
+  ustunda), Harvard (serif, ta'lim birinchi), Compact (bir sahifaga sig'diradi). Hammasi bitta o'qish ustuni, oddiy
+  sarlavhalar — ATS o'qish tartibi pdftotext bilan tekshirildi.
+- Rang: Modern/Professional/Bold/Timeline'da 7 ta accent (`ACCENT_COLORS`), `lcv_accent_<id>` localStorage'da,
+  PDF/Word route'lariga `?template=&accent=` bilan uzatiladi. Word eksport ham shablonni oladi (font, rang, sarlavha,
+  o'ngdagi sanalar tab bilan; Timeline Word'da o'ngdagi sanaga aylanadi — jadval ishlatilmaydi).
+- Editor: pill tugmalar o'rniga gorizontal scroll bo'ladigan rasmli galereya (foydalanuvchining o'z matni bilan) +
+  rang doirachalari. Bepul — faqat Classic (download-gate o'zgarmagan). Tekshiruv: `resume-templates.check.ts`.
+  UI brauzerda ko'rilmagan (konteynerda Chromium yo'q); PDF'lar PNG'ga aylantirib ko'rildi.
+
 ## Qisman paywall: yuklashlar (2026-12-16, branch `claude/partial-download-paywall`)
 - Egasi tanlovi: bepul akkaunt faqat Classic shablonni PDF qilib yuklaydi; Modern/Minimal/Executive PDF va Word (.docx)
   har qanday pullik rejada. Admin → Settings → Product → "Premium downloads" (default yoqilgan) bilan o'chiriladi.

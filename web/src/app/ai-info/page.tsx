@@ -39,7 +39,7 @@ const FEATURES = [
   {
     href: "/features/resume-builder",
     name: "Resume builder",
-    d: `${TEMPLATE_STYLES.length} ATS-friendly templates (Classic, Modern, Minimal, Executive), AI bullet rewrites, PDF and Word export; the preview matches the PDF.`,
+    d: `${TEMPLATE_STYLES.length} ATS-friendly templates (Classic, Modern, Professional, Bold, Timeline, Harvard, Executive, Minimal, Compact) with a choice of accent colors, AI bullet rewrites, PDF and Word export; the preview matches the PDF.`,
   },
   {
     href: "/features/jd-alignment",

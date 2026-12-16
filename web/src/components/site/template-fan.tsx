@@ -7,7 +7,7 @@ import { PaperPeek } from "@/components/site/paper-peek";
 type Item = { key: string; label: string; node: ReactNode };
 
 /**
- * The four real templates (rendered by the editor's own preview component),
+ * Four of the real templates (rendered by the editor's own preview component),
  * fanned out like papers on a desk. The switcher lifts one to the front.
  */
 export function TemplateFan({ items }: { items: Item[] }) {
