@@ -13,6 +13,7 @@ import { getResumeExample } from "@/lib/resume-examples";
 import { exampleToContent } from "@/lib/example-to-content";
 import { TEMPLATE_ABOUT, TEMPLATE_SPECS, TEMPLATE_STYLES, type TemplateStyle } from "@/lib/resume-templates";
 import { entryPriceLabel } from "@/lib/monetization";
+import { TEMPLATE_CATEGORIES } from "@/lib/seo/template-categories";
 import type { ResumeContent } from "@/types/resume";
 
 export const metadata = buildMarketingMetadata({
@@ -224,6 +225,26 @@ export default function ResumeTemplatesPage() {
             </li>
           ))}
         </ul>
+      </section>
+
+      {/* BY STYLE — links to the /resume-templates/[category] pages */}
+      <section className={`${container} pt-12 lg:pt-20`}>
+        <div className="lc-reveal">
+          <p className={labelCls}>/ Browse by style</p>
+          <ul className="mt-4 grid grid-cols-2 gap-2 sm:grid-cols-4 sm:gap-3">
+            {TEMPLATE_CATEGORIES.map((cat) => (
+              <li key={cat.slug}>
+                <Link
+                  href={`/resume-templates/${cat.slug}`}
+                  className="flex h-full min-h-14 items-center justify-between gap-2 rounded-[18px] bg-white px-4 py-3 text-[15px] font-bold text-[#121226] transition-colors hover:bg-[#e4dfff] sm:text-[16px]"
+                >
+                  {cat.crumb}
+                  <span aria-hidden="true" className="text-[#5440e8]">→</span>
+                </Link>
+              </li>
+            ))}
+          </ul>
+        </div>
       </section>
 
       {/* ATS-FRIENDLY (dark) */}

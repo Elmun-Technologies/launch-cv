@@ -73,6 +73,11 @@ const USE_CASE_PAGES: { title: string; path: string; summary: string }[] = [
     summary: "Nine ATS-friendly resume templates (Classic, Modern, Professional, Bold, Timeline, Harvard, Executive, Minimal, Compact): single column, standard headings, real text, accent colors, PDF and Word export.",
   },
   {
+    title: "Resume templates by style",
+    path: "/resume-templates/ats",
+    summary: "Template pages by intent: ATS-friendly, simple, professional, modern, Word (.docx), one-page, student and entry-level, executive. Each shows the templates that fit, with advice and an FAQ.",
+  },
+  {
     title: "Resume examples",
     path: "/resume-examples",
     summary: "Resume examples by job, each with summary and bullet examples, role keywords, ATS tips and an FAQ.",

@@ -19,6 +19,9 @@ const COLUMNS = [
     title: "Resources",
     links: [
       { href: "/resume-templates", label: "Resume templates" },
+      { href: "/resume-templates/ats", label: "ATS resume templates" },
+      { href: "/resume-templates/word", label: "Resume templates for Word" },
+      { href: "/resume-templates/student", label: "Student resume templates" },
       { href: "/resume-examples", label: "Resume examples" },
       { href: "/cover-letter-examples", label: "Cover letter examples" },
       { href: "/cover-letter-template", label: "Cover letter template" },

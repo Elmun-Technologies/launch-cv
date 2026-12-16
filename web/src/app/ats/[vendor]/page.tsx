@@ -178,6 +178,10 @@ export default async function AtsVendorPage({ params }: { params: Promise<Params
               <Link href="/resume-keywords" className={inlineLink}>
                 keywords for your job
               </Link>
+              . Starting fresh? Use one of our{" "}
+              <Link href="/resume-templates/ats" className={inlineLink}>
+                ATS resume templates
+              </Link>
               .
             </>
           }
