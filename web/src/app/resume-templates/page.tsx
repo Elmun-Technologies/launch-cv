@@ -18,7 +18,7 @@ import type { ResumeContent } from "@/types/resume";
 export const metadata = buildMarketingMetadata({
   title: "Free Resume Templates — ATS-Friendly, Download as PDF",
   description:
-    "Four ATS-friendly resume templates: Classic, Modern, Minimal and Executive. Single column, standard headings. Download as PDF or Word, free.",
+    "Four ATS-friendly resume templates: Classic, Modern, Minimal and Executive. Single column, standard headings. Download the Classic template as a PDF free.",
   pathname: "/resume-templates",
   image: DEFAULT_OG_IMAGE,
   keywords: ["resume templates", "free resume templates", "ATS resume template", "ATS friendly resume template", "simple resume template"],
@@ -62,7 +62,7 @@ const SAFE = [
 const faqs = [
   {
     q: "Are these resume templates free?",
-    a: "Yes. Create an account, build your resume in any of the four templates and download it as a PDF at no cost. AI help — rewriting bullets, matching your resume to a job post, cover letters — is on paid plans.",
+    a: "The Classic template is. Create an account, build your resume and download it in Classic as a PDF at no cost. Modern, Minimal and Executive downloads, the Word file and AI help (bullet rewrites, job matching, cover letters) come with any paid plan, starting with a 7-day pass.",
   },
   {
     q: "Which template is best for ATS?",
@@ -78,7 +78,7 @@ const faqs = [
   },
   {
     q: "Can I download in Word format?",
-    a: "Yes. The editor downloads your resume as a PDF or as a Word (.docx) file. The Word file keeps a plain one-column layout with standard headings, so it's safe to upload when a posting asks for .docx; send the PDF otherwise.",
+    a: "Yes, on any paid plan. The editor downloads your resume as a PDF or as a Word (.docx) file. The Word file keeps a plain one-column layout with standard headings, so it's safe to upload when a posting asks for .docx; send the PDF otherwise.",
   },
 ];
 
@@ -152,7 +152,7 @@ export default function ResumeTemplatesPage() {
           </h1>
           <p className="mt-4 text-[17px] leading-[1.6] text-[#4a4862] sm:mt-[22px] sm:text-[18px] sm:leading-7">
             One column, standard headings and real text, so applicant tracking systems can read it. Build yours with a live
-            preview and download a PDF or Word file free — the preview is exactly what you get.
+            preview and download the Classic template as a PDF free — the preview is exactly what you get.
           </p>
           <div className="mt-5 flex flex-col gap-2.5 sm:mt-[30px] sm:flex-row">
             <CtaLink cta="build_resume" location="resume_templates_hero" href={BUILD_HREF} className={btnPrimary}>
@@ -166,7 +166,7 @@ export default function ResumeTemplatesPage() {
 
         <div className="relative h-[440px] overflow-hidden rounded-[28px] bg-[#5440e8] sm:h-[600px] lg:h-[700px] lg:rounded-[36px]">
           <p aria-hidden="true" className="lc-poster absolute left-[18px] top-4 m-0 text-[44px] leading-[44px] text-[#6a58ee] sm:left-8 sm:top-[30px] sm:text-[72px] sm:leading-[72px] lg:text-[92px] lg:leading-[92px]">
-            FREE PDF
+            FREE CLASSIC
           </p>
           {stageItems.length ? (
             <TemplateStage items={stageItems} initial="modern">

@@ -49,7 +49,7 @@ const stage = (
       </ul>
     </div>
     <span className="lc-poster absolute bottom-6 left-6 -rotate-[5deg] rounded-full bg-[#ff7a33] px-[15px] py-[9px] text-[12px] text-[#111118] lg:bottom-10 lg:left-10 lg:text-[13px]">
-      FREE PDF
+      CLASSIC PDF FREE
     </span>
   </Stage>
 );
@@ -95,7 +95,7 @@ const f: FeaturePageData = {
   banner: {
     title: "Written for people, readable by software.",
     text: "Clean PDFs with real text — names, dates and skills a parser can pick up, in any language your name is written in.",
-    note: `The editor, all four templates and PDF and Word downloads are free. AI rewrites come with paid plans from ${entryPriceLabel()}.`,
+    note: `The editor and PDF downloads in the Classic template are free. The other templates, Word downloads and AI rewrites come with paid plans from ${entryPriceLabel()}.`,
   },
   faqs: [
     {
@@ -116,7 +116,7 @@ const f: FeaturePageData = {
     },
     {
       q: "Is the resume builder free?",
-      a: "You can create an account and run the free ATS check without paying. The AI rewrites and other AI tools are included in every paid plan.",
+      a: "You can create an account, build your resume, run the free ATS check and download it in the Classic template as a PDF without paying. The other templates, Word downloads and the AI tools are included in every paid plan.",
     },
   ],
   related: [

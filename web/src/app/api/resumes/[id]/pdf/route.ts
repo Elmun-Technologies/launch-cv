@@ -8,6 +8,7 @@ import { ResumePdfDocument } from "@/lib/pdf/resume-pdf";
 import { parseTemplate } from "@/lib/resume-templates";
 import { allowPdfUser } from "@/lib/rate-limit-presets";
 import { trackEvent } from "@/lib/analytics";
+import { downloadBlockedResponse } from "@/lib/download-access";
 
 type Ctx = { params: Promise<{ id: string }> };
 
@@ -22,12 +23,18 @@ export async function GET(req: Request, ctx: Ctx) {
     where: { id, userId: session.sub },
   });
   if (!resume) return NextResponse.json({ error: "Not found" }, { status: 404 });
+  const template = parseTemplate(new URL(req.url).searchParams.get("template"));
+  const blocked = await downloadBlockedResponse(req, session.sub, "pdf", template);
+  if (blocked) {
+    await trackEvent("download_blocked", { userId: session.sub, meta: { resumeId: id, kind: "pdf", template } });
+    return blocked;
+  }
   const content = parseResumeContent(resume.content);
   const doc = createElement(ResumePdfDocument, {
     content,
     title: resume.title,
     regionMode: resume.regionMode,
-    template: parseTemplate(new URL(req.url).searchParams.get("template")),
+    template,
   });
   const buffer = await renderToBuffer(doc);
   await trackEvent("pdf_export", { userId: session.sub, meta: { resumeId: id } });

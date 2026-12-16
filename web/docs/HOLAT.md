@@ -1,5 +1,17 @@
 # Holat (har ishdan keyin yangilanadi)
 
+## Qisman paywall: yuklashlar (2026-12-16, branch `claude/partial-download-paywall`)
+- Egasi tanlovi: bepul akkaunt faqat Classic shablonni PDF qilib yuklaydi; Modern/Minimal/Executive PDF va Word (.docx)
+  har qanday pullik rejada. Admin → Settings → Product → "Premium downloads" (default yoqilgan) bilan o'chiriladi.
+- Server: `lib/download-gate.ts` (qoida), `lib/download-access.ts` (reja tekshiruvi; brauzer navigatsiyasi → 303
+  `/pricing?download=1`, fetch → 402 `PREMIUM_DOWNLOAD`), `download_blocked` analytics eventi. Klient:
+  `components/app/download-lock.tsx` (`/api/downloads/access`, Word link, UpgradeDialog `kind="download"`), shablon
+  tugmalarida qulf belgisi. Cover letter .docx (packet orqali, u allaqachon pullik) va bepul letter sahifalari tegilmagan.
+- Saytdagi "FREE PDF" va "PDF yoki Word bepul" matnlari Classic bo'yicha moslashtirildi (templates, builder, pricing FAQ,
+  bosh sahifa, ai-info, llms.txt, resume example). `/resume-templates` title'i ("Free Resume Templates") saqlandi.
+- Tekshiruv: `npx tsx src/lib/download-gate.check.ts`; lokal Postgres bilan: bepul → classic 200, modern/docx 402/303;
+  grant qilingan reja → 200; kalit o'chiq → 200. UI skrinshot bilan tekshirilmagan (konteynerda brauzer yo'q).
+
 ## Audit: nega pul tushmayapti (2026-12-16, branch `claude/payments-audit-fixes`)
 - Prod Hetzner'da (2.29.137.243, Coolify), lekin jonli kod ~25-noyabr holatida: `hetzner-migration`dagi
   29-noyabrdan keyingi commitlar (thank-you guide, blog navbati 15–17 dekabr) saytda 404. `npm run build:app`
@@ -8,7 +20,7 @@
   Jonli checkout'ni test akkauntsiz sinab bo'lmadi.
 - Asosiy biznes sabab: rezyume yaratish, barcha shablonlar, PDF va DOCX yuklash bepul va cheksiz; pul faqat
   JD match / role-fit / packet kabi qo'shimcha AI vositalari uchun. resume.io va boshqalar yuklashda to'lov oladi.
-  Qaror egasida (paywall variantlari audit hujjatida).
+  Egasi qisman paywallni tanladi (yuqoridagi bo'lim, PR #105).
 - `/api/site-status` endi `build.time` / `build.commit` qaytaradi (kunlik tekshiruv prod eng so'nggi commit'da
   ekanini ko'radi). Commit uchun Coolify'da "Include Source Commit in Build" yoqilishi kerak.
 - Blog navbati (`blog-posts-queue.ts`) faqat `BLOG_SEED_ON_BUILD=1` bo'lsa bazaga tushadi — Coolify env'da tekshirish.

@@ -33,7 +33,7 @@ export function TemplateFan({ items }: { items: Item[] }) {
         ))}
       </div>
       <span aria-hidden="true" className="lc-poster absolute right-6 top-5 -rotate-6 rounded-full bg-[#ff7a33] px-[15px] py-[9px] text-[14px] text-[#111118] lg:right-16 lg:top-10">
-        FREE PDF
+        CLASSIC PDF FREE
       </span>
       <div role="group" aria-label="Template" className="absolute bottom-6 left-1/2 flex -translate-x-1/2 gap-1 rounded-full bg-[#111118] p-1.5 lg:bottom-10">
         {items.map((t) => (

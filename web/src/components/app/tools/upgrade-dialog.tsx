@@ -20,7 +20,7 @@ type Copy = {
   lead: string;
 };
 
-const COPY: Record<AiToolKind | "any", Copy> = {
+const COPY: Record<AiToolKind | "download" | "any", Copy> = {
   jd: {
     eyebrow: "JOB MATCH",
     title: "See what this job wants that your resume doesn’t say.",
@@ -44,6 +44,13 @@ const COPY: Record<AiToolKind | "any", Copy> = {
     lead: "A letter for this job, a short pitch and ten likely questions.",
     points: ["A cover letter for this job", "A short elevator pitch", "Ten likely questions with answer outlines"],
     unit: "application packets",
+  },
+  download: {
+    eyebrow: "DOWNLOAD",
+    title: "Download every template and a Word file with any plan.",
+    action: "Download this version",
+    lead: "The Classic template PDF stays free. Other templates and Word come with every plan.",
+    points: ["All four templates as PDF", "Word (.docx) file to edit anywhere", "Every AI tool included"],
   },
   any: {
     eyebrow: "AI TOOLS",
@@ -70,7 +77,7 @@ export function UpgradeDialog({
 }: {
   open: boolean;
   onClose: () => void;
-  kind?: AiToolKind;
+  kind?: AiToolKind | "download";
   limits?: PlanLimitsMap;
   /** Analytics location for the choose_plan CTA event (no event when omitted). */
   location?: string;
@@ -91,7 +98,8 @@ export function UpgradeDialog({
   }, [open]);
 
   function line(p: CheckoutPlan) {
-    const usage = kind && copy.unit ? `${limits[p][kind].toLocaleString("en-US")} ${copy.unit} a month` : null;
+    const usageKind = kind && kind !== "download" ? kind : null;
+    const usage = usageKind && copy.unit ? `${limits[p][usageKind].toLocaleString("en-US")} ${copy.unit} a month` : null;
     if (isPassPlan(p)) return [`${PASS_DAYS[p]} days`, usage, "no auto-renewal"].filter(Boolean).join(" · ");
     return [usage ?? PUBLIC_PLANS[p].valueLine, "cancel anytime"].join(" · ");
   }

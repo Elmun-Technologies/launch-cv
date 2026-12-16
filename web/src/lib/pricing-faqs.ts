@@ -23,7 +23,7 @@ export function buildPricingFaqs(limits: Record<CheckoutPlan | "free", Counts>):
   return [
     {
       q: "Is there a free plan?",
-      a: `Yes. ${freeAllowanceSentence(limits.free)} The editor, PDF export, templates and job tracker are free too.${
+      a: `Yes. ${freeAllowanceSentence(limits.free)} The editor, the job tracker and PDF downloads in the Classic template are free too; the other templates and Word downloads come with every paid plan.${
         limits.free.packet <= 0 ? " Cover letters and interview prep come with a paid plan." : ""
       }`,
     },

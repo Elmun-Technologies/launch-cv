@@ -45,6 +45,7 @@ const FIELD_LABELS: Record<string, string> = {
   freeTools: "free writing tools",
   googleSignIn: "Google sign-in",
   maintenanceBanner: "maintenance banner",
+  premiumDownloads: "premium downloads",
   maintenanceMessage: "maintenance message",
   requireAdmin2fa: "required 2FA",
   adminIdleMinutes: "admin idle timeout",
