@@ -2,6 +2,12 @@ import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
   reactCompiler: true,
+  // Build identity for /api/site-status, so a daily check can tell whether the
+  // live site runs the latest commit (Coolify passes SOURCE_COMMIT as a build arg).
+  env: {
+    BUILD_TIME: new Date().toISOString(),
+    BUILD_COMMIT: (process.env.SOURCE_COMMIT ?? "").slice(0, 12),
+  },
   serverExternalPackages: ["@react-pdf/renderer", "pdf-parse"],
   // Fonts read from disk by the PDF renderer (see src/lib/pdf/resume-pdf.tsx).
   outputFileTracingIncludes: {

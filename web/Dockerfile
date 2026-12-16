@@ -20,6 +20,9 @@ COPY . .
 
 # NEXT_PUBLIC_* qiymatlari build paytida bundle'ga yoziladi: Coolify'da
 # "Available at Buildtime" belgilang.
+# Coolify passes the deployed commit when "Include Source Commit in Build" is on.
+ARG SOURCE_COMMIT
+ENV SOURCE_COMMIT=$SOURCE_COMMIT
 ARG NEXT_PUBLIC_APP_URL
 ARG NEXT_PUBLIC_GA_MEASUREMENT_ID
 ARG NEXT_PUBLIC_MIXPANEL_TOKEN

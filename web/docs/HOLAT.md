@@ -32,6 +32,19 @@
 - Tekshiruv: `npx tsx src/lib/download-gate.check.ts`; lokal Postgres bilan: bepul → classic 200, modern/docx 402/303;
   grant qilingan reja → 200; kalit o'chiq → 200. UI skrinshot bilan tekshirilmagan (konteynerda brauzer yo'q).
 
+## Audit: nega pul tushmayapti (2026-12-16, branch `claude/payments-audit-fixes`)
+- Prod Hetzner'da (2.29.137.243, Coolify), lekin jonli kod ~25-noyabr holatida: `hetzner-migration`dagi
+  29-noyabrdan keyingi commitlar (thank-you guide, blog navbati 15–17 dekabr) saytda 404. `npm run build:app`
+  lokal o'tadi, demak to'xtash Coolify tomonda (auto-deploy/webhook yoki branch sozlamasi).
+- Polar kodi (checkout → overlay → success sync → webhook → `Subscription`) to'g'ri yozilgan; kod xatosi topilmadi.
+  Jonli checkout'ni test akkauntsiz sinab bo'lmadi.
+- Asosiy biznes sabab: rezyume yaratish, barcha shablonlar, PDF va DOCX yuklash bepul va cheksiz; pul faqat
+  JD match / role-fit / packet kabi qo'shimcha AI vositalari uchun. resume.io va boshqalar yuklashda to'lov oladi.
+  Egasi qisman paywallni tanladi (yuqoridagi bo'lim, PR #105).
+- `/api/site-status` endi `build.time` / `build.commit` qaytaradi (kunlik tekshiruv prod eng so'nggi commit'da
+  ekanini ko'radi). Commit uchun Coolify'da "Include Source Commit in Build" yoqilishi kerak.
+- Blog navbati (`blog-posts-queue.ts`) faqat `BLOG_SEED_ON_BUILD=1` bo'lsa bazaga tushadi — Coolify env'da tekshirish.
+
 ## Aktivatsiya: ro'yxatdan o'tgandan keyingi yo'l (2026-11-25, `hetzner-migration`, b66830c)
 - Sabab: PostHog sessiya yozuvlari. 9 ta signupdan 4 tasi editorga yetmagan: dashboarddagi yon vositalarga
   chalg'ishgan, majburiy "qaysi rol?" qadamida chiqib ketishgan, namunadan boshlashda ikkinchi klik kerak bo'lgan.
