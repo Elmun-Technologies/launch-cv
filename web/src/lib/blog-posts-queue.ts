@@ -817,6 +817,189 @@ Keywords in coursework count toward matching the job description, so it's worth 
       { q: "Do I need to include high school on my resume?", a: "Only if it's your highest level of education. Once you have a college degree, you can remove it." },
     ],
   },
+  {
+    slug: "why-should-we-hire-you-answer",
+    coverImage: "/images/product/interview-prep.svg",
+    coverAlt: "Interview practice screen showing a short, structured answer to the question 'Why should we hire you?'",
+    title: "How to Answer \"Why Should We Hire You?\" (With Examples)",
+    seoTitle: "\"Why Should We Hire You?\" How to Answer + Examples",
+    description:
+      "A simple three-part structure for answering \"why should we hire you\", how to tailor it to the job description, example answers for different career stages, and the mistakes that make it fall flat.",
+    seoDescription:
+      "How to answer \"why should we hire you\": match their top needs, prove it with one example, and close on what you'll do first. Sample answers included.",
+    date: "2026-12-18",
+    readingTime: 5,
+    category: "Interview Prep",
+    tags: ["why should we hire you", "why should we hire you answer", "interview questions", "how to answer why should we hire you", "interview prep"],
+    author: AUTHOR,
+    sections: [
+      {
+        heading: "The short answer: their needs, your proof, your first win",
+        body: `"Why should we hire you?" is an invitation to make your closing argument. A strong answer takes 45–60 seconds and has three parts:
+
+1. **Name the two or three things this role needs most** — taken from the job description and what you've heard in the interview.
+2. **Match each one with proof** — a specific result, project or skill, not an adjective.
+3. **Finish with what you'd do first** — one concrete way you'd contribute early.
+
+The question isn't asking whether you're a good person or a hard worker. It's asking: of everyone they're talking to, why is *you* the lowest-risk, highest-value choice for *this* job? Answer that, and you've answered the question.`,
+      },
+      {
+        heading: "Find what they actually need before the interview",
+        body: `You can't match their needs if you haven't worked out what they are. Spend ten minutes on this before the interview:
+
+- **Read the job description twice.** The first few bullets and anything repeated are usually the priorities. A phrase like "own the reporting process end to end" tells you more than a list of tools.
+- **Pick three needs.** For example: "manage a busy calendar for two executives", "keep vendor invoices on schedule", "work with little supervision".
+- **Write one piece of evidence for each.** A number, a before-and-after, or a project you can describe in two sentences.
+- **Listen during the interview.** If the hiring manager says "our last coordinator struggled with the volume", that's a need. Put it at the front of your answer.
+
+If you want a quick way to pull the priorities out of a posting, paste it into our [job description keyword scanner](/tools/job-description-keyword-scanner) and look at which skills come up most.`,
+      },
+      {
+        heading: "Example answers you can adapt",
+        body: `**Experienced candidate (operations coordinator):**
+
+"From what you've described, you need someone who can take over vendor scheduling quickly, keep invoices from slipping, and do it without a lot of hand-holding. That's the core of what I've done for the last four years. At my current company I took over a vendor list of about forty suppliers and set up a shared tracker so every invoice had an owner and a due date — late payments stopped being a weekly fire. I'm comfortable working independently; my manager is in another office, so I'm used to flagging problems early rather than waiting. In the first month here I'd want to map your current vendor process and fix the one or two places where things fall through."
+
+**Recent graduate (marketing assistant):**
+
+"You mentioned the team needs help producing more social content without losing quality. During my final year I ran the social accounts for a student organization — I planned a monthly calendar, wrote and scheduled the posts, and reported what performed best each month so we could do more of it. I also completed an internship where I drafted email newsletters under a senior marketer's review, so I'm used to feedback and quick turnarounds. I'd bring that same habit of planning ahead and checking what works."
+
+**Career changer (teacher moving into corporate training):**
+
+"This role is about designing training people actually finish and use. For eight years I've done exactly that for thirty students at a time: breaking complex topics into short sessions, checking understanding as I go, and adjusting when something doesn't land. I've also built two full courses from scratch, including assessments. What I'm adding now is the corporate side — I've completed an instructional design certificate and built a sample onboarding module, which I'm happy to share."
+
+Notice what each answer does: it names their needs out loud, backs each one with something that happened, and stays under a minute.`,
+      },
+      {
+        heading: "Mistakes that weaken your answer",
+        body: `- **Listing adjectives.** "I'm hardworking, passionate and a team player" could describe anyone. Replace each adjective with the example that proves it.
+- **Talking about what you want.** "This role would be a great next step for me" answers a different question. Keep the focus on what they get.
+- **Comparing yourself to other candidates.** You don't know who else applied. "I'm better than the others" sounds arrogant and unsupported.
+- **Repeating your resume.** They've read it. Pick the two or three points that matter most for this role and go deeper on those.
+- **Going on too long.** Past about ninety seconds, the message gets lost. Practice out loud and trim.
+- **Overpromising.** Don't claim results you can't stand behind, or guarantee outcomes in a role you haven't started. Specific and honest beats impressive and vague.`,
+      },
+      {
+        heading: "How it connects to the rest of the interview",
+        body: `"Why should we hire you?" often comes near the end, so it's a chance to tie together what you've already said. If you told a strong story earlier, refer back to it briefly instead of starting fresh: "Like the reporting project I mentioned…".
+
+It also overlaps with two other common questions. Your answer to [\"tell me about yourself\"](/blog/tell-me-about-yourself-answer) sets up your story at the start; this question closes it. And the examples you use here work best when they're structured with the [STAR method](/blog/star-method) — situation, task, action, result — so prepare them once and reuse them.
+
+Make sure your resume tells the same story. If your strongest proof points aren't in your bullet points, a recruiter screening your application won't see them before the interview.`,
+      },
+      {
+        heading: "A quick prep checklist",
+        body: `- Three needs pulled from the job description, in your own words.
+- One specific example or result for each need.
+- One sentence on what you'd focus on first in the role.
+- Practiced out loud at least twice, and timed under a minute.
+- Adjectives replaced with evidence.
+- Nothing claimed that you couldn't explain in detail if asked.`,
+      },
+    ],
+    faqs: [
+      { q: "How long should my answer to \"why should we hire you\" be?", a: "Aim for 45 to 60 seconds. That's enough for two or three needs, a piece of proof for each, and one closing line about what you'd do first." },
+      { q: "What if I don't have much experience?", a: "Use school projects, internships, volunteer work or part-time jobs as proof. Focus on how quickly you learn and one concrete thing you've already done that matches a need in the job description." },
+      { q: "Is it okay to say I'm the best candidate?", a: "It's better not to. You don't know who else applied. Show why you're a strong fit with evidence and let the interviewer draw the conclusion." },
+      { q: "Should I memorize my answer?", a: "Memorize the structure and your examples, not the exact words. A word-for-word answer tends to sound rehearsed, and it's harder to adapt to what you heard in the interview." },
+    ],
+  },
+  {
+    slug: "hobbies-and-interests-on-resume",
+    coverImage: "/images/product/resume-builder.svg",
+    coverAlt: "A resume with a short, one-line Interests section at the bottom listing three specific hobbies.",
+    title: "Hobbies and Interests on a Resume: When to Include Them (With Examples)",
+    seoTitle: "Hobbies and Interests on a Resume: Examples and Tips",
+    description:
+      "When hobbies and interests belong on a resume, how to choose and word them, where to put the section, examples by job type, and which interests are better left off.",
+    seoDescription:
+      "Should you list hobbies on a resume? When interests help, how to write them specifically, where to place them, examples by role, and what to leave off.",
+    date: "2026-12-18",
+    readingTime: 5,
+    category: "Resume Tips",
+    tags: ["hobbies and interests on resume", "interests on resume", "hobbies for resume", "resume sections", "resume examples"],
+    author: AUTHOR,
+    sections: [
+      {
+        heading: "The short answer: only when they earn the space",
+        body: `Hobbies and interests are optional. Include a short Interests section when at least one of these is true:
+
+- **You have little work experience** — a student, recent graduate or first-time job seeker — and an interest shows a relevant skill.
+- **An interest connects directly to the job** — coding side projects for a developer role, photography for a marketing role, competitive cooking for a food-service role.
+- **The company clearly values culture fit** and mentions team activities, community or specific interests in the posting.
+
+Leave it off when your page is already full of relevant experience. One more line about the job beats one line about your weekend.`,
+      },
+      {
+        heading: "How to write interests that actually help",
+        body: `The difference between a filler line and a useful one is specificity. Generic interests tell a recruiter nothing; specific ones start a conversation.
+
+| Generic | Specific |
+|---|---|
+| Reading | Reading business biographies; run a monthly book club for 8 colleagues |
+| Sports | Amateur soccer league, team captain for two seasons |
+| Travel | Solo backpacking across South America; planned routes and budget on a spreadsheet |
+| Cooking | Bake sourdough weekly; sell at a local farmers market in summer |
+| Technology | Build small home-automation projects with a Raspberry Pi |
+
+A few rules:
+
+- **Two to four interests is plenty.** A long list looks like padding.
+- **Add a detail that shows effort or skill** — a role, a frequency, a result.
+- **Keep it truthful.** Interviewers often ask about hobbies to break the ice. If you list chess, expect a chess question.`,
+      },
+      {
+        heading: "Where to put the section",
+        body: `Put Interests at the bottom of the resume, after experience, education, skills and any certifications or volunteer work. It should be the first thing to cut if you need space.
+
+Format it simply:
+
+**Interests:** Trail running (two half-marathons), community garden volunteer, building mechanical keyboards
+
+A single line with a plain heading is enough. Avoid icons, graphics or a sidebar for this section — some applicant tracking systems read sidebars and images unreliably, and decorative icons take space without adding meaning. If you're unsure how your layout reads, run it through a [free ATS check](/free-ats-check).
+
+If an interest involves organizing, leading or serving others in a structured way, it may fit better under volunteer work — see our guide to [volunteer experience on a resume](/blog/volunteer-experience-on-resume).`,
+      },
+      {
+        heading: "Examples by job type",
+        body: `- **Software developer:** "Contributor to two open-source command-line tools; weekend game-jam participant."
+- **Sales or account management:** "Competitive tennis (club league); organize a monthly networking breakfast."
+- **Nursing or healthcare:** "Long-distance cycling; certified in first aid and volunteer at community health fairs."
+- **Teaching:** "Youth basketball coach; write and illustrate short stories for children."
+- **Marketing or design:** "Street photography — run an Instagram account with a consistent posting schedule; hand lettering."
+- **Finance or accounting:** "Personal investing research; chess (play rated games online)."
+- **Retail or hospitality:** "Home baking and cake decorating; learning conversational Spanish."
+
+Each example hints at a trait the job values — teamwork, discipline, communication, attention to detail — without stating it. Let the interviewer make the connection.`,
+      },
+      {
+        heading: "Interests to leave off",
+        body: `Some interests are fine in life but risky on a resume, because they invite assumptions that have nothing to do with the job:
+
+- **Political or religious activities**, unless the role is directly related.
+- **Anything that could read as dangerous or controversial** without context.
+- **Passive or vague items** — "watching TV", "hanging out with friends", "music".
+- **Interests you can't talk about** for at least a minute in an interview.
+- **Personal details** such as age, marital status or health. They don't belong on a US resume at all.
+
+When in doubt, ask: does this make me more memorable for the right reasons? If not, cut it.`,
+      },
+      {
+        heading: "Quick checklist",
+        body: `- The section only appears if it adds something your experience doesn't.
+- Two to four interests, each with a specific detail.
+- Placed last, as one plain line with no icons.
+- Nothing you'd be uncomfortable discussing in an interview.
+- Your skills section still carries the job-relevant skills — see our list of [skills for a resume](/skills-for-resume).`,
+      },
+    ],
+    faqs: [
+      { q: "Should I put hobbies on my resume?", a: "Only if they add something relevant: you have limited experience, the interest connects to the job, or the company emphasizes culture fit. If your page is already full of relevant experience, leave them off." },
+      { q: "How many hobbies should I list?", a: "Two to four. Each one should have a specific detail that shows skill, commitment or a result." },
+      { q: "Where do interests go on a resume?", a: "At the bottom, after experience, education, skills and volunteer work, as a single plain line." },
+      { q: "Do recruiters actually read the interests section?", a: "Some do, and interviewers often use it as an icebreaker. That's why every interest you list should be specific and true." },
+    ],
+  },
 ];
 
 export { AUTHOR as QUEUE_AUTHOR };
