@@ -190,8 +190,8 @@ export default async function AiInfoPage() {
             guide and example.
           </li>
           <li>
-            <span className="font-semibold text-[#121226]">Free account:</span> the resume editor, all templates, PDF and Word
-            export, the job tracker, and saving the free ATS report. {freeAllowanceSentence(planLimits.free)}
+            <span className="font-semibold text-[#121226]">Free account:</span> the resume editor, PDF export in the Classic
+            template, the job tracker, and saving the free ATS report. {freeAllowanceSentence(planLimits.free)}
           </li>
           <li>
             <span className="font-semibold text-[#121226]">Paid plan:</span> higher monthly limits on every AI tool inside the app —

@@ -147,6 +147,14 @@ export function ProductToggles({ switches, product, canEdit }: { switches: Switc
             ) : null}
           </form>
         </SwitchRow>
+        <SwitchRow
+          id="pt-downloads"
+          title="Premium downloads"
+          hint="Free accounts download the Classic template PDF only; other templates and Word need a plan"
+          on={prod.premiumDownloads}
+          disabled={disabled}
+          onToggle={() => void put("product", { ...prod, premiumDownloads: !prod.premiumDownloads }, `${prod.premiumDownloads ? "turn off" : "turn on"} premium downloads`)}
+        />
         <SwitchRow id="pt-signups" title="New sign-ups" hint="Turn off to pause registrations" on={sw.signups} disabled={disabled} onToggle={() => toggle("signups", "new sign-ups")} />
       </ul>
       {msg ? (

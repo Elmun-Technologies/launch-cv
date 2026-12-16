@@ -89,6 +89,8 @@ export type Settings = {
     maintenanceBanner: boolean;
     /** Shown in the site-wide banner while it's on. Plain text. */
     maintenanceMessage: string;
+    /** Free accounts download only the Classic template PDF; other templates and Word need a plan (lib/download-gate.ts). */
+    premiumDownloads: boolean;
   };
   models: Record<AiTool, string> & {
     /**
@@ -153,7 +155,7 @@ export const DEFAULT_SETTINGS: Settings = {
     freeToolsPerIpPerDay: 10,
   },
   switches: { aiTools: true, freeAtsCheck: true, signups: true, checkout: true, freeTools: true, googleSignIn: true, freeAiNeedsVerifiedEmail: true },
-  product: { maintenanceBanner: false, maintenanceMessage: "" },
+  product: { maintenanceBanner: false, maintenanceMessage: "", premiumDownloads: true },
   models: {
     free_ats: "gpt-4o-mini",
     jd_align: "gpt-4o-mini",
