@@ -1000,6 +1000,184 @@ When in doubt, ask: does this make me more memorable for the right reasons? If n
       { q: "Do recruiters actually read the interests section?", a: "Some do, and interviewers often use it as an icebreaker. That's why every interest you list should be specific and true." },
     ],
   },
+  {
+    slug: "why-do-you-want-to-work-here-answer",
+    coverImage: "/images/product/interview-prep.svg",
+    coverAlt: "Interview practice screen showing a short answer to the question 'Why do you want to work here?' built around one company-specific reason.",
+    title: "How to Answer \"Why Do You Want to Work Here?\" (With Examples)",
+    seoTitle: "\"Why Do You Want to Work Here?\" Best Answers + Examples",
+    description:
+      "A three-part formula for answering \"why do you want to work here\", how to research the company in 20 minutes, sample answers for different situations, and the answers that quietly cost you the offer.",
+    seoDescription:
+      "How to answer \"why do you want to work here\": one company-specific reason, proof from your experience, and what you want to do there. Examples inside.",
+    date: "2026-12-27",
+    readingTime: 5,
+    category: "Interview Prep",
+    tags: ["why do you want to work here", "why do you want to work for us", "interview questions", "how to answer why do you want to work here", "interview prep"],
+    author: AUTHOR,
+    sections: [
+      {
+        heading: "The short answer: their specifics, your fit, your next step",
+        body: `"Why do you want to work here?" is really asking two things: did you pick this company on purpose, and will you still want to be here in a year? A strong answer takes 30–60 seconds and has three parts:
+
+1. **One specific reason about this company** — a product, a customer group, a way of working or a direction it's heading. Something you couldn't say about its competitor.
+2. **Why that matters to you, backed by your experience** — the link between what they do and what you've already done.
+3. **What you want to do there** — the work you're hoping to take on in this role.
+
+If your answer would work word-for-word at another company, it isn't specific enough yet.`,
+      },
+      {
+        heading: "Research the company in 20 minutes",
+        body: `You don't need a deep dossier. You need two or three concrete facts you actually find interesting. Good places to look:
+
+- **The job description.** What problems does the team say it's solving? What does it list first?
+- **The company's own site** — product pages, customer stories, the careers page and any engineering, design or company blog.
+- **Recent news or announcements** — a launch, a new market, a funding round, a partnership.
+- **The product itself**, if you can try it. A sentence like "I signed up and noticed…" is more convincing than any compliment.
+- **Your interviewers' public profiles**, to see what their team works on.
+
+Write down what genuinely caught your attention, not what you think they want to hear. The genuine reason is easier to say naturally, and easier to defend when they ask a follow-up.`,
+      },
+      {
+        heading: "Example answers",
+        body: `**Experienced candidate (operations manager at a logistics company):**
+
+"I've spent four years running warehouse operations, and the part I enjoy most is fixing the handoff between the floor and the systems. When I read about your move to same-day delivery in mid-size cities, it was exactly that problem at a bigger scale. I led a slotting redesign that cut our pick times noticeably, and I'd like to bring that kind of work to a team that's growing into new regions."
+
+**Career changer (teacher moving into instructional design):**
+
+"I've been building lessons for eight years, and lately the part I've loved most is designing online modules for our district. Your platform is used by companies to onboard new hires, and I like that the goal is the same one I've had in the classroom: people actually being able to do the thing afterward. I'd like to do that full time, with a team that measures whether learning works."
+
+**Recent graduate (junior data analyst):**
+
+"I used your app throughout college to budget, and when I saw this role I read your posts about how the analytics team decides what to build next. My capstone was a churn analysis for a local subscription business, and I want to keep doing that kind of work where the findings change the product, not just a slide deck."
+
+Notice what each answer does: one specific detail about the company, one proof point from the candidate's own experience, and a forward-looking close.`,
+      },
+      {
+        heading: "Answers that hurt you",
+        body: `- **Only about what you get.** "The salary and benefits are great" or "it's close to home" may be true, but on their own they suggest you'll leave for a better offer.
+- **Pure flattery.** "You're the industry leader" tells them you read the homepage, nothing more.
+- **Generic praise for the culture.** Every company says it has a great culture. If culture is your reason, name the specific practice — for example, "teams own their projects end to end" — and why it suits you.
+- **Unprepared or unsure.** "Honestly, I'm applying to a lot of places" is an instant red flag.
+- **Too long.** If you're still talking after 90 seconds, you've turned a question into a speech.`,
+      },
+      {
+        heading: "Variations of the same question",
+        body: `You'll hear this question in different forms. The same structure works for all of them:
+
+- **"Why this role?"** — lean harder on part three: the work itself and how it builds on what you've done.
+- **"What do you know about us?"** — lead with your research, then connect it to your fit.
+- **"Why are you interested in this industry?"** — give the reason you were drawn to the field, then narrow to this company.
+- **"Why are you leaving your current job?"** — keep it forward-looking: what you're moving toward here, not what you're escaping.
+
+For questions that ask you to prove something with a past example, use the [STAR method](/blog/star-method) to keep the story tight.`,
+      },
+      {
+        heading: "Practice it once out loud",
+        body: `Write your answer in three short bullet points, not a script, and say it out loud two or three times. You want it to sound prepared, not memorized. Then check it against the job posting: does your proof point match something the role actually asks for? Our [job description keyword scanner](/tools/job-description-keyword-scanner) pulls out the skills a posting emphasizes, which makes it easier to pick the right example.
+
+If you'd like feedback before the real thing, you can rehearse this and other common questions with [AI interview practice](/features/interview-prep).`,
+      },
+    ],
+    faqs: [
+      { q: "How long should my answer to \"why do you want to work here\" be?", a: "About 30 to 60 seconds. That's enough for one specific reason, one proof point from your experience and a short close about what you want to do in the role." },
+      { q: "Is it okay to mention salary or benefits?", a: "Not as your main reason. You can mention that the overall package matters to you if asked directly, but lead with the work, the product or the team." },
+      { q: "What if I don't know much about the company?", a: "Spend 20 minutes on the job description, the company's site and recent news before the interview. One concrete detail you find genuinely interesting is enough to build a strong answer." },
+      { q: "Should my answer be different for a phone screen and a final interview?", a: "Keep the same core reason, but go deeper in later rounds. By the final interview you can refer to what you've learned from earlier conversations with the team." },
+    ],
+  },
+  {
+    slug: "projects-on-resume",
+    coverImage: "/images/product/resume-builder.svg",
+    coverAlt: "A resume with a Projects section listing a project name, tools used, a link and two results-focused bullet points.",
+    title: "How to List Projects on a Resume (With Examples)",
+    seoTitle: "How to List Projects on a Resume (Examples + Format)",
+    description:
+      "When to add a projects section, where it goes, the format that works for recruiters and ATS, and examples for students, career changers and experienced professionals.",
+    seoDescription:
+      "How to put projects on a resume: when to add a Projects section, where it goes, a simple format, and examples for students, career changers and pros.",
+    date: "2026-12-27",
+    readingTime: 5,
+    category: "Resume Tips",
+    tags: ["projects on resume", "how to list projects on a resume", "resume projects section", "personal projects resume", "academic projects resume"],
+    author: AUTHOR,
+    sections: [
+      {
+        heading: "The short answer: a Projects section with name, role, tools and results",
+        body: `Add a **Projects** section when your projects show skills the job asks for that your work history doesn't fully prove yet. List each project like a mini job:
+
+- **Project name** (and a link, if there's something to see)
+- **Your role and the tools you used**
+- **Dates**, in the same format as the rest of your resume
+- **Two or three bullets** that start with an action verb and end with a result
+
+A project that shows you can do the job is worth more than a vague line in your skills list. A project that doesn't connect to the job is just filler.`,
+      },
+      {
+        heading: "When a projects section is worth it",
+        body: `Projects earn their space when:
+
+- **You're a student or recent graduate** and coursework, capstones or hackathons are your strongest proof of skill.
+- **You're changing careers** and have built things in your new field before getting paid for it.
+- **You're in a hands-on field** — software, data, design, marketing, engineering — where a recruiter wants to see what you've made.
+- **You have a gap** and used the time to build, learn or freelance on something real.
+- **Your job title undersells your work**, such as a large internal project that deserves its own detail.
+
+If you have years of relevant experience and your projects all happened inside those jobs, put them as bullets under the job instead. A separate section is for work that doesn't fit anywhere else.`,
+      },
+      {
+        heading: "Where to put it",
+        body: `- **Students and new grads:** after Education, or even before it if the projects are more relevant than your degree.
+- **Career changers:** directly after your summary, above unrelated experience, so the recruiter sees your new-field work first.
+- **Experienced professionals:** after Experience, kept short — one to three projects at most.
+
+Use a plain heading such as "Projects", "Selected Projects" or "Technical Projects". Applicant tracking systems recognize standard headings; creative ones like "Things I've Built" can be misread. Keep the section in the same single column as the rest of your resume so the parser reads each project in order. If you're unsure where sections should sit overall, our guide to [resume format](/resume-format) covers the common layouts.`,
+      },
+      {
+        heading: "Examples",
+        body: `**Student (software engineering):**
+
+**Campus Ride Share App** — Team lead, React Native, Node.js, PostgreSQL | Sep 2026 – Dec 2026
+- Led a team of four to build a ride-matching app for students, used by our class and two student clubs during the pilot.
+- Designed the matching logic and database schema; reduced average match time by caching nearby drivers.
+- Presented the final product to a panel of faculty and local startup founders.
+
+**Career changer (retail manager moving into data analysis):**
+
+**Store Sales Dashboard** — Personal project, SQL, Excel, Tableau | Oct 2026 – Present
+- Built a dashboard tracking daily sales, staffing and returns across three locations using exported point-of-sale data.
+- Found that weekend staffing didn't match peak hours; my recommended schedule change was adopted by the district manager.
+
+**Experienced professional (marketing):**
+
+**Website Migration** — Project lead | Mar 2026 – Jun 2026
+- Coordinated the move of 400+ pages to a new CMS with an agency, IT and three content owners, delivered on schedule.
+- Set up redirects and tracking before launch so organic traffic was protected during the switch.
+
+Each bullet names what you did, how you did it and what changed. Use real numbers only where you have them; a specific outcome without a number is better than an invented one.`,
+      },
+      {
+        heading: "Mistakes that weaken the section",
+        body: `- **Listing tutorials as projects.** A course follow-along isn't a project unless you extended it into something your own.
+- **Only describing the idea.** "An app that helps students find rides" says nothing about your contribution. Say what you built or decided.
+- **Hiding your role on team projects.** Be clear about which part was yours.
+- **Dead or private links.** Check every link before you apply. If the code is private, describe the work and leave the link off.
+- **Too many projects.** Two to four strong ones beat eight thin ones.
+- **Tools without context.** Mention the tools inside the bullets, then make sure the key ones also appear in your [skills section](/skills-for-resume) so they're easy to scan.`,
+      },
+      {
+        heading: "Check it before you send it",
+        body: `Before applying, compare your project bullets with the job description: the projects that use the posting's tools and solve similar problems should come first. Start each bullet with a strong verb — our list of [resume action verbs](/resume-action-verbs) helps when every line starts with "worked on". Then run your file through a [free ATS check](/free-ats-check) to confirm the Projects section is read as its own section and the dates and tools came through cleanly.`,
+      },
+    ],
+    faqs: [
+      { q: "Should I put personal projects on my resume?", a: "Yes, if they show skills the job asks for. Personal projects are especially useful for students, career changers and anyone with a gap. Leave off projects that have no connection to the role." },
+      { q: "How many projects should I list?", a: "Two to four is usually right. Pick the ones most relevant to the job and give each two or three specific bullets." },
+      { q: "Can I list school projects on a resume?", a: "Yes. Capstones, research and substantial group projects are valid experience for students and recent graduates. Describe your own contribution and the result, not just the assignment." },
+      { q: "Should I include links to my projects?", a: "Include a link when there's something worth seeing, such as a live site, a public repository or a portfolio page. Test every link first, and use short, clean URLs." },
+    ],
+  },
 ];
 
 export { AUTHOR as QUEUE_AUTHOR };
