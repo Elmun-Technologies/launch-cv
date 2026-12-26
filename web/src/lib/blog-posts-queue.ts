@@ -1178,6 +1178,185 @@ Each bullet names what you did, how you did it and what changed. Use real number
       { q: "Should I include links to my projects?", a: "Include a link when there's something worth seeing, such as a live site, a public repository or a portfolio page. Test every link first, and use short, clean URLs." },
     ],
   },
+  {
+    slug: "questions-to-ask-at-end-of-interview",
+    coverImage: "/images/product/interview-prep.svg",
+    coverAlt: "Interview notes listing three questions to ask the interviewer at the end of a job interview, grouped by role, team and next steps.",
+    title: "Questions to Ask at the End of an Interview (and Which to Skip)",
+    seoTitle: "Questions to Ask at the End of an Interview: 25 Examples",
+    description:
+      "What to say when the interviewer asks \"Do you have any questions for us?\": how many questions to bring, strong examples about the role, team, manager and next steps, and the questions that can backfire.",
+    seoDescription:
+      "Smart questions to ask at the end of an interview, grouped by role, team, manager and next steps — plus how many to ask and which questions to avoid.",
+    date: "2026-12-28",
+    readingTime: 5,
+    category: "Interview Prep",
+    tags: ["questions to ask at the end of an interview", "questions to ask the interviewer", "do you have any questions for us", "interview questions to ask", "interview prep"],
+    author: AUTHOR,
+    sections: [
+      {
+        heading: "The short answer: always ask two or three real questions",
+        body: `When the interviewer asks "Do you have any questions for us?", the worst answer is "No, I think you covered everything." Bring a short list and ask **two or three questions** that help you decide whether you want the job. Good ones:
+
+- **Are specific to this role**, not questions you could ask anywhere.
+- **Can't be answered by reading the job posting** or the company's website.
+- **Show how you think about the work** — what success looks like, what's hard, how the team operates.
+
+Prepare five or six so you still have something left if a few get answered during the conversation.`,
+      },
+      {
+        heading: "Questions about the role",
+        body: `These help you understand what you'd actually be doing and how you'll be judged:
+
+- "What would you want me to have accomplished in the first 90 days?"
+- "What does a typical week look like in this role?"
+- "What's the most challenging part of this job that isn't obvious from the description?"
+- "How will success in this role be measured?"
+- "Is this a new position, or is someone moving on from it?"
+- "What's one problem you're hoping the person you hire will solve?"
+
+The 90-day and "one problem" questions are especially useful: the answer tells you what the hiring manager cares about most, and you can use it in your follow-up.`,
+      },
+      {
+        heading: "Questions about the team and manager",
+        body: `You'll spend most of your time with these people, so ask about them directly:
+
+- "Who would I work with most closely day to day?"
+- "How does the team decide what to work on next?"
+- "How do you prefer to give feedback?"
+- "What do people on the team enjoy most about working here?"
+- "How has the team changed over the past year?"
+- "When someone on the team disagrees with a decision, what usually happens?"
+
+Listen for specifics. "We're like a family" tells you nothing. "We review priorities together every Monday and anyone can push back" tells you a lot.`,
+      },
+      {
+        heading: "Questions about the company and growth",
+        body: `Use one of these if you have time, ideally tied to something you researched:
+
+- "I read about [recent launch or change]. How does that affect this team?"
+- "What are the company's biggest priorities for the next year?"
+- "What does growth look like for someone in this role — new scope, a promotion path, or both?"
+- "What do the people who do well here have in common?"
+- "What's something you'd like to change about how the company works?"
+
+The first question works best because it proves you did your homework. The same research also helps you answer [why you want to work there](/blog/why-do-you-want-to-work-here-answer).`,
+      },
+      {
+        heading: "Always close with next steps",
+        body: `End with a logistics question so you leave knowing what happens next:
+
+- "What are the next steps in the process?"
+- "When can I expect to hear back?"
+- "Is there anything about my background you'd like me to clarify?"
+
+The last one is a bit bold, but it gives you a chance to address a concern before you leave the room instead of after a rejection. Keep your tone relaxed — you're inviting a question, not demanding a verdict.
+
+Once you know the timeline, send a short note within a day. Our [thank-you email after an interview](/thank-you-email-after-interview) guide has templates you can adapt.`,
+      },
+      {
+        heading: "Questions to skip (or save for later)",
+        body: `- **Anything the posting or website already answers.** "So what does the company do?" signals zero preparation.
+- **Salary, vacation and benefits in the first round**, unless the interviewer brings them up. Save them for the offer stage or ask the recruiter.
+- **"Did I get the job?"** It puts the interviewer on the spot. Ask about next steps instead.
+- **Yes-or-no questions.** "Do you like working here?" gets a one-word answer. "What do you enjoy most about working here?" gets a real one.
+- **A long list read from your phone.** Two or three thoughtful questions beat eight rushed ones.
+
+If you're interviewing with several people in one day, it's fine to ask each of them the same question — comparing their answers is often revealing.`,
+      },
+      {
+        heading: "Practice the whole interview, not just the end",
+        body: `Your questions land better when the rest of the interview went well. Prepare your stories with the [STAR method](/blog/star-method), then rehearse common questions out loud — including the closing — with [AI interview practice](/features/interview-prep).`,
+      },
+    ],
+    faqs: [
+      { q: "How many questions should I ask at the end of an interview?", a: "Two or three is the right number for most interviews. Prepare five or six so you still have good options if some get answered during the conversation." },
+      { q: "Is it bad to say I have no questions?", a: "Usually, yes. It can come across as low interest or low preparation. If everything really was covered, say so briefly and ask about next steps." },
+      { q: "Can I ask about salary at the end of the first interview?", a: "It's safer to wait unless the interviewer raises it. Recruiters often discuss pay ranges earlier, so it's fine to ask the recruiter directly rather than the hiring manager." },
+      { q: "Should I write my questions down?", a: "Yes. Bringing a short written list is normal and shows preparation. Just don't read a long list word for word — pick the two or three that fit the conversation." },
+    ],
+  },
+  {
+    slug: "where-do-you-see-yourself-in-5-years-answer",
+    coverImage: "/images/product/interview-prep.svg",
+    coverAlt: "Interview practice screen showing a short answer to 'Where do you see yourself in five years?' built around skills, scope and the role.",
+    title: "How to Answer \"Where Do You See Yourself in 5 Years?\" (With Examples)",
+    seoTitle: "\"Where Do You See Yourself in 5 Years?\" Answers + Examples",
+    description:
+      "What interviewers really want to know with \"where do you see yourself in five years\", a simple structure for your answer, examples for different career stages, and the answers to avoid.",
+    seoDescription:
+      "How to answer \"where do you see yourself in 5 years\": skills you want to build, scope you want to grow into, and how this role fits. Sample answers inside.",
+    date: "2026-12-28",
+    readingTime: 5,
+    category: "Interview Prep",
+    tags: ["where do you see yourself in 5 years", "where do you see yourself in five years", "interview questions", "career goals interview answer", "interview prep"],
+    author: AUTHOR,
+    sections: [
+      {
+        heading: "The short answer: skills, scope and this role",
+        body: `Interviewers don't expect you to predict your future. They ask "Where do you see yourself in five years?" to find out whether you have a direction, whether this job fits it, and whether you're likely to stay. A strong answer takes 30–45 seconds and covers three things:
+
+1. **The skills you want to be known for** in five years.
+2. **The kind of scope or responsibility** you'd like to grow into.
+3. **How this role is a real step toward that.**
+
+Talk about the work you want to be doing, not a specific job title you expect to be handed.`,
+      },
+      {
+        heading: "What the interviewer is really checking",
+        body: `- **Fit:** does the path you describe run through this job, or past it?
+- **Commitment:** will you still be engaged after the first year, or is this a stopgap?
+- **Self-awareness:** do you know what you're good at and what you want to get better at?
+- **Ambition at the right level:** enough drive to grow, without sounding like you want the manager's job by spring.
+
+Keep those four in mind and most of the wording takes care of itself.`,
+      },
+      {
+        heading: "Build your answer in three steps",
+        body: `1. **Look at the job description.** Find the skills and responsibilities the role emphasizes. Your five-year goal should grow naturally out of them.
+2. **Pick one or two growth areas.** For example: owning larger projects, becoming the go-to person for a technical skill, mentoring others or leading a small team.
+3. **Connect it back.** End with a sentence that explains why this role, at this company, is the right next step.
+
+If you aren't sure of the long-term path, that's fine. Say what you want to learn and the kind of problems you want to work on. Honest and specific beats confident and vague.`,
+      },
+      {
+        heading: "Example answers",
+        body: `**Early-career marketing coordinator:**
+
+"In five years I'd like to be the person my team trusts to plan and run a full campaign, from the brief to the results report. Right now I'm strongest at content and scheduling, and this role would give me hands-on experience with paid channels and budget tracking. That's the gap I want to close first."
+
+**Mid-level software engineer:**
+
+"I want to be someone who can take a vague product problem and turn it into a well-designed system, and help newer engineers do the same. I've led a couple of features end to end, and what draws me to this role is the chance to own a larger part of the platform. Whether that ends up as a staff-level track or a team lead role, I'd like the growth to come from the size of the problems."
+
+**Career changer moving into project management:**
+
+"In five years I see myself managing complex projects with several teams involved. I spent six years in operations coordinating vendors and schedules, and I'm earning my project management certification now. This role is the bridge — it lets me use what I already do well while learning the formal side of project delivery."
+
+Each answer names a skill, describes a bigger scope, and ties both back to the job on the table.`,
+      },
+      {
+        heading: "Answers to avoid",
+        body: `- **"In your job."** It's meant as a joke, but it rarely lands and dodges the question.
+- **"I don't know."** Even if you're unsure, you can talk about what you want to learn.
+- **A plan that leaves the company.** "Running my own agency" or "going back to school full time" tells them you're temporary.
+- **A goal unrelated to the role.** Wanting to move into sales while interviewing for accounting raises questions about why you applied.
+- **Only titles and money.** "Senior manager with a bigger salary" says what you want to get, not what you want to do.
+
+If you're applying for a role that's a step back or sideways, address it directly: explain what you're building toward and why this job is the right foundation.`,
+      },
+      {
+        heading: "Rehearse it with your other answers",
+        body: `This question pairs naturally with "Tell me about yourself" — one covers where you've been, the other where you're going. Make sure the two stories line up; our guide to answering [tell me about yourself](/blog/tell-me-about-yourself-answer) shows how to structure that one. Then practice both out loud a few times with [AI interview practice](/features/interview-prep) until they sound natural rather than memorized.`,
+      },
+    ],
+    faqs: [
+      { q: "How long should my answer be?", a: "About 30 to 45 seconds. Name the skills you want to build, the scope you'd like to grow into and how this role helps you get there." },
+      { q: "What if I really don't know where I'll be in five years?", a: "That's common and fine. Talk about the skills you want to develop and the kind of work you'd like to be doing, rather than a specific title." },
+      { q: "Is it okay to say I want to be a manager?", a: "Yes, if it fits the role and you frame it around the work, such as leading projects or mentoring others. Avoid sounding as if you're aiming for the interviewer's job." },
+      { q: "Should I mention plans like grad school or starting a business?", a: "Only if they fit with the job, such as a part-time certification that supports the role. Plans that take you away from the company make you look like a short-term hire." },
+    ],
+  },
 ];
 
 export { AUTHOR as QUEUE_AUTHOR };
