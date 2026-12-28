@@ -1357,6 +1357,185 @@ If you're applying for a role that's a step back or sideways, address it directl
       { q: "Should I mention plans like grad school or starting a business?", a: "Only if they fit with the job, such as a part-time certification that supports the role. Plans that take you away from the company make you look like a short-term hire." },
     ],
   },
+  {
+    slug: "why-are-you-leaving-your-current-job-answer",
+    coverImage: "/images/product/interview-prep.svg",
+    coverAlt: "Interview practice screen showing a short, forward-looking answer to 'Why are you leaving your current job?'",
+    title: "How to Answer \"Why Are You Leaving Your Current Job?\" (With Examples)",
+    seoTitle: "\"Why Are You Leaving Your Current Job?\" Best Answers",
+    description:
+      "What interviewers want to hear when they ask why you're leaving your job, a simple three-part answer, examples for common reasons, and how to handle layoffs, firings and bad managers.",
+    seoDescription:
+      "How to answer \"why are you leaving your current job\": a short, honest, forward-looking reason tied to this role. Sample answers for 7 common situations.",
+    date: "2026-12-30",
+    readingTime: 5,
+    category: "Interview Prep",
+    tags: ["why are you leaving your current job", "reason for leaving job", "why did you leave your last job", "interview questions", "interview prep"],
+    author: AUTHOR,
+    sections: [
+      {
+        heading: "The short answer: honest, brief and forward-looking",
+        body: `When an interviewer asks "Why are you leaving your current job?", they want a reason that is true, makes sense, and doesn't suggest you'll leave them for the same reason. A good answer takes 20–30 seconds and has three parts:
+
+1. **The real reason, in neutral words** — one sentence.
+2. **What you're looking for next** — the thing your current job can't give you.
+3. **Why this role offers it** — the bridge back to the job on the table.
+
+Spend most of your time on parts two and three. The less you dwell on the past, the less there is for the interviewer to dig into.`,
+      },
+      {
+        heading: "What the interviewer is really checking",
+        body: `- **Red flags:** were you pushed out, did you clash with everyone, do you leave whenever things get hard?
+- **Motivation:** are you running away from something, or moving toward something?
+- **Fit:** is what you want actually available here? If you're leaving because you want remote work and this job is fully on-site, they'll notice.
+- **Discretion:** will you talk about this company the way you're talking about your current one?
+
+That last point is why criticizing your employer hurts even when the criticism is fair. The interviewer imagines being the next company you describe that way.`,
+      },
+      {
+        heading: "Good reasons, and how to phrase them",
+        body: `Most real reasons for leaving fall into a few groups. Each one can be said honestly without sounding negative:
+
+- **Growth has stalled:** "I've learned a lot, but the next level up isn't open for the foreseeable future, and I'm ready for more ownership."
+- **You want different work:** "I've found I enjoy the analysis side of my role far more than the reporting side, and I want a job built around it."
+- **Company changes:** "After the reorganization, my role shifted toward account management, which isn't where I want to grow."
+- **Pay or stability:** "I'm looking for a role that matches the level of responsibility I already carry." Keep money in the background; it's a valid reason but a weak headline.
+- **Relocation, schedule or commute:** state it plainly. Practical reasons need no apology.
+
+Whatever you choose, make sure your resume and LinkedIn tell the same story. Inconsistent dates or titles invite more questions than the answer itself.`,
+      },
+      {
+        heading: "Example answers",
+        body: `**Marketing specialist looking for more scope:**
+
+"I've been at my company three years and I've gone from running social posts to managing our email program. The team is small, so there isn't room to move into campaign strategy, which is where I want to go next. This role owns the full lifecycle of campaigns, and that's exactly the experience I'm looking for."
+
+**Software engineer after a reorganization:**
+
+"My team was merged into a larger platform group last spring, and my work moved from building product features to maintaining internal tooling. It's useful work, but I want to be closer to customers again. Your team ships directly to users, which is what drew me to this role."
+
+**Laid off:**
+
+"My position was eliminated in a company-wide restructuring along with about a third of the department. I'm proud of what I built there — I led the migration to our new billing system — and I'm now looking for a role where I can do similar work at a larger scale."
+
+**Currently unemployed by choice:**
+
+"I left last year to care for a family member. That's resolved now, and I've spent the last two months refreshing my skills with a data analysis course. I'm ready to get back to full-time work, and this role fits what I did before and what I've been learning."
+
+Notice that none of these blame anyone, and each ends by pointing at the new job.`,
+      },
+      {
+        heading: "Tricky situations: fired, bad manager, short tenure",
+        body: `- **You were fired.** Don't lie — reference checks and background checks can surface it. Say it briefly, own your part, and show what changed: "The role wasn't a good match for my strengths, and I wasn't meeting the sales targets. It taught me that I do my best work on the account-management side, which is why I'm focused on roles like this one."
+- **A difficult manager or toxic culture.** Describe what you want instead of what was wrong: "I work best in a team with regular feedback and clear priorities" says enough.
+- **You've only been there a few months.** Acknowledge it and give a clear reason: "The role turned out to be mostly data entry rather than the analysis described in the posting. I'd rather address that early than stay in the wrong job."
+- **Gaps between jobs.** Keep it short and factual. Our guide to [explaining an employment gap](/blog/explain-employment-gap-resume) covers the wording for resumes and interviews.`,
+      },
+      {
+        heading: "Answers to avoid",
+        body: `- **"My boss is terrible" or "the company is a mess."** True or not, it makes you the risk.
+- **"I'm just looking for more money."** Fine to want, weak to lead with. Save pay for the salary conversation; see our guide to [answering salary expectations](/blog/salary-expectations-interview-answer).
+- **"I'm bored."** Reframe it as wanting new challenges and name them.
+- **A long story.** The longer the answer, the more it sounds like a grievance.
+- **A reason this job shares.** If you're leaving over travel, don't apply for a role with 50% travel and then say so.`,
+      },
+      {
+        heading: "Practice it alongside your other answers",
+        body: `This question often follows "Tell me about yourself", so the two answers should line up. Our guide to [tell me about yourself](/blog/tell-me-about-yourself-answer) shows how to frame your story as a path toward this role. Then say both answers out loud a few times with [AI interview practice](/features/interview-prep) until they sound calm and natural rather than rehearsed.`,
+      },
+    ],
+    faqs: [
+      { q: "Is it okay to say I'm leaving for more money?", a: "It's a legitimate reason, but don't make it your whole answer. Lead with growth or scope, and mention compensation only if it fits naturally or the interviewer asks." },
+      { q: "Should I tell an interviewer I was fired?", a: "Yes, if asked directly. Keep it short, take responsibility for your part, and explain what you learned. Being caught in a lie later is far worse than the firing itself." },
+      { q: "How do I explain leaving a job after only a few months?", a: "Give one clear, neutral reason, such as the role being different from what was described, and show that you're choosing your next job more carefully." },
+      { q: "What if I haven't decided to leave and I'm just exploring?", a: "Say so honestly: you're happy where you are but this role caught your attention because of a specific opportunity it offers. That's a strong position, not a weak one." },
+    ],
+  },
+  {
+    slug: "languages-on-resume",
+    coverImage: "/images/product/resume-builder.svg",
+    coverAlt: "A resume skills area with a Languages line listing Spanish as native and French as professional working proficiency.",
+    title: "How to List Languages on a Resume (Proficiency Levels + Examples)",
+    seoTitle: "How to List Languages on a Resume: Levels & Examples",
+    description:
+      "Where to put language skills on a resume, which proficiency levels to use, how to describe them honestly, and examples for bilingual candidates, students and job postings that require a language.",
+    seoDescription:
+      "How to list languages on a resume: where they go, which proficiency labels to use (native, fluent, professional, conversational), and examples you can copy.",
+    date: "2026-12-30",
+    readingTime: 5,
+    category: "Resume Tips",
+    tags: ["languages on resume", "language skills resume", "language proficiency levels resume", "bilingual resume", "resume skills"],
+    author: AUTHOR,
+    sections: [
+      {
+        heading: "The short answer: language name plus an honest level",
+        body: `List each language with a clear proficiency level, most fluent first:
+
+**Languages:** Spanish (Native), French (Professional Working Proficiency), German (Conversational)
+
+Put them in your skills section, or in a separate "Languages" section if you speak several or the job requires one. If a language is a requirement in the posting, mention it near the top too, in your summary. Skip English on a US resume unless the job calls for another language alongside it — your resume already shows you can write it.`,
+      },
+      {
+        heading: "Which proficiency levels to use",
+        body: `Use words a recruiter understands at a glance. A simple, widely used scale:
+
+- **Native / Bilingual** — you grew up speaking it or use it as easily as your first language.
+- **Fluent** — you can work, negotiate and write in it without difficulty.
+- **Professional Working Proficiency** — you can handle most work tasks: meetings, emails, documents, with occasional gaps.
+- **Conversational** — you can hold everyday conversations but wouldn't run a meeting in it.
+- **Basic / Elementary** — simple phrases and reading. Usually worth listing only if the job values it.
+
+If you have a formal result, add it: "French (C1, DELF)" uses the CEFR scale common in Europe, and US government roles often use the ILR scale (0–5). A recognized test score is the strongest proof you can give, so list it under [certifications](/blog/certifications-on-resume) as well.`,
+      },
+      {
+        heading: "Where to put languages on your resume",
+        body: `- **In your skills section** when you speak one or two extra languages and they're a nice bonus. One line is enough.
+- **In a dedicated Languages section** when you speak three or more, or the role is built around them (interpreter, international sales, customer support for a specific market).
+- **In your summary** when the posting asks for a language: "Bilingual (English/Spanish) customer success manager with six years in SaaS."
+- **In your experience bullets** when you used the language at work. This is the most convincing place: "Handled 40+ Spanish-language support tickets per week" shows the skill instead of claiming it.
+
+Keep the language list as plain text. Flags, star ratings and progress bars look neat, but applicant tracking systems can't read a graphic, and "4 out of 5 dots" means something different to every reader. Our [skills for resume](/skills-for-resume) guide covers how to lay out the rest of the section.`,
+      },
+      {
+        heading: "Examples for common situations",
+        body: `**Bilingual customer service candidate:**
+
+Summary: "Bilingual (English/Spanish) customer support specialist..."
+Skills: "Languages: Spanish (Native), Portuguese (Conversational)"
+Bullet: "Resolved escalations for Spanish-speaking customers across Latin America, keeping response time under one business day."
+
+**Software engineer with a second language:**
+
+Skills: "Languages: Mandarin Chinese (Fluent)" — one line at the bottom of the skills section. It's a plus, not the headline.
+
+**Student or recent graduate:**
+
+"Languages: Japanese (Intermediate — four semesters of university coursework, semester abroad in Osaka, 2025)". Context helps when you don't have work experience in the language. Our guide to [education on a resume](/blog/education-on-resume) shows where study abroad fits.
+
+**Healthcare or public-facing role:**
+
+"Languages: Vietnamese (Native), Spanish (Professional Working Proficiency); comfortable explaining instructions and paperwork to patients." Be precise here: some employers test language skills or require certification before you can use them in certain duties.`,
+      },
+      {
+        heading: "Be honest about your level",
+        body: `Overstating a language is one of the easiest resume claims to check. An interviewer who speaks it may switch languages mid-interview, and some employers run a short test. If your level is somewhere between two labels, pick the lower one and let your examples show the rest.
+
+A practical test: could you do the job's real tasks in that language tomorrow — answer a customer call, write a client email, read a contract? If yes, "Professional Working Proficiency" or higher is fair. If you'd need a dictionary, "Conversational" or "Basic" is the honest choice.`,
+      },
+      {
+        heading: "Make sure the ATS picks it up",
+        body: `If a job posting says "Spanish required" or "bilingual preferred", use the same wording somewhere on your resume — "Spanish" and "bilingual" are the keywords a recruiter is likely to search for. Spell out the language name (not just "ES" or a flag icon), and write it the way the posting does: "Mandarin" and "Chinese" may be searched separately, so "Mandarin Chinese" covers both.
+
+Before you apply, run your resume through a [free ATS check](/free-ats-check) to confirm your languages appear in the parsed text and match the posting's keywords.`,
+      },
+    ],
+    faqs: [
+      { q: "Should I put English on my resume?", a: "For US jobs, usually not, unless the role involves another language and you want to show you're bilingual. If you're applying abroad or English is your second language, list it with your level." },
+      { q: "What's the difference between fluent and native?", a: "Native means it's your first language or you speak it as naturally as one. Fluent means you can work and communicate easily in it, even if you learned it later." },
+      { q: "Is it worth listing a language at a basic level?", a: "Only if it's relevant to the job, such as a company with clients in that country. Otherwise it takes space without adding much." },
+      { q: "Should I use the CEFR scale (A1–C2) on a US resume?", a: "You can, especially if you have a certificate, but add a plain label too, like \"French (C1 – Fluent)\", since many US recruiters don't know the scale." },
+    ],
+  },
 ];
 
 export { AUTHOR as QUEUE_AUTHOR };
