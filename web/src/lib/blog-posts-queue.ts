@@ -1536,6 +1536,168 @@ Before you apply, run your resume through a [free ATS check](/free-ats-check) to
       { q: "Should I use the CEFR scale (A1–C2) on a US resume?", a: "You can, especially if you have a certificate, but add a plain label too, like \"French (C1 – Fluent)\", since many US recruiters don't know the scale." },
     ],
   },
+  {
+    slug: "what-are-your-strengths-answer",
+    coverImage: "/images/product/interview-prep.svg",
+    coverAlt: "An interview prep card showing the question \"What are your greatest strengths?\" with a three-part answer outline: strength, proof, link to the role.",
+    title: "How to Answer \"What Are Your Greatest Strengths?\" (With Examples)",
+    seoTitle: "\"What Are Your Strengths?\" Interview Answer + Examples",
+    description:
+      "A simple three-part formula for answering \"What are your greatest strengths?\" in an interview, how to pick the right strength for the job, sample answers for different roles, and the mistakes that make strong candidates sound generic.",
+    seoDescription:
+      "How to answer \"What are your greatest strengths?\": pick a strength the job needs, prove it with a short story, tie it to the role. Sample answers.",
+    date: "2026-12-31",
+    readingTime: 5,
+    category: "Interview Prep",
+    tags: ["what are your strengths", "greatest strength interview answer", "strengths interview question", "interview answers", "interview prep"],
+    author: AUTHOR,
+    sections: [
+      {
+        heading: "The short answer: strength, proof, relevance",
+        body: `A strong answer has three parts and takes about a minute:
+
+1. **Name one or two strengths** — specific ones, not "hard-working".
+2. **Prove it** with a short, real example: what happened, what you did, what changed.
+3. **Connect it to this job** — why that strength matters for the role you're interviewing for.
+
+Example: "One of my strengths is turning messy processes into simple ones. At my last company, month-end reporting took the team three days because data came from five spreadsheets. I built one shared template and a checklist, and we got it down to one day. I noticed this role owns reporting for several teams, so I'd expect to use that a lot."
+
+The interviewer isn't really asking you to praise yourself. They want to know whether you understand what you're good at and whether it fits what they need.`,
+      },
+      {
+        heading: "How to choose the right strength",
+        body: `Start from the job posting, not from a list of nice-sounding words.
+
+- **Read the posting and underline what keeps coming up** — "fast-paced", "cross-functional", "customer-facing", "detail-oriented". Those are the strengths they're hiring for.
+- **Pick the one you can prove best.** A strength you can back with a concrete story beats a more impressive one you can only describe.
+- **Prefer specific over general.** "Communication" is vague. "Explaining technical issues to non-technical customers" is a strength the interviewer can picture.
+- **Mix types if you name two:** one skill (data analysis, negotiating, writing) and one way of working (staying calm under deadlines, following through without reminders).
+
+If you're stuck, look at your own resume. The bullets you're proudest of usually point to your real strengths — and they're already written as evidence.`,
+      },
+      {
+        heading: "Sample answers for different roles",
+        body: `**Customer support specialist:**
+"I'm good at calming down frustrated customers. I listen first, repeat the problem back so they know I understood, and give a clear next step with a time frame. In my current job I handle many of our escalated tickets, and my manager started routing the hardest accounts to me. Your posting mentions high-touch support for enterprise clients, so that's where I think I'd add the most."
+
+**Software engineer:**
+"My strength is debugging problems other people have given up on. Last year we had an intermittent checkout failure nobody could reproduce. I added logging around each step, found a race condition between two services, and fixed it with a retry and a lock. I like that kind of work, and your team owns a lot of shared infrastructure, which tends to produce those bugs."
+
+**Project coordinator or operations:**
+"I'm organized in a way that helps other people, not just me. On my last project I set up one tracker everyone could see, with owners and dates for each task, and a short Friday update. We delivered the office move on schedule, and two other teams copied the tracker afterwards."
+
+**Recent graduate:**
+"I learn new tools quickly. For my capstone project our team needed a database none of us had used. I spent the first weekend on tutorials, built a small prototype, and then walked the others through it, which got us moving in the first week. In an entry-level role I expect to be learning a lot of new systems, and that's something I enjoy."`,
+      },
+      {
+        heading: "Mistakes that weaken the answer",
+        body: `- **Listing adjectives.** "I'm hard-working, passionate and a team player" gives the interviewer nothing to remember. One strength with a story beats five words.
+- **Choosing something unrelated to the job.** Creativity is great, but if the role is about accuracy and compliance, lead with something that serves it.
+- **Overclaiming.** "I'm a perfectionist who never makes mistakes" sounds rehearsed and invites a follow-up you can't win.
+- **Being too modest.** Saying "I guess I'm okay at..." undersells you. State it plainly and let the example do the bragging.
+- **Telling a story without a result.** End with what changed: time saved, a happier client, a problem that stayed fixed. If you have a number you can stand behind, use it; if not, describe the outcome in words.`,
+      },
+      {
+        heading: "Prepare it the same way as your other answers",
+        body: `This question often comes as a pair with its opposite, so prepare both together — our guide to [answering \"What is your greatest weakness?\"](/blog/greatest-weakness-interview-answer) uses the same honest, example-based approach. The strength you choose can also anchor your answer to [\"Why should we hire you?\"](/blog/why-should-we-hire-you-answer), so the interviewer hears a consistent story.
+
+For the example itself, a quick STAR outline (situation, task, action, result) keeps it short and clear; see our [STAR method guide](/blog/star-method) if you haven't used it before. Practice saying it out loud two or three times so it sounds natural, not memorized.
+
+Finally, make sure your resume backs up what you say. If your strength is process improvement, at least one bullet should show it. Running your resume through a [free ATS check](/free-ats-check) will also show whether the skills you plan to talk about appear in the text a recruiter sees.`,
+      },
+    ],
+    faqs: [
+      { q: "How many strengths should I mention?", a: "One or two. With one, you have time for a proper example; with two, keep each example short. More than that turns into a list nobody remembers." },
+      { q: "Can I use a soft skill as my greatest strength?", a: "Yes, as long as it's specific and you can prove it. \"Keeping stakeholders aligned on long projects\" with a real example works far better than \"good communicator\"." },
+      { q: "What if the interviewer asks for three strengths?", a: "Give three short ones, each with a one-sentence proof, and offer to expand on any of them. Lead with the one most relevant to the job." },
+      { q: "How long should my answer be?", a: "Around a minute, or roughly 120 to 180 words spoken. Long enough for one example, short enough that the interviewer can ask a follow-up." },
+    ],
+  },
+  {
+    slug: "freelance-work-on-resume",
+    coverImage: "/images/product/resume-templates.svg",
+    coverAlt: "A resume experience section listing freelance work as one entry with a business name, date range and client project bullets underneath.",
+    title: "How to Put Freelance Work on a Resume (With Examples)",
+    seoTitle: "How to Put Freelance Work on a Resume (Examples)",
+    description:
+      "How to list freelance, contract and self-employed work on a resume: how to title it, group clients, write bullets that show results, handle confidential clients, and present freelance work alongside full-time jobs.",
+    seoDescription:
+      "How to list freelance work on a resume: one entry with a clear title, dates and client bullets. Examples for freelancers, contractors and side projects.",
+    date: "2026-12-31",
+    readingTime: 5,
+    category: "Resume Tips",
+    tags: ["freelance work on resume", "how to list freelance work on resume", "self-employed resume", "contract work resume", "freelancer resume"],
+    author: AUTHOR,
+    sections: [
+      {
+        heading: "The short answer: treat it like a job",
+        body: `List freelance work in your experience section, in date order with your other roles, as one entry:
+
+**Freelance Graphic Designer** — Self-employed, Remote | Mar 2023 – Present
+- Designed brand identities and marketing materials for 12 small-business clients in retail and hospitality.
+- Redesigned a bakery chain's menu and signage, used across all four of its locations.
+- Manage the full process: proposals, client calls, revisions, invoicing.
+
+A clear job title, a dates line and three to five bullets about real projects. That's what recruiters expect, and it's what applicant tracking systems (ATS) parse most reliably. Freelance work is real experience — present it that way, without apologizing for it.`,
+      },
+      {
+        heading: "How to title the entry",
+        body: `Pick the version that's both accurate and easy to recognize:
+
+- **"Freelance [Role]"** — "Freelance Copywriter", "Freelance Web Developer". The most common and the clearest.
+- **"[Role], [Your Business Name]"** — if you invoice under a registered business or brand: "UX Designer, Northline Studio". Add "(Freelance)" or "Owner" if the business name alone would confuse readers.
+- **"Independent Consultant" or "Contract [Role]"** — for consulting or fixed-term contracts, especially in IT, finance and operations.
+
+Use the role title that matches the jobs you're applying for. If you want a "Content Marketing Manager" job and your freelance work was writing and running content strategy for clients, "Freelance Content Strategist" connects better than "Freelance Writer". Keep it honest: the title should describe what you actually did.`,
+      },
+      {
+        heading: "Group clients instead of listing each one",
+        body: `If you've had many small clients, don't give each its own entry — ten two-month "jobs" look like job-hopping and bury your best work. Use one freelance entry and mention clients inside the bullets.
+
+**Option 1: highlight your best clients in bullets**
+- Built a booking site for a regional physiotherapy clinic, replacing phone-only scheduling.
+- Wrote product descriptions for an online furniture store's catalog launch.
+
+**Option 2: add a short "Selected clients" line** under the title: "Selected clients: a regional bank, two SaaS startups, a nonprofit food bank."
+
+**Give a long engagement its own entry** if one client made up most of your work for a year or more, especially if it's a name recruiters will recognize: "Contract Data Analyst — Acme Logistics (via TechStaff Agency) | Jan 2024 – Dec 2024".`,
+      },
+      {
+        heading: "Write bullets that show results",
+        body: `Freelance bullets fail when they read like a service menu ("Logo design, websites, social media"). Write them like any strong resume bullet: an action verb, what you did, and what it led to.
+
+- Weak: "Responsible for website projects."
+- Better: "Rebuilt a dental practice's website on WordPress, cutting page load time and adding online appointment requests."
+
+Include the business side too, because it's part of what freelancing proves: finding clients, scoping work, managing deadlines, handling feedback. One bullet such as "Won most new work through referrals from past clients" says a lot about reliability — just make sure it's true. Our list of [resume action verbs](/resume-action-verbs) helps you avoid starting every bullet the same way.
+
+If a client asked you to keep their name private, or you signed an NDA, describe them instead of naming them: "a Fortune 500 retailer", "a Series A fintech startup".`,
+      },
+      {
+        heading: "Freelance alongside a full-time job, or as a gap filler",
+        body: `- **Freelancing on the side while employed:** list both with their real dates. Overlapping roles are normal. If the side work is unrelated to the jobs you're targeting, keep it to one or two bullets — or leave it off.
+- **Freelancing between jobs:** it belongs on your resume as a regular entry, and it's a far better answer to a gap than a blank space. Our guide to [explaining an employment gap](/blog/explain-employment-gap-resume) covers the wording.
+- **Small, one-off projects:** if it was a handful of jobs for friends, a [projects section](/blog/projects-on-resume) may be a more honest fit than an experience entry.
+
+Whichever you choose, link to a portfolio if your field uses one (design, writing, development) — a clean URL in your contact line is enough.`,
+      },
+      {
+        heading: "Make it easy for the ATS to read",
+        body: `- Put the freelance entry in the same experience section as your other jobs, in the same format: title, business or "Self-employed", location or "Remote", dates.
+- Use "Month YYYY – Present" for ongoing work, not "Ongoing" or "Various".
+- Don't put client names in a table or a sidebar; some parsers read those out of order.
+- Use the posting's keywords where they honestly describe your work — "Figma", "SEO", "React", "bookkeeping".
+
+When you're done, run your resume through a [free ATS check](/free-ats-check) to make sure the freelance role is parsed as a job with the right title and dates, not lumped into another entry.`,
+      },
+    ],
+    faqs: [
+      { q: "Does freelance work count as work experience?", a: "Yes. If you were paid to do work in your field, it's experience. List it in your experience section with dates and results, the same way you would a salaried job." },
+      { q: "Should I list every freelance client?", a: "No. Group them under one freelance entry and name or describe only the most relevant ones. A single engagement that lasted a year or more can get its own entry." },
+      { q: "What if I can't name my clients?", a: "Describe them by industry and size instead, such as \"a national healthcare provider\" or \"an early-stage e-commerce startup\". This keeps you within any confidentiality agreement while still showing the type of work." },
+      { q: "Should I write \"self-employed\" or my business name?", a: "Either is fine. Use your business name if you operate under one, and add \"Freelance\" or \"Owner\" to the title if the name alone doesn't make the arrangement clear." },
+    ],
+  },
 ];
 
 export { AUTHOR as QUEUE_AUTHOR };
