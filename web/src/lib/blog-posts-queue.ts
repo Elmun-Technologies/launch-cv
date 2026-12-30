@@ -1698,6 +1698,203 @@ When you're done, run your resume through a [free ATS check](/free-ats-check) to
       { q: "Should I write \"self-employed\" or my business name?", a: "Either is fine. Use your business name if you operate under one, and add \"Freelance\" or \"Owner\" to the title if the name alone doesn't make the arrangement clear." },
     ],
   },
+  {
+    slug: "how-to-accept-a-job-offer",
+    coverImage: "/images/product/cover-letter.svg",
+    coverAlt: "A short job offer acceptance email confirming the job title, salary and start date, ready to send to a recruiter.",
+    title: "How to Accept a Job Offer by Email (With Examples)",
+    seoTitle: "How to Accept a Job Offer by Email (With Examples)",
+    description:
+      "How to accept a job offer professionally: what to confirm before you say yes, a short acceptance email template, examples for different situations, and what to do between accepting and your first day.",
+    seoDescription:
+      "How to accept a job offer by email: confirm the terms, thank the employer and restate title, pay and start date. Templates and examples you can copy.",
+    date: "2027-01-01",
+    readingTime: 5,
+    category: "Job Search",
+    tags: ["how to accept a job offer", "job offer acceptance email", "accept job offer email", "job offer", "job search"],
+    author: AUTHOR,
+    sections: [
+      {
+        heading: "The short answer: thank, confirm, restate the terms",
+        body: `A good acceptance email is short and does three things:
+
+1. **Thanks the person** who made the offer.
+2. **Says clearly that you accept.** No "I think" or "I'd love to" — write "I'm happy to accept".
+3. **Restates the key terms** — job title, salary, start date — so you both have the same version in writing.
+
+Send it to whoever sent you the offer, usually the recruiter or hiring manager, within a day or two of deciding. If you agreed to the offer on a phone call, still send the email the same day: the call is the yes, the email is the record.`,
+      },
+      {
+        heading: "Before you say yes: check these five things",
+        body: `Once you accept, negotiating gets much harder. Make sure you've seen and understood:
+
+- **The written offer.** A verbal offer is not enough. Ask for the offer letter or contract before accepting.
+- **Pay.** Base salary, how often you're paid, and any bonus or commission terms — including how the bonus is decided.
+- **Start date and schedule.** Hours, on-site, hybrid or remote, and which days.
+- **Benefits.** Health insurance start date, paid time off, retirement plan. Ask HR for the summary if it isn't in the letter.
+- **Conditions.** Many offers depend on a background check, references or proof of work authorization. Know what's still pending.
+
+If anything doesn't match what you discussed, raise it before you accept, not after. If you still want to negotiate pay, our guide to [answering salary expectation questions](/blog/salary-expectations-interview-answer) covers how to anchor a number calmly.`,
+      },
+      {
+        heading: "Job offer acceptance email template",
+        body: `**Subject:** Offer acceptance — [Your Name], [Job Title]
+
+Hi [Name],
+
+Thank you for offering me the [Job Title] position at [Company]. I'm happy to formally accept.
+
+As discussed, my starting salary will be [$X] per year and my start date will be [Day, Month Date]. I've signed and attached the offer letter.
+
+Please let me know if you need anything else from me before my first day, such as paperwork or documents. I'm looking forward to joining the team.
+
+Best regards,
+[Your Name]
+[Phone number]
+
+Keep it to about that length. The acceptance email isn't the place to sell yourself again — they already said yes.`,
+      },
+      {
+        heading: "Examples for common situations",
+        body: `**After negotiating the offer:**
+"Thank you for working with me on the revised offer. I'm glad to accept the [Job Title] role at the updated base salary of [$X], with a start date of [date]. I appreciate your flexibility."
+
+**When you need a later start date:**
+"I'm excited to accept the offer. As we discussed, I need to give my current employer two weeks' notice, so my first available start date is [date]. Please let me know if that works on your side."
+
+**Accepting by replying to the offer email:**
+Reply in the same thread so the attached offer stays with your answer. Keep the subject line and add your acceptance at the top.
+
+**When you're still waiting on another offer:**
+Don't accept and keep interviewing in secret. If you need time, ask for it honestly: "Could I have until Friday to give you my answer?" Most employers will give you a few days.`,
+      },
+      {
+        heading: "Mistakes to avoid",
+        body: `- **Accepting before reading the offer letter.** Terms you didn't check become terms you agreed to.
+- **Being vague.** "Sounds great, excited!" can leave the employer unsure whether you've accepted. Use the word "accept".
+- **Changing the terms in the acceptance.** If you want something different, negotiate first. An acceptance that adds new conditions is really a counteroffer.
+- **Resigning before the offer is final.** Wait until the conditions — background check, references — are cleared, or at least until you have a signed offer.
+- **Forgetting the other companies.** Once you've accepted, withdraw from other processes politely. A two-line email is enough and keeps the door open.`,
+      },
+      {
+        heading: "What to do after you accept",
+        body: `- **Resign from your current job** professionally, in writing. Our [resignation letter guide](/resignation-letter) has templates for two weeks' notice and other situations.
+- **Thank your references** and anyone who referred you, and tell them where you landed.
+- **Update your LinkedIn** after your start date, not before — some employers prefer you wait until you've joined.
+- **Keep your resume current.** Add the new role while the details of your last job are fresh; you'll thank yourself at your next search.
+- **Prepare for day one.** Ask who you'll report to, what time to arrive, and what to bring.`,
+      },
+    ],
+    faqs: [
+      { q: "Should I accept a job offer by phone or email?", a: "Either is fine for the first yes, but always follow up in writing. If you accept on a call, send a short email the same day confirming the title, salary and start date." },
+      { q: "How quickly should I respond to a job offer?", a: "Acknowledge it within a day, even if you need time to decide. It's normal to ask for a few days to review the written offer before giving your final answer." },
+      { q: "Can I back out after accepting a job offer?", a: "It's possible, since most US jobs are at-will, but it damages the relationship and your reputation with that employer. Only accept when you're confident, and if you must withdraw, tell them as early as possible." },
+      { q: "Do I need to sign the offer letter if I accepted by email?", a: "If the employer sends an offer letter or contract to sign, sign and return it. Your email shows intent; the signed document is usually what HR needs to complete onboarding." },
+    ],
+  },
+  {
+    slug: "how-to-decline-a-job-offer",
+    coverImage: "/images/product/cover-letter.svg",
+    coverAlt: "A polite email declining a job offer, thanking the hiring manager and leaving the door open for future roles.",
+    title: "How to Decline a Job Offer Politely (Email Examples)",
+    seoTitle: "How to Decline a Job Offer Politely (Email Examples)",
+    description:
+      "How to turn down a job offer without burning bridges: when to do it, what to say and leave out, a short decline email template, and examples for accepting another offer, salary gaps and bad fit.",
+    seoDescription:
+      "How to decline a job offer politely: decide quickly, thank them, give a brief reason and keep the door open. Email templates and examples you can copy.",
+    date: "2027-01-01",
+    readingTime: 5,
+    category: "Job Search",
+    tags: ["how to decline a job offer", "decline job offer email", "turn down a job offer", "rejecting a job offer", "job search"],
+    author: AUTHOR,
+    sections: [
+      {
+        heading: "The short answer: be quick, grateful and brief",
+        body: `To decline a job offer politely:
+
+1. **Tell them as soon as you've decided.** The company may have a second-choice candidate waiting.
+2. **Thank them** for the offer and the time they spent interviewing you.
+3. **Say no clearly** and give a short reason — or none.
+4. **Leave the door open** if you'd consider working there in the future.
+
+Email is the normal way to decline. If you built a close relationship with the hiring manager, or they made the offer by phone, a short call followed by an email is a nice touch — but email alone is perfectly acceptable.`,
+      },
+      {
+        heading: "What to say, and what to leave out",
+        body: `You don't owe a detailed explanation. One honest sentence is enough:
+
+- "I've accepted a position that's a closer fit for my career goals."
+- "After a lot of thought, I've decided to stay in my current role."
+- "The role isn't the right fit for me at this time."
+
+Leave out:
+
+- **Criticism** of the company, the interview process or the team.
+- **Comparisons** with the other offer's salary or perks, unless you're still open to a counteroffer (more on that below).
+- **Long apologies.** Declining is a normal part of hiring. Recruiters handle it every week.
+- **Vague answers** like "I need to think about it more" when you've already decided. It keeps them waiting for nothing.`,
+      },
+      {
+        heading: "Job offer decline email template",
+        body: `**Subject:** [Job Title] offer — [Your Name]
+
+Hi [Name],
+
+Thank you very much for offering me the [Job Title] position at [Company], and for the time you and the team spent with me during the interviews.
+
+After careful consideration, I've decided to decline the offer. [One-sentence reason, optional.]
+
+I enjoyed learning about [something specific — the team, a project, the company's direction], and I hope our paths cross again. I'd be glad to stay in touch.
+
+Best regards,
+[Your Name]
+
+Five or six sentences is the right length. Mentioning one specific thing you liked shows you meant the thanks.`,
+      },
+      {
+        heading: "Examples for common reasons",
+        body: `**You accepted another offer:**
+"I've accepted another offer that aligns more closely with where I want to take my career. It was a difficult decision, as I was impressed by your team and the work you're doing."
+
+**The salary didn't work:**
+"I've given the offer serious thought, but I'm not able to accept at the proposed salary. I'm grateful for your time and would welcome the chance to reconnect if the budget for the role changes."
+
+Only use this if you'd genuinely accept a higher number — it may invite a revised offer.
+
+**You're staying at your current job:**
+"After weighing everything, I've decided to remain in my current role for now. Thank you for understanding."
+
+**The role isn't the right fit:**
+"Through the interviews I realized the role is less focused on [area] than I'm looking for. I appreciate how open the team was about the day-to-day work — it helped me make the right decision."`,
+      },
+      {
+        heading: "Declining after you already accepted",
+        body: `It happens — a better offer arrives, or your situation changes. It's harder, but you can still do it professionally:
+
+- **Tell them immediately**, ideally by phone first, then in writing. Every day you wait makes it harder for them to fill the role.
+- **Apologize once and sincerely**, without a long justification: "I know this causes difficulty for your team, and I'm sorry."
+- **Return anything you received** — equipment, signed documents if requested — and cancel any onboarding steps you started.
+
+Expect that this employer may not consider you again. That's the real cost, so avoid accepting an offer you aren't sure about. If you're still waiting on another company, it's better to ask for a few more days before answering.`,
+      },
+      {
+        heading: "Keep the relationship working for you",
+        body: `A polite decline often pays off later. Recruiters move between companies and hiring managers remember candidates who handled things well.
+
+- **Connect on LinkedIn** with the hiring manager or recruiter after you decline, with a short note thanking them.
+- **Thank your references** and let them know how your search ended.
+- **Keep your notes** about the company. If you apply again in a year or two, you'll know who you met and what they cared about.
+
+If you're still job hunting and simply declined a poor fit, use what you learned: tighten your target roles and tailor your resume to them. A [free ATS check](/free-ats-check) shows how well your resume matches the next posting you're aiming for.`,
+      },
+    ],
+    faqs: [
+      { q: "Is it rude to decline a job offer by email?", a: "No. Email is the standard way to decline an offer. A phone call first is a kind gesture if you had a close relationship with the hiring manager, but it isn't required." },
+      { q: "Do I have to give a reason for declining?", a: "No. A short, honest reason is courteous, but \"I've decided this isn't the right fit for me at this time\" is enough. You don't need to name the other company or share its offer." },
+      { q: "How long can I wait before declining?", a: "Decline as soon as you've made your decision. Companies often hold other candidates while waiting for your answer, so a quick no is more considerate than a slow one." },
+      { q: "Can I decline an offer and apply to the same company later?", a: "Yes, especially if you declined promptly and politely. Mention your earlier contact when you reapply, and keep the relationship warm in the meantime." },
+    ],
+  },
 ];
 
 export { AUTHOR as QUEUE_AUTHOR };
